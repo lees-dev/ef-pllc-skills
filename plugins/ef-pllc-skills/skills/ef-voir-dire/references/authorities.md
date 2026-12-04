@@ -24,6 +24,7 @@ Official sources, checked 2026-12-04:
 | Gov't Code §62.102 | General qualifications for jury service. |
 | Gov't Code §62.105(4) | A person is disqualified to serve in a particular case if biased or prejudiced for or against a party. |
 | Gov't Code §62.0132 | The statewide juror questionnaire sent with the summons; confidential, but available to the judge and to the parties and their attorneys in the case. |
+| TRCP 92, 94, 278 | A general denial puts the plaintiff's allegations in issue (92); affirmative defenses such as contributory negligence must be pleaded (94); a party gets no submission on a matter raised only by a general denial, and nothing in Rule 278 changes the burden of proof from what it would have been under a general denial (278). The plaintiff keeps the burden on the elements of the claim; the defendant bears it on the affirmative defenses it pleads. |
 | CPRC §41.003 | Exemplary damages require clear and convincing proof of fraud, malice or gross negligence; the burden cannot be shifted or met by evidence of ordinary negligence; the jury must be unanimous on liability for and the amount of exemplary damages. |
 | CPRC §41.008(e) | The jury may not be told about the exemplary damages limit, including during voir dire. Ask about attitudes toward caps; never mention the statutory limit. |
 
@@ -33,6 +34,7 @@ Opinions read on 2026-12-04 at the URL given (CAP = https://static.case.law/<rep
 
 | Authority | Status | Source | Rule it stands for |
 |---|---|---|---|
+| Western Investments, Inc. v. Urena, 162 S.W.3d 547 (Tex. 2005) | Verified | CAP sw3d/162/0547 | The negligence plaintiff must prove duty, breach and damages proximately caused by the breach; without evidence of causation there is no recovery. Cited here for the plaintiff keeping the burden on the elements of the claim. |
 | Hyundai Motor Co. v. Vasquez, 189 S.W.3d 743 (Tex. 2006) | Verified | CAP sw3d/189/0743 | A court may refuse a question that previews relevant evidence and asks how it would affect the juror's verdict; that is an improper commitment question. |
 | Cortez v. HCCI-San Antonio, Inc., 159 S.W.3d 87 (Tex. 2005) | Verified | CAP sw3d/159/0087 | No categorical bar on further questioning after an apparent expression of bias; what matters is where the juror ends up, and an equivocal juror is not disqualified as a matter of law. |
 | Murff v. Pass, 249 S.W.3d 407 (Tex. 2008) (per curiam) | Verified | CAP sw3d/249/0407 | Bias, prejudice or inability to follow instructions disqualifies, but may not be shown by a single answer to a general question; the trial court has discretion when the panel is confused. |

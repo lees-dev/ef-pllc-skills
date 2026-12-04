@@ -52,7 +52,7 @@ Identify the critical facts, issues, concepts and principles the panel must be a
 | **B. Personal-injury lawyers and lawsuits** | Tell me about that; anyone else; couldn't be fair to my client? | | Honesty test | |
 | **B. Would you file a lawsuit** | Yes or no | | | |
 | **B. {{OCCURRENCE_TYPE}}** | Claim against the other driver? On your own policy? | | | |
-| **B. Preponderance of the evidence** | Applies to fault and each element of compensatory damages; applies to Def's defenses. If exemplary damages are pleaded: gross negligence and exemplary damages need clear and convincing evidence and a unanimous jury | More likely than not (scales) | Must-ask | TRCP 226a; CPRC 41.003 |
+| **B. Preponderance of the evidence** | Applies to fault and each element of compensatory damages: Plf's burden, even when Def only denies them; Def bears it only on the affirmative defenses it pleaded ({{LIST}}). If exemplary damages are pleaded: gross negligence and exemplary damages need clear and convincing evidence and a unanimous jury | More likely than not (scales) | Must-ask | TRCP 226a; CPRC 41.003 |
 | **B. The case** | Anyone not understand; anyone have a problem? | | | |
 | **B. Insurance** ({{FIRST_PARTY / THIRD_PARTY_LIMITS}}) | Fairness follow-up | | Check limine | TRE 411 |
 | **B. Money damages** | Lean that way? Need more than more likely than not? | Money damages | | |

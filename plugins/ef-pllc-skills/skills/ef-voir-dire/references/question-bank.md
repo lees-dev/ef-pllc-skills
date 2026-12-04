@@ -29,7 +29,8 @@ Generic questions in the firm's phrasing, by topic, in the firm's sequence. Rewr
 ## Burden of proof
 
 - "In a civil case the standard is preponderance of the evidence: more likely than not. Picture the scales: if they tip even slightly, that's enough."
-- "That standard applies to fault and to each element of damages. And it applies to the defendant too: on any defense they raise, they have to prove it more likely than not."
+- "That standard applies to fault and to each element of damages, and it is our burden to meet."
+- (Only for an affirmative defense the defendant has pleaded, such as the plaintiff's own negligence or failure to mitigate) "And when the defendant says {{AFFIRMATIVE DEFENSE IN PLAIN WORDS}}, that is their burden to prove, by the same standard: more likely than not."
 - (Only when exemplary damages are pleaded) "There is one kind of question with a higher standard: whether the defendant was grossly negligent and whether to award exemplary damages. Those take clear and convincing evidence, and all twelve of you would have to agree. Who could not find gross negligence or award exemplary damages even if the evidence was clear and convincing?"
 - "Who would require more evidence than that to find fault? To award any element of damages?"
 - "Who would require a specific kind of evidence, so that even if the standard is more likely than not, you could never find fault or award damages without it?"
