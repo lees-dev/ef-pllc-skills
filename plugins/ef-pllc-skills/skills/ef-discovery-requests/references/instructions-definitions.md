@@ -60,7 +60,7 @@ Under Texas Rule of Civil Procedure 193.7, you are given actual notice that any 
 11. **"Photograph"** means any still or motion picture, video, drawing, sketch, negative or other non-verbal recording in tangible form.
 12. **"Information"** is construed in the broadest sense, covering facts and principles, however acquired or compiled.
 13. **"Person(s)"** means any natural person or entity of any kind.
-14. **"Expert"** means any person who may be called as an expert witness at trial, and any consulting expert whose opinions or impressions have been reviewed by a testifying expert or who has consulted with a testifying expert.
+14. **"Expert"** means any person who may be called as an expert witness at trial, and any consulting expert whose mental impressions or opinions have been reviewed by a testifying expert (Rule 192.3(e)). Contact with a testifying expert alone does not make a consulting expert discoverable.
 15. **"Statement"** means any written or graphic statement signed, adopted or approved by its maker, or any recording or transcription that is a substantially verbatim recital of an oral statement made at the time.
 16. **"Entity"** means any corporation, partnership, limited liability company, association, trust, venture or other organization, and any parent, affiliate, subsidiary or chain of entities, that conducts or has conducted business.
 17. **"Request(s)"** means any formal request for documents or information.
