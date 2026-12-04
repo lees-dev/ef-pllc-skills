@@ -1,0 +1,58 @@
+# How the EF PLLC skills are written
+
+Every skill in this pack follows these rules. Change a rule here first, then bring the skills in line.
+
+## Folder
+
+```
+plugins/ef-pllc-skills/skills/<name>/
+  SKILL.md                 instructions: steps, missing-information rules, verification, tone
+  references/playbook.md   the firm's positions, written as rules (where the value is)
+  references/*.md          authorities, glossaries, checklists the skill reads
+  templates/*.md           the shape of the output, with {{PLACEHOLDERS}}
+  tests/activation.md      3-4 real requests that should fire the skill, and 1-2 that should not
+```
+
+One workflow per skill. Markdown and templates first; a script only where it earns its place.
+
+## SKILL.md
+
+Frontmatter carries only the fields both Claude Code and claude.ai accept:
+
+```yaml
+---
+name: ef-<kebab-name>          # lowercase letters, digits, hyphens; equal to the folder; at most 64 characters
+description: Use when ...      # a trigger condition, at most 200 characters (the claude.ai limit)
+metadata:
+  version: "0.1.0"
+  updated: "2026-12-04"
+---
+```
+
+The body opens with one dated changelog line, then these sections in order:
+
+1. `# <Title>` and a changelog line: `> Changelog: 2026-12-04 v0.1.0 - <what changed>.`
+2. **What this does**: two or three sentences, and what it does not do.
+3. **Before you start**: the inputs it needs. When one is missing, ask; when the task cannot be done safely without it, stop and say why. Never assume a fact.
+4. **Steps**: numbered, in the order the firm does them.
+5. **Playbook**: the rules that matter most, inline, with a pointer to `references/playbook.md` for the rest.
+6. **Output**: which template to fill, and the header label.
+7. **Verify before you hand it over**: the checks the skill always runs.
+8. **Open items for attorney review**: every output ends with this list.
+
+## Rules every skill keeps
+
+- **Draft for attorney review.** Every output's header says `DRAFT - FOR ATTORNEY REVIEW - <skill name> v<version>`. Nothing is sent, filed or served without an attorney's approval.
+- **Every fact cites its source.** Document name and page (or Bates number, or deposition page:line). A fact with no source goes under Open items, never into the body.
+- **Citations stay UNVERIFIED until checked.** A statute, rule or case is marked `[UNVERIFIED]` unless the skill's `references/authorities.md` records the official source URL and the date it was checked, or the user's matter file holds a verified copy. Never invent a citation, a pin cite or a quotation.
+- **No client content outside the matter.** A skill works inside one matter. It never carries names, facts or documents from one matter into another, into this pack, or into anything shared outside the firm.
+- **Ask, don't assume.** Missing dates, amounts, policy limits, parties and deadlines are asked for or listed as open items.
+- **The firm's words.** Use the firm's terms and abbreviations (`ef-house-style`), its file names (`YY.MM.DD Type; Detail`) and its workbook columns exactly as the templates spell them.
+
+## What the pack is built from
+
+The firm's own work, read on the firm's server and never copied: its Standard Operating Procedure workbooks, its blank workbook templates (the main case workbook, Med Chron, Economic Damages, Reduction Requests, Final Accounting, Case Expenses, the DCO date calculator, Pretrial and Trial Outlines), its Forms, its Preferred Exemplars, and the documents it produced across its matters. A skill records what it was built from as counts only. No name, fact, amount, date, file name or quotation from a client matter is in this repository. Templates use placeholders.
+
+## Changing a skill
+
+Bump `metadata.version` and `metadata.updated`, replace the changelog line with the new one (keep older lines in `CHANGELOG.md`), and re-run `scripts/validate.py`.

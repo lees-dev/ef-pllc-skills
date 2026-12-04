@@ -1,0 +1,14 @@
+{
+  "name": "ef-pllc-skills",
+  "description": "EF PLLC's own playbooks as Claude skills: Texas personal-injury case work from intake to final accounting, built from the firm's SOPs, workbook templates and finished work.",
+  "owner": {
+    "name": "EF PLLC"
+  },
+  "plugins": [
+    {
+      "name": "ef-pllc-skills",
+      "source": "./plugins/ef-pllc-skills",
+      "description": "EF PLLC skills pack: Med Chron, damages, records, 18.001 affidavits, Stowers demands, pleadings, discovery, depositions, DWQs, experts, liens, settlement, mediation, deadlines and trial outlines, in the firm's own format."
+    }
+  ]
+}

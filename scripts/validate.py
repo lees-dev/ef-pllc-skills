@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Check every skill against CONVENTIONS.md. Standard library only.
+
+Usage: python3 scripts/validate.py            (from the repository root)
+Exit status 1 when any skill breaks a rule; each problem is printed as `<skill>: <problem>`.
+"""
+
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SKILLS = ROOT / "plugins" / "ef-pllc-skills" / "skills"
+NAME = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+CHANGELOG = re.compile(r"^> Changelog: \d{4}-\d{2}-\d{2} v\d+\.\d+\.\d+ - .+")
+FIELDS = {"name", "description", "metadata", "license", "compatibility", "allowed-tools"}
+SECTIONS = ("Before you start", "Steps", "Playbook", "Output", "Verify", "Open items for attorney review")
+
+
+def frontmatter(text: str) -> tuple[dict[str, str], str] | None:
+    """Top-level `key: value` pairs of the YAML frontmatter, and the body after it."""
+    match = re.match(r"^---\n(.*?)\n---\n(.*)$", text, re.S)
+    if not match:
+        return None
+    fields = {}
+    for line in match.group(1).splitlines():
+        if line and not line.startswith((" ", "\t", "#")) and ":" in line:
+            key, value = line.split(":", 1)
+            fields[key.strip()] = value.strip().strip('"')
+    return fields, match.group(2)
+
+
+def check(skill: Path) -> list[str]:
+    problems = []
+    path = skill / "SKILL.md"
+    if not path.is_file():
+        return ["no SKILL.md"]
+    parsed = frontmatter(path.read_text(encoding="utf-8"))
+    if parsed is None:
+        return ["SKILL.md has no frontmatter"]
+    fields, body = parsed
+    name, description = fields.get("name", ""), fields.get("description", "")
+    if extra := set(fields) - FIELDS:
+        problems.append(f"frontmatter fields claude.ai does not accept: {sorted(extra)}")
+    if name != skill.name or not NAME.match(name) or len(name) > 64:
+        problems.append("name must equal the folder: lowercase letters, digits, hyphens, at most 64")
+    if not name.startswith("ef-"):
+        problems.append("name must start with ef-")
+    if not description.startswith("Use when"):
+        problems.append("description must be a trigger condition starting 'Use when'")
+    if len(description) > 200:
+        problems.append(f"description is {len(description)} characters; the claude.ai limit is 200")
+    lines = [line for line in body.splitlines() if line.strip()]
+    if len(lines) < 2 or not lines[0].startswith("# ") or not CHANGELOG.match(lines[1]):
+        problems.append("body must open with '# Title' then '> Changelog: YYYY-MM-DD vX.Y.Z - ...'")
+    for section in SECTIONS:
+        if not re.search(rf"^#+ .*{re.escape(section)}", body, re.M | re.I):
+            problems.append(f"missing section: {section}")
+    if "DRAFT - FOR ATTORNEY REVIEW" not in body:
+        problems.append("missing the draft header label")
+    if not (skill / "references" / "playbook.md").is_file():
+        problems.append("missing references/playbook.md")
+    if not any((skill / "templates").glob("*.md")):
+        problems.append("missing templates/*.md")
+    tests = skill / "tests" / "activation.md"
+    if not tests.is_file() or len(re.findall(r"^\d+\. ", tests.read_text(encoding="utf-8"), re.M)) < 3:
+        problems.append("tests/activation.md needs at least 3 numbered prompts")
+    for linked in re.findall(r"`((?:references|templates)/[^`]+\.md)`", body):
+        if not (skill / linked).is_file():
+            problems.append(f"SKILL.md names {linked}, which does not exist")
+    return problems
+
+
+def main() -> int:
+    skills = sorted(p for p in SKILLS.iterdir() if p.is_dir())
+    failures = 0
+    for skill in skills:
+        for problem in check(skill):
+            print(f"{skill.name}: {problem}")
+            failures += 1
+    print(f"{len(skills)} skills checked, {failures} problems")
+    return 1 if failures else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

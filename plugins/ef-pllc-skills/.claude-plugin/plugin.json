@@ -1,0 +1,8 @@
+{
+  "name": "ef-pllc-skills",
+  "version": "0.1.0",
+  "description": "EF PLLC's playbooks for Texas personal-injury work as Claude skills. Every output is a draft for attorney review; citations stay UNVERIFIED until checked.",
+  "author": {
+    "name": "EF PLLC"
+  }
+}
