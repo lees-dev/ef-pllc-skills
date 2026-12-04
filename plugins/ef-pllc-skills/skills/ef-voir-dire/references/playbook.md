@@ -66,7 +66,7 @@ The firm's own drafts place the catch-all and hardships before the treatment blo
 
 Standard phrases: brutal honesty; could you be fair and reasonable; could you set that experience aside and listen to all the evidence; could you follow the law; decide each issue on the greater weight of the credible evidence, more likely than not, impartially.
 
-Burden phrases: would you require more evidence to find fault, or to find any element of damages? Would you require a specific kind of evidence, so that even under more likely than not you could never find fault or award damages without it? The standard is more likely true than not true; it is not clear and convincing evidence, and it is not beyond a reasonable doubt.
+Burden phrases: would you require more evidence to find fault, or to find any element of damages? Would you require a specific kind of evidence, so that even under more likely than not you could never find fault or award damages without it? For fault and for compensatory damages, the standard is more likely true than not true; it is not clear and convincing evidence, and it is not beyond a reasonable doubt. If exemplary damages are pleaded, say plainly that gross negligence and exemplary damages are the exception: they need clear and convincing evidence and a unanimous jury (CPRC 41.003).
 
 Challenge-for-cause sequence (lock in, then challenge):
 

@@ -27,7 +27,7 @@ Identify the critical facts, issues, concepts and principles the panel must be a
 
 **Phrases:** brutal honesty; fair and reasonable; set that experience aside and listen to all the evidence; follow the law; the greater weight of the credible evidence, more likely than not, on each issue, impartially. Compare and contrast: this side says..., what does this side say?
 
-**Phrases re burden of proof:** more evidence to find fault or any element of damages? a specific kind of evidence, without which you could never find fault or award damages? more likely true than not true; not clear and convincing; not beyond a reasonable doubt.
+**Phrases re burden of proof:** more evidence to find fault or any element of damages? a specific kind of evidence, without which you could never find fault or award damages? for fault and compensatory damages: more likely true than not true; not clear and convincing; not beyond a reasonable doubt. {{IF EXEMPLARY DAMAGES PLEADED: the exception: gross negligence and exemplary damages need clear and convincing evidence and a unanimous jury.}}
 
 **Follow-up questions:** Anything about that experience that would affect your ability to be impartial or make you require a higher standard of proof? Tell me more about that. What else? (experience) How so? (belief) Please say some more.
 

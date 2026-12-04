@@ -22,7 +22,7 @@ Sources:
 | 192.2(b) | Forms of discovery may be combined in one document and taken in any order or sequence. |
 | 192.3(a)-(j) | Scope: not privileged and relevant to the subject matter; persons with knowledge, trial witnesses, experts, insurance, settlement agreements, witness statements, contentions. |
 | 192.3(e) | Consulting experts whose opinions no testifying expert reviewed are not discoverable. |
-| 192.5 | Work product; core work product not discoverable; exceptions in 192.5(c) (persons with knowledge, witness statements, photographs of underlying facts, trial exhibits, expert information). |
+| 192.5 | Work product; core work product not discoverable; exceptions in 192.5(c): (1) information discoverable under Rule 192.3 about experts, trial witnesses, witness statements and contentions; (2) trial exhibits ordered disclosed under Rule 166 or 190.4; (3) the name, address and telephone number of any potential party or person with knowledge of relevant facts; (4) any photograph or electronic image of underlying facts, or one a party intends to offer; (5) work product within an exception to the lawyer-client privilege in TRE 503(d); an assertion of work product is an assertion of privilege (192.5(d)). |
 | 192.7(b) | Possession, custody or control includes a right to possession equal or superior to the holder's. |
 | 193.1 | Complete response on all information reasonably available; each answer preceded by its request. |
 | 193.2(a)-(f) | Objections in writing within the response time, stating basis and extent of refusal; comply with the rest; good-faith basis; waiver if late or obscured by numerous unfounded objections; privilege is not an objection. |

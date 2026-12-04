@@ -43,7 +43,7 @@ Sources:
 | Authority | Status | Rule it stands for |
 |---|---|---|
 | TRE 407(a) | Verified, checked 2026-12-04 | Subsequent remedial measures are not admissible to prove negligence or culpable conduct. |
-| TRE 609(f) | Verified, checked 2026-12-04 | Evidence of a witness's conviction is inadmissible if, after a timely written request, the proponent fails to give sufficient written notice of intent to use it. |
+| TRE 609(f) | Verified, checked 2026-12-04 | Evidence of a witness's conviction is inadmissible if, after a timely written request specifying the witness, the proponent fails to give sufficient written notice of intent to use it. |
 | CPRC 132.001 | Verified, checked 2026-12-04, https://tcss.legis.texas.gov/resources/CP/htm/CP.132.htm | An unsworn declaration may be used in place of a verification or affidavit required by rule. |
 | Insurance Code definitions of transportation network company terms | [UNVERIFIED] | Confirm before using statutory definitions in a rideshare set. |
 

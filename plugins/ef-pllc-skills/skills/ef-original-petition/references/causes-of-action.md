@@ -93,7 +93,7 @@ Close every employer count (E to J) with the firm's two paragraphs:
 
 ```
 {{N}}. The Company owed Plaintiff a duty consistent with the foregoing and breached each of those duties. Each breach was a cause in fact and a proximate cause of Plaintiff's injuries. As a result of the Company's negligent and grossly negligent {{hiring | training | supervision | entrustment | ratification | maintenance}}, Plaintiff suffered severe injuries and is entitled to recover for them.
-{{N}}. The Company's acts and omissions were also done with reckless disregard of a substantial risk of severe bodily injury. Plaintiff is therefore entitled to exemplary damages.
+{{N}}. The Company's own acts and omissions, viewed objectively from its standpoint when they occurred, involved an extreme degree of risk, considering the probability and magnitude of the potential harm to others, and the Company had actual, subjective awareness of that risk but nevertheless proceeded with conscious indifference to the rights, safety or welfare of others. This was gross negligence (CPRC 41.001(11)), and Plaintiff seeks exemplary damages under CPRC 41.003, to be proved by clear and convincing evidence.
 ```
 
 ## F. Negligent training

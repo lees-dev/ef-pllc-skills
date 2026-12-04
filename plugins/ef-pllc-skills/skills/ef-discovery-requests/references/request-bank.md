@@ -35,7 +35,7 @@ Keep the total within the limit (Level 2: 25 with discrete subparts, across all 
 21. [core] If you or your counsel contend that any of Plaintiff's injuries or damages pre-existed the incident or were not caused by it, state the factual basis.
 22. [core] If you contend that any of Plaintiff's medical treatment related to the incident was not reasonable or necessary, state which treatment from which provider, and the basis for that contention.
 23. [core] Identify every expert consulted in connection with this suit whose mental impressions or opinions have been reviewed by a testifying expert, or who has consulted, corresponded or spoken with a testifying expert.
-24. [core] State whether you intend to impeach Plaintiff or any of Plaintiff's witnesses with evidence of a criminal conviction under Texas Rule of Evidence 609 and, if so, identify the person, the crime and the date of conviction. (This is the written request that Rule 609(f) requires before notice is owed.)
+24. [core] Plaintiff requests, under Texas Rule of Evidence 609(f), written notice of your intent to use evidence of a criminal conviction to impeach any of the following witnesses: {{PLAINTIFF}}; {{EACH WITNESS BY NAME, from the disclosures}}. For each, identify the crime and the date of conviction. (Rule 609(f) requires a timely written request specifying the witness: name each one, and serve an updated request as witnesses are added.)
 
 [TNC] add: Identify the transportation network company you were affiliated with at the time; whether you were logged into its application or digital network; whether you were "on the clock"; and whether you were transporting a rider or on the way to pick one up, with the trip's final destination.
 
@@ -48,7 +48,7 @@ Keep the total within the limit (Level 2: 25 with discrete subparts, across all 
 5. [core] If you investigated Defendant Driver's driving record before entrusting the vehicle, state who was involved in the investigation and what it revealed.
 6. [core] State where Defendant Driver was coming from and going to at the time of the incident, and give a summary of the intended route and departure time.
 7. [core] If you contend that Defendant Driver was not in the course and scope of employment at the time, state the factual basis.
-8. [CMV] List each company Defendant Driver worked for during the ten (10) years before the incident. (The carrier must hold this employment history under 49 C.F.R. § 391.21(b)(10)-(11).)
+8. [CMV] List each company Defendant Driver worked for during the ten (10) years before the incident. (The driver's application must list all employers for the 3 years preceding the application and, for a driver applying to operate a commercial motor vehicle as defined in part 383, the employers for which the driver operated a commercial motor vehicle in the 7 years before that, 49 C.F.R. § 391.21(b)(10)-(11).)
 9. [core] If you contend the incident was caused by anything other than Defendant Driver's acts or omissions, identify what else contributed and the factual basis.
 10. [core] If you contend Plaintiff was contributorily negligent, give the factual basis.
 11. [core] List all moving violations Defendant Driver received in the sixty (60) months before the incident.

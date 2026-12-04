@@ -77,7 +77,7 @@ Facts only; no assessment.
 
 | # | Question (short) | Instructed by | Ground stated | Cite | Answered later? |
 |---|---|---|---|---|---|
-| 1 | {{...}} | {{role}} | {{privilege / court order or rule / abusive or misleading / to secure a ruling / none stated}} | {{page:line-page:line}} | {{N / Y at page:line}} |
+| 1 | {{...}} | {{role}} | {{privilege / court order or rule / abusive / any answer necessarily misleading / to secure a ruling / none stated}} | {{page:line-page:line}} | {{N / Y at page:line}} |
 
 ## Exhibit Index
 

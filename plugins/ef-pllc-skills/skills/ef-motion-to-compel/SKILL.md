@@ -28,7 +28,7 @@ Never assume a date, a conference that did not happen, or that a document exists
 
 ## Steps
 
-1. **Log and calendar.** Enter the response in the Discovery Index (`Party | Discovery | Date | Notes`). If no response came by the due date, note that objections are waived (Rule 193.2(e)) and unanswered RFAs are deemed admitted (Rule 198.2(c)): those are used, not compelled.
+1. **Log and calendar.** Enter the response in the Discovery Index (`Party | Discovery | Date | Notes`). If no response came by the due date, note that objections are waived (Rule 193.2(e)) and unanswered RFAs are deemed admitted (Rule 198.2(c)): those are used, not compelled. A deemed admission of a non-merits fact may be used; one that would decide the merits supports summary judgment or trial only with evidence of flagrant bad faith or callous disregard for the rules (Marino v. King, `[UNVERIFIED]`); the attorney decides.
 2. **Build the review sheet** (`templates/written-discovery-review.md`): one row per request under the section row `[Party] [Written Response] [Date of Response]`, every column filled, each row coded from `references/review-codes.md`, and Hot (Y/N) with a reason for the requests that matter to liability or damages.
 3. **Rank.** Lead with the Hot rows and the clean wins (no answer, waived objections, privilege objected to instead of withheld, missing disclosures, documents shown to exist). Drop rows the firm would lose at a Rule 193.4 hearing.
 4. **Send the deficiency letter** (`templates/deficiency-letter.md`): grouped Rogs, RFP, RFA, request by request, each with the defect, the rule and the cure, a date to respond, and an offer of a call. Then call. Record every attempt.

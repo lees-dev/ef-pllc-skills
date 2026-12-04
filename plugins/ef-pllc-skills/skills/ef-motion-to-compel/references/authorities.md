@@ -20,13 +20,13 @@ Sources:
 | 191.4(b)(2), (c)(2) | Discovery motions are filed; discovery materials may be filed in support of a motion. |
 | 192.3(a), (c), (f), (h), (j) | Scope (not privileged, relevant to the subject matter; inadmissibility no objection if reasonably calculated to lead to admissible evidence); persons with knowledge; insurance agreements; witness statements; contentions. |
 | 192.4 | The court should limit discovery that is cumulative or whose burden outweighs its likely benefit. |
-| 192.5(c) | What is not work product even if prepared for litigation: persons with knowledge, witness statements, photographs of underlying facts, trial exhibits, expert information. |
+| 192.5(c) | What is not work product even if prepared for litigation: (1) information discoverable under Rule 192.3 about experts, trial witnesses, witness statements and contentions; (2) trial exhibits ordered disclosed under Rule 166 or 190.4; (3) the name, address and telephone number of any potential party or person with knowledge of relevant facts; (4) any photograph or electronic image of underlying facts, or one a party intends to offer; (5) work product within an exception to the lawyer-client privilege in TRE 503(d). |
 | 193.1 | Duty to make a complete response on all information reasonably available. |
 | 193.2(a), (b), (e), (f) | Objections must state a specific basis and the extent of refusal; comply with the rest; late objections, or objections obscured by numerous unfounded ones, are waived; privilege is not an objection. |
 | 193.3(a), (b) | Withholding statement; on written request, a description of withheld items within 15 days with a specific privilege for each. |
 | 193.4(a), (b) | Any party may request a hearing on objections or privilege at any reasonable time; the objecting party must present evidence (affidavits served at least 7 days before); in camera review; overruled material produced within 30 days of the ruling or as ordered. |
 | 193.5, 193.6 | Duty to supplement; exclusion of untimely disclosed evidence and witnesses. |
-| 194.1, 194.2(a), (b)(7) | Required disclosures without request, within 30 days after the filing of the first answer or general appearance; insurance agreements among them. |
+| 194.1, 194.2(a), (b)(7) | Required disclosures without request, within 30 days after the filing of the first answer or general appearance, or, for a party first served or joined after that, 30 days after it was served or joined; insurance agreements among them. |
 | 194.5 | No objection or work-product assertion to a required disclosure. |
 | Comment to 2021 change to Rule 194 | A party is not excused from its disclosures because it has not fully investigated, challenges another party's disclosures, or another party has not disclosed; disclosures must be signed, complete, served and supplemented like other written discovery. The firm's TRCP 194 motions rely on this comment. |
 | 196.2(b), 196.3(a), 196.4 | Production response must say what will be produced and when, or that a diligent search found nothing; production at the stated time and place; electronic data specifically requested and produced as reasonably available. |

@@ -70,7 +70,7 @@ The strongest rules come from Def itself (7, 8, 9, and Def's witnesses under 6),
 | Statute or regulation | Court's charge if negligence per se is submitted; otherwise as evidence of the standard of care through a witness | Ask the attorney whether to plead and submit negligence per se |
 | Def's manual, policy, training | Opposing party's statement (TRE 801(e)(2)); business record (TRE 803(6)); authenticated by Def's production (TRCP 193.7) | Get the witness to adopt it in deposition |
 | Def's witness's admission | Deposition testimony in the same proceeding (TRE 801(e)(3)); party statement (TRE 801(e)(2)) | Cite page:line |
-| Industry text, handbook, literature | Learned treatise: read to the jury, not received as an exhibit, once established as a reliable authority (TRE 803(18)) | Lay the reliability foundation through an expert or Def's own witness |
+| Industry text, handbook, literature | Learned treatise: read to the jury, not received as an exhibit, once established as a reliable authority (TRE 803(18)) | Call it to the attention of an expert on cross-examination, or have an expert rely on it on direct, and establish its reliability by that expert's admission or testimony, another expert's testimony, or judicial notice (TRE 803(18)). A lay witness, such as Def's driver, cannot lay that foundation; use a party admission or adoption instead (TRE 801(e)(2)). |
 | Expert testimony | TRE 702 to 705 | Designated in time (DEW) |
 | Common sense | Argument within the evidence | Use sparingly; always pair with a sourced rule |
 
@@ -106,8 +106,8 @@ For each, record what the jury needs to understand, who will teach it (which wit
 
 The Anchors sheet looks for opportunities to put large numbers in front of the jury to which the non-economic damages can be tied. Columns: Legal Issues & Elements & Fact Issues | Note (CF) | Evidence | Evidence in Case | Case Law.
 
-- Start from this plaintiff's evidence: life expectancy and the years ahead; the days, nights and hours of pain the records and witnesses describe; the economic figures in evidence (billed and paid medical expenses, the life care plan, lost earning capacity), each with its source.
-- Texas law now requires that a non-economic damages argument be rationally connected to the evidence of the injury; unconnected comparisons are improper (see the damages-argument case in `authorities.md`). Any anchor from outside the evidence goes to Open items for the attorney's decision.
+- Start from this plaintiff's evidence: life expectancy and the years ahead; the days, nights and hours of pain the records and witnesses describe; the economic figures in evidence (medical expenses actually paid or incurred, never billed charges beyond that, which are inadmissible: CPRC 41.0105; Haygood v. De Escabedo; the life care plan; lost earning capacity), each with its source.
+- The Gregory v. Chohan plurality (Tex. 2023), which courts have followed, requires that a non-economic damages argument be rationally connected to the evidence of the injury, and treats unconnected comparisons as improper (see `authorities.md`; no part of that opinion drew five votes, so it is persuasive, not a majority holding). Any anchor from outside the evidence goes to Open items for the attorney's decision.
 - Every anchor states its source and the element of damages it supports.
 
 ## 10. Theory & Law

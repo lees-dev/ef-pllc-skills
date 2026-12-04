@@ -24,7 +24,7 @@ One line per entry, in date order. `{{CLIENT}}` is the client's name exactly as 
 | {{DATE}} | {{day}} | `{{CLIENT}} - [Deadline] Mediation` | DCO item 3. | |
 | {{DATE}} | {{day}} | `{{CLIENT}} - [Reminder; 90 Days] Discovery (See Notes)` | DCO item 4; notes: last day to serve written discovery {{DATE}}; non-party subpoenas by end minus 30 (TRCP 205.3(a)). | |
 | {{DATE}} | {{day}} | `{{CLIENT}} - [Deadline] Discovery` | DCO item 4. | |
-| {{DATE}} | {{day}} | `{{CLIENT}} - [Deadline] Dispositive Motions (last day to file)` | TRCP 166a(g)(1) (2026): heard-by date {{DATE}} minus 35. Added by this skill; the calculator's 21-day reminder reflects the former rule. Attorney to confirm. | added |
+| {{DATE}} | {{day}} | `{{CLIENT}} - [Deadline] Dispositive Motions (last day to file)` | TRCP 166a(g)(1) (2026): heard-by date {{DATE}} minus 36 (no setting within 35 days after filing; day 36 is the earliest). Added by this skill; the calculator's 21-day reminder reflects the former rule. Attorney to confirm. | added |
 | {{DATE}} | {{day}} | `{{CLIENT}} - [Reminder; 21 Days] Dispositive Motions (MUST file dispositive motions TRCP 166a(c))` | The firm's calculator line; see the added entry above. | |
 | {{DATE}} | {{day}} | `{{CLIENT}} - [Deadline] Dispositive Motions` | DCO item 5(b), heard by. | |
 | {{DATE}} | {{day}} | `{{CLIENT}} - [Reminder; 30 Days] Expert Challenge` | DCO item 6. | |

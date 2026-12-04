@@ -54,7 +54,7 @@ The rules never to miss. The full sheet-by-sheet guide is in `references/playboo
 - **18.001 Filed.** `Y` only when the 18.001 affidavit covering that record was served and its notice (the firm's NOFA) filed; the date goes in the Client Evidence Checklist's `18.001 Filed Date`.
 - **Photo.** The first column of the visual sheets holds an image (the person, the page, the scene, the vehicle), not text. You cannot place images: leave it blank and list suggested images, with their source, under Open items.
 - **CF.** "CF" columns cross-reference another sheet or document: `CF <Sheet>: <item> (<Bates or page>)`.
-- **Witness Index flags.** `Deposed` Y/N (the firm's most-used flag), `Disclosed?` (by whom and in which disclosure), `Subpoena Range?` (Texas 150 miles, federal 100 miles; give the residence county and courthouse county or say "unknown").
+- **Witness Index flags.** `Deposed` Y/N (the firm's most-used flag), `Disclosed?` (by whom and in which disclosure), `Subpoena Range?` (Texas 150 miles, TRCP 176.3(a); federal 100 miles, or anywhere in the state for a party, a party's officer, or a trial witness who would not incur substantial expense, FRCP 45(c)(1)(B); give the residence county and courthouse county or say "unknown").
 - **Every row cites its source.** No source, no row.
 
 ## Output

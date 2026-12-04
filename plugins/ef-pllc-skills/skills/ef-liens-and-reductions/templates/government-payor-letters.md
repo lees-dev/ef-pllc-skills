@@ -53,7 +53,7 @@ After removing these charges, please issue an updated summary. (Medicare: one di
 
 File name: `YY.MM.DD Ltr to {{AGENCY}}; {{CLIENT}} - Settlement Information`
 
-Medicare deadlines, calendared on the day of settlement (42 CFR 411.39(c)(1)(vii)-(viii)): if the final conditional payment amount is being taken from the portal, download or request the time-stamped summary within 3 days of the settlement date, with every dispute already resolved; and submit this settlement information through the portal within 30 days of securing the settlement, or the portal's final conditional payment amount is void. Settlement date {{SETTLEMENT_DATE}}; 3-day date {{DATE}}; 30-day date {{DATE}}.
+Medicare deadlines (42 U.S.C. 1395y(b)(2)(B)(vii)(III); 42 CFR 411.39(c)(1)(vii)-(viii)): if the final conditional payment amount is being taken from the portal, it must be planned before the settlement: with every dispute already resolved, download or request the time-stamped summary no more than 3 business days before the settlement date, and settle inside that window. After settlement, submit this settlement information through the portal within 30 days of securing the settlement, or the portal's final conditional payment amount is void. Expected settlement date {{SETTLEMENT_DATE}}; summary downloaded {{DATE}} ({{N}} business days before); 30-day date {{DATE}}.
 
 Re: {{CLIENT_NAME}} | {{ID}} | Date/Injury: {{DOI}} | Case ID: {{CASE_ID}}
 

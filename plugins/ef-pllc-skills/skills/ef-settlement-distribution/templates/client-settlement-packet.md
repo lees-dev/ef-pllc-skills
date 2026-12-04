@@ -85,11 +85,11 @@ Unprotected Bills (1):
 Acknowledgments (the firm's standard terms, in plain words):
 
 1. I have read this Settlement Statement. I approve the settlement and the payment or withholding of each amount listed above.
-2. I will not receive any more money from anyone because of the injuries I sustained in the incident on or about {{DOI}}.
+2. {{IF NO OTHER CLAIM REMAINS: I understand that this settlement ends my claims for the injuries I sustained in the incident on or about {{DOI}}, and I will not receive any more money from the parties released.}} {{IF ANOTHER CLAIM REMAINS (UM/UIM, PIP, another defendant): This settlement resolves my claims against {{RELEASED PARTIES}} only; my claim against {{REMAINING}} continues.}}
 3. Any outstanding medical bills for treatment of this incident that are not listed above remain my responsibility. {{FIRM_NAME}} {{and CO_COUNSEL}} apportioned the settlement as I requested.
 4. My attorney will not pay any medical bill out of the settlement other than those listed on this statement. If more medical bills arrive after the settlement is final and the funds are disbursed, I am responsible for paying them.
 5. I SPECIFICALLY RELEASE MY ATTORNEYS FROM PAYING ANY MEDICAL BILL NOT LISTED AND WITHHELD ON THIS SETTLEMENT STATEMENT.
-6. If my health insurance, workers' compensation, Medicaid or Medicare paid my medical bills or other benefits, they may have a right of subrogation, meaning a right to be repaid from my recovery. I understand that any such insurer or government payor must be repaid by law. If I am told later of such an interest, I will pay it and indemnify my attorneys against it. If more lien notices or bills arrive after the settlement is final and the funds are disbursed, I am responsible for paying all liens.
+6. If my health insurance, workers' compensation, Medicaid or Medicare paid my medical bills or other benefits, they may have a right to be repaid from my recovery, to the extent the law and their contract allow. I will pay any valid claim as finally resolved, and my attorneys will contest any claim that is invalid or excessive (for example, a claim limited by CPRC Chapter 140 or waived by the payor). If I am told later of a valid interest, I will pay it and indemnify my attorneys against it. If more lien notices or bills arrive after the settlement is final and the funds are disbursed, I am responsible for paying all liens.
 
 ACCEPTED AND APPROVED:
 

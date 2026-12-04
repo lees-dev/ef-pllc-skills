@@ -72,7 +72,7 @@ Add these when they apply, each marked as rule-derived and for the attorney to c
 | Expert designation with no DCO date | TRCP 195.2 | end of discovery | party seeking affirmative relief: 90 days before; all others: 60 days before |
 | End of discovery with no DCO date (Level 2) | TRCP 190.3(b)(1)(A) | first initial disclosures due; trial | the earlier of 30 days before trial or nine months after the first initial disclosures were due |
 | Last day to serve written discovery | TRCP 196.2, 197.2, 198.2; the DCO's discovery paragraph | end of discovery | end minus 30 (minus 33 if served by mail) |
-| Last day to file an MSJ to be heard by the DCO date | TRCP 166a(g)(1) (2026) | DCO dispositive-motion hearing deadline | hearing deadline minus 35 days; the court must set it within 60 days after filing (90 in the listed cases) |
+| Last day to file an MSJ to be heard by the DCO date | TRCP 166a(g)(1) (2026) | DCO dispositive-motion hearing deadline | hearing deadline minus 36 days (the hearing may not be set within the 35 days after filing, and the filing day is not counted (TRCP 4), so day 36 is the earliest setting); the court must set it within 60 days after filing (90 in the listed cases) |
 | Our response to a defense MSJ | TRCP 166a(d)(1) (2026) | the motion's filing | filed + 21 days, unless leave or agreement |
 | Our reply to an MSJ response | TRCP 166a(e)(1) (2026) | the response's filing | filed + 7 days |
 | Pretrial disclosures (witnesses, exhibits) | TRCP 194.4(b) | trial date | at least 30 days before trial unless the court orders otherwise |
@@ -118,6 +118,6 @@ Fill `Status | Date | Initials | Notes` for these rows of the main workbook's Ca
 
 Tell the attorney; do not change the firm's calculator.
 
-1. **Dispositive motions.** The calculator's 21-day reminder "(MUST file dispositive motions TRCP 166a(c))" reflects the former rule (a motion filed at least 21 days before its hearing). Under the 2026 rewrite a hearing or submission cannot be set within 35 days after filing (166a(g)(1)), and the response is due 21 days after filing (166a(d)(1)). Calendar the "last day to file" at hearing deadline minus 35, and the response deadline on any defense motion. The attorney confirms the effective date of the rewrite and which version governs a motion pending across it.
+1. **Dispositive motions.** The calculator's 21-day reminder "(MUST file dispositive motions TRCP 166a(c))" reflects the former rule (a motion filed at least 21 days before its hearing). Under the 2026 rewrite a hearing or submission cannot be set within 35 days after filing (166a(g)(1)), and the response is due 21 days after filing (166a(d)(1)). Calendar the "last day to file" at hearing deadline minus 36 (day 36 after filing is the earliest permitted setting), and the response deadline on any defense motion. The attorney confirms the effective date of the rewrite and which version governs a motion pending across it.
 2. **NOFA.** The calculator counts from the answer's filing, as the statute does; the Case Checklist's row says "answer is due". Use the filing date, and the earlier expert designation date where it comes first.
 3. **SOL.** Incident + 730 days is one day short of the anniversary when the period crosses February 29. That is the conservative side; keep it, and record the statutory anniversary in the entry body.

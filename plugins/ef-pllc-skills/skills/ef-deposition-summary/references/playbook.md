@@ -55,7 +55,7 @@ The firm has said it would rather keep deposition summaries in Excel, with hyper
 ## 6. Objections, colloquy and instructions
 
 - Leave out objections (`Objection, form`, `leading`, `non-responsive`), speaking objections, scheduling, breaks and exhibit-handling talk. They matter only at designation time, where attorney objections inside a designated range are excluded from what is read or played.
-- Keep every instruction not to answer, in its own list: the question (short paraphrase), the ground stated (privilege, court order or rule, abusive or misleading question, to secure a ruling: TRCP 199.5(f)), the cite, and whether the question was answered later. Flag any instruction that gave no ground or a ground outside 199.5(f); a hearing can be requested at any reasonable time (TRCP 199.6).
+- Keep every instruction not to answer, in its own list: the question (short paraphrase), the ground stated (privilege, court order or rule, abusive question, any answer necessarily misleading, to secure a ruling: TRCP 199.5(f)), the cite, and whether the question was answered later. Flag any instruction that gave no ground or a ground outside 199.5(f), including one given only because a question was confusing or "misleading" when an answer was possible (a form objection is the remedy then); a hearing can be requested at any reasonable time (TRCP 199.6).
 - Note suspensions of the deposition (TRCP 199.5(g)) and on-the-record agreements between counsel (for example to leave the deposition open or to produce documents). An agreement is cited and listed in Open items; whether it binds is for the attorney (TRCP 11).
 
 ## 7. Notable Admissions

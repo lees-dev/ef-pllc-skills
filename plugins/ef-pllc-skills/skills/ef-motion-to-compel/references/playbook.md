@@ -24,7 +24,7 @@ Across the defendants' response sets the firm received, the recurring problems a
 5. Motion, PO, NOH/NOS; e-file; calendar.
 6. Ruling; compliance date; review the new production; Rule 215.2 if the order is ignored.
 
-Required disclosures follow the same path, faster: they were due 30 days after the first answer or general appearance (Rule 194.2(a)), allow no objection (Rule 194.5), and are not excused because the defendant has not finished investigating or says the client's disclosures are deficient (comment to the 2021 change to Rule 194). The firm's "Motion to Compel TRCP 194 Required Disclosures" (11 matters) follows this order: the rule's text; "The Court Should Compel Defendants to Comply with Mandatory Discovery Obligations"; the due date and the emails exchanged; the comment; the request for fees; "The Court should grant Plaintiff's motion."
+Required disclosures follow the same path, faster: they were due 30 days after the first answer or general appearance, or, for a party first served or joined after that, 30 days after it was served or joined (Rule 194.2(a)), allow no objection (Rule 194.5), and are not excused because the defendant has not finished investigating or says the client's disclosures are deficient (comment to the 2021 change to Rule 194). The firm's "Motion to Compel TRCP 194 Required Disclosures" (11 matters) follows this order: the rule's text; "The Court Should Compel Defendants to Comply with Mandatory Discovery Obligations"; the due date and the emails exchanged; the comment; the request for fees; "The Court should grant Plaintiff's motion."
 
 ## 3. The Written Discovery Review sheet
 

@@ -18,7 +18,7 @@ File name: `YY.MM.DD Memo; Review of Def Counteraffidavit ({{COUNTERAFFIANT}}) -
 | Partial? Which of our charges stay uncontroverted? | {{list and total}} | |
 | Reliability problems for a separate Robinson motion or cross-examination | {{list}} | |
 
-Recommendation (attorney decides): {{move to strike on (f) grounds / designate an expert on the controverted charges / both}}. Hard stop: plaintiff's designation deadline `{{PLF_DEW}}`. Expert options: the treating providers, a billing expert.
+Recommendation (attorney decides): {{move to strike on (f) grounds / designate an expert on the controverted charges / both}}. Plaintiff's designation deadline `{{PLF_DEW}}` ({{passed / not passed}}); if it has passed, an amended or supplemental designation and, where needed, a motion for leave (TRCP 193.5, 193.6, 195.6). Expert options: the treating providers, a billing expert.
 
 If partial: prepare the redacted itemized statement (controverted items removed, item by item) so the uncontroverted charges go to the jury on the affidavit (the Nelapatla decision, No. 23-0953).
 
@@ -54,8 +54,10 @@ III. ARGUMENT (only the grounds that apply)
       Plaintiff will offer with the controverted items redacted.
 
 IV. PRAYER
-   Strike the counteraffidavit [in whole / as to {{items}}]; alternatively, hold
-   that the uncontroverted charges are established by the affidavits.
+   Strike the counteraffidavit [in whole / as to {{items}}]; alternatively, rule
+   that the affidavits, with the controverted items redacted, remain admissible
+   and are sufficient (not conclusive) evidence of the reasonableness and
+   necessity of the uncontroverted charges.
 
 CERTIFICATE OF CONFERENCE
 CERTIFICATE OF SERVICE

@@ -26,7 +26,7 @@ I have reviewed {{DEFENDANT_SHORT}}'s responses to Plaintiff's {{ORDINAL}} {{SET
 
 **Disclosures** {{if applicable}}
 
-- {{e.g. "Your required disclosures were due {{DATE}}, 30 days after your answer (TRCP 194.2(a)), and no objection is permitted to them (TRCP 194.5). Please serve complete disclosures, including any insurance agreement (TRCP 194.2(b)(7))."}}
+- {{e.g. "Your required disclosures were due {{DATE}}, {{30 days after the filing of the first answer or general appearance / 30 days after you were served or joined}} (TRCP 194.2(a)), and no objection is permitted to them (TRCP 194.5). Please serve complete disclosures, including any insurance agreement (TRCP 194.2(b)(7))."}}
 
 Please respond in writing by {{DATE}}. I am available to confer by phone on {{DATES_TIMES}}; if we cannot resolve these items, Plaintiff will ask the Court to compel the responses and strike the objections, and will request expenses under TRCP 215.1(d).
 

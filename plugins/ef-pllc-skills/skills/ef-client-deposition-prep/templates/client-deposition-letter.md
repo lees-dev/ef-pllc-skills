@@ -50,7 +50,7 @@ Each side in a lawsuit has the right to question the other side's party under oa
 21. **Ask for clarification.** "I do not understand the question. Could you please clarify it?" or "Please rephrase the question."
 22. **Ask to see documents.** If you are asked about a document, ask to see it and read it before you answer.
 23. **Keep it short.** Answer directly and briefly, then stop talking.
-24. **Instructions not to answer.** Your lawyer may tell you not to answer. The rules allow that only to protect a privilege, to follow a court order or the rules, to protect you from an abusive or misleading question, or to get a ruling from the judge.
+24. **Instructions not to answer.** Your lawyer may tell you not to answer. The rules allow that only to protect a privilege, to follow a court order or the rules, to protect you from an abusive question or from one that any answer would make misleading, or to get a ruling from the judge.
 25. **Keep your temper.** If you get angry, you will not think clearly, and that helps the other side.
 26. **Privileged matters.** Do not testify about your conversations with your lawyers or about documents prepared for your case. We will talk about this at our meeting.
 27. **No rumours.** Do not repeat rumours or gossip. Say only what you saw, did or heard yourself.

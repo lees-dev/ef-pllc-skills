@@ -26,7 +26,7 @@ Anchor opportunities: evidence-based numbers to which the non-economic damages c
 
 | Legal Issues & Elements & Fact Issues | Note (CF) | Evidence | Evidence in Case | Case Law |
 |---|---|---|---|---|
-| {{DAMAGES_ELEMENT}} | {{CROSS_REFERENCE}} | {{e.g. life expectancy; duration of pain; billed and paid medical; life care plan total}} | {{EXHIBIT / p:l}} | {{damages-argument case; [UNVERIFIED] until checked}} |
+| {{DAMAGES_ELEMENT}} | {{CROSS_REFERENCE}} | {{e.g. life expectancy; duration of pain; paid or incurred medical (CPRC 41.0105), never billed charges; life care plan total}} | {{EXHIBIT / p:l}} | {{damages-argument case; [UNVERIFIED] until checked}} |
 
 Amounts appear only as `{{AMOUNT}}` taken from the cited exhibit.
 

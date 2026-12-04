@@ -27,7 +27,7 @@ Every date below is a proposal. **Attorney to confirm each against the court's o
 | 3 | Mediation | completed by | {{DATE}} | | | |
 | 4 | Discovery | completed by | {{DATE}} | last day to serve written discovery: {{DATE}} | | |
 | 5(a) | Dispositive Motions: no-evidence MSJ not heard before | not before | {{DATE}} | | | |
-| 5(b) | Dispositive Motions | heard by | {{DATE}} | {{DATE minus 35}} (TRCP 166a(g)(1)) | | |
+| 5(b) | Dispositive Motions | heard by | {{DATE}} | {{DATE minus 36}} (TRCP 166a(g)(1); TRCP 4) | | |
 | 6 | Expert Challenge | heard / filed by | {{DATE}} | {{if heard by: last day to file}} | | |
 | 7 | Pleadings | filed by | {{DATE}} | | | |
 | 8 | Docket Call | appear on | {{DATE}} | | | |
