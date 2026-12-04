@@ -17,3 +17,9 @@ Column order is the workbook's. One row per subpoena or DWQ; in a multi-plaintif
 - **Received by OC**: the date on the COD or NOD (the issuing party has the records).
 - **Produced by OC**: the date the records reached us after the TRCP 203/205 request.
 - **Notes**: status of any limit or motion; agreed terms; which indexes were updated; which experts received the records.
+
+---
+Open items for attorney review
+- {{NOTICES TO QUASH OR LIMIT, WITH THE DEADLINE}}
+- {{WAIVERS ASKED FOR AND NOT APPROVED}}
+- {{TRCP 203/205 REQUESTS STILL UNANSWERED}}

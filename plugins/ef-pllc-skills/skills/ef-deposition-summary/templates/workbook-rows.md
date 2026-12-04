@@ -28,3 +28,9 @@ Sheet: `{{Plf's / Def's}} Deposition Designations - {{DEPONENT}}` (sheet 1 for P
 | {{Liability / Causation / Damages: element}} | {{045:12 - 046:03}} | {{testimony in brief; video clip and run time}} | | {{why it matters}} | {{objection made on the record inside the range, or blank}} | {{likely fairness counter-cut, page:line}} | {{Ex. #; witness; Med Chron row}} |
 
 These are proposals for the attorney. Filing, counter-designations, objections and de-designations go through `ef-trial-outline` on the dates in the court's pretrial or trial preparation order.
+
+---
+Open items for attorney review
+- {{RANGES WHOSE MEANING OR CONTEXT IS UNCLEAR}}
+- {{EXHIBITS MENTIONED BUT NOT SUPPLIED}}
+- {{DESIGNATIONS TO APPROVE OR DROP}}

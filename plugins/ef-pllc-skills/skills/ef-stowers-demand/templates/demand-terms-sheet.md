@@ -79,3 +79,10 @@ Lien term in the demand: firm standard indemnity and settlement-agreement langua
 | Reasonable time (date and time stated; days counted) | | |
 | Liability evidence attached (every exhibit with Bates) | | |
 | Clear liability (each rule sourced, each violation cited) | | |
+
+---
+Open items for attorney review
+- {{AMOUNT, DEADLINE AND DELIVERY TO APPROVE}}
+- {{LIMITS OR REMAINING LIMITS NOT YET DOCUMENTED}}
+- {{INSUREDS OR CARRIERS NOT CONFIRMED}}
+- {{LIENS AND ANY MEDICARE OR MEDICAID INTEREST}}

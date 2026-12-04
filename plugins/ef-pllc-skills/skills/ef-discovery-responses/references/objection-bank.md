@@ -64,10 +64,10 @@ Each entry: when to use it, the wording, what to answer after it, and when not t
 
 ## O-10 Trial witnesses and exhibits asked for early
 
-- **Use when:** an interrogatory asks for every witness the client will call or every exhibit to be offered, before the pretrial disclosure date.
-- **Wording:** "Plaintiff objects to this request as premature: trial witnesses and exhibits will be disclosed as Rule 194.4 and the docket control order require."
-- **Then:** "Subject to and without waiving the foregoing, see Plaintiff's disclosures and any pretrial filings."
-- **Note:** the firm's form calls this "violative of the work product privilege". Rule 192.3(d) makes trial witnesses discoverable and Rule 192.5(c)(1) excludes them from work product; keep the timing objection and drop the privilege label unless the attorney decides otherwise.
+- **Witnesses: answer, do not object.** Rule 192.3(d) makes the name, address and telephone number of every person expected to be called at trial discoverable now. Answer with the persons the client currently expects to call, and supplement as that changes (Rule 193.5). Only rebuttal or impeaching witnesses whose need cannot reasonably be anticipated before trial fall outside the rule. A "premature" objection to the witnesses part of the request is not available.
+- **Wording (witnesses):** "Plaintiff currently expects to call the following persons at trial: {{NAME, ADDRESS, TELEPHONE or "see Plaintiff's disclosures, persons with knowledge, items {{N}}"}}. Plaintiff will supplement this answer as Rule 193.5 requires."
+- **Exhibits: an attorney decision.** The attorney's selection of trial exhibits is work product until the court orders exhibits disclosed under Rule 166 or 190.4 (Rule 192.5(c)(2)), and the exhibit list is due with the pretrial disclosures (Rule 194.4) or as the docket control order sets. Where the attorney chooses to object, the wording is: "Plaintiff objects to identifying the exhibits it will offer at trial before the court orders their disclosure; the attorney's selection is work product (Rule 192.5(a), (c)(2)). Plaintiff will disclose its trial exhibits as Rule 194.4 and the docket control order require." Documents themselves are still produced in response to proper requests for production.
+- **Note:** the firm's form objects to the whole request, witnesses included, as "violative of the work product privilege". Rule 192.3(d) makes trial witnesses discoverable and Rule 192.5(c)(1) excludes them from work product, so drop that objection for witnesses.
 
 ## O-11 The defendant's own records
 

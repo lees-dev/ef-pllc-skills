@@ -1,6 +1,6 @@
 ---
 name: ef-economic-damages
-description: Use when asked to build or update a client's Economic Damages spreadsheet (medical paid or incurred, reductions, liens, Medicare or Medicaid, wage loss, property damage) or run its settlement roll-up.
+description: Use when asked to build or update a client's Economic Damages spreadsheet (medical paid or incurred, reductions, liens, Medicare or Medicaid, wage loss, property damage) or its settlement roll-up.
 metadata:
   version: "0.1.0"
   updated: "2026-12-04"

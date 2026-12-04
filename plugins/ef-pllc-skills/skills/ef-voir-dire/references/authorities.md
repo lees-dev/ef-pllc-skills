@@ -24,6 +24,7 @@ Official sources, checked 2026-12-04:
 | Gov't Code §62.102 | General qualifications for jury service. |
 | Gov't Code §62.105(4) | A person is disqualified to serve in a particular case if biased or prejudiced for or against a party. |
 | Gov't Code §62.0132 | The statewide juror questionnaire sent with the summons; confidential, but available to the judge and to the parties and their attorneys in the case. |
+| CPRC §41.003 | Exemplary damages require clear and convincing proof of fraud, malice or gross negligence; the burden cannot be shifted or met by evidence of ordinary negligence; the jury must be unanimous on liability for and the amount of exemplary damages. |
 | CPRC §41.008(e) | The jury may not be told about the exemplary damages limit, including during voir dire. Ask about attitudes toward caps; never mention the statutory limit. |
 
 ## Cases

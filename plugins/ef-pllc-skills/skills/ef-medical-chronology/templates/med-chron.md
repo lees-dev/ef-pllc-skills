@@ -74,3 +74,9 @@ Source: {{DOCUMENT_NAME}}, p. {{PAGE}} (Bates {{BATES}})
 ```
 
 Drop the sections the record does not have; never invent a label the record does not use.
+
+---
+Open items for attorney review
+- {{RECORDS NOT YET RECEIVED OR INCOMPLETE (GAPS IN DATES OF SERVICE)}}
+- {{ENTRIES WITHOUT A SOURCE PAGE}}
+- {{ISSUES FLAGGED (PRE-EXISTING, GAPS, ALTERNATE CAUSES) FOR THE ATTORNEY'S JUDGEMENT}}
