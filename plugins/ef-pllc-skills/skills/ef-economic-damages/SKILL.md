@@ -1,0 +1,75 @@
+---
+name: ef-economic-damages
+description: Use when asked to build or update a client's Economic Damages spreadsheet (medical paid or incurred, reductions, liens, Medicare or Medicaid, wage loss, property damage) or run its settlement roll-up.
+metadata:
+  version: "0.1.0"
+  updated: "2026-12-04"
+---
+
+# Economic Damages spreadsheet
+
+> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's blank Economic Damages template, the Client Evidence Checklist and Case Checklist sheets of the main case workbook, the Settlement SOP, and 769 Economic Damages sheets across 163 matters (327 filled, in 121 matters; counts only).
+
+## What this does
+
+Builds or updates `0 - Economic Damages Spreadsheet. {{CLIENT}}` in the firm's template: one row per healthcare provider with what was billed, paid, owed and written off; the proposed reductions of the amounts owed, the health-insurer liens and the Medicare or Medicaid claims; the client's Paid/Incurred total; child support, loans, property damage, wage loss and other economic losses; and, once there is an offer or a settlement, the roll-up from gross settlement to client share. It also drafts the "amount and method of calculating economic damages" paragraph for the client's disclosures.
+
+It does not send or negotiate reduction requests or lien payoffs (ef-liens-and-reductions), prepare the settlement distribution statement or final accounting (ef-settlement-distribution), prepare 18.001 affidavits (ef-18001-affidavits), or order records (ef-records-request).
+
+## Before you start
+
+Gather these. If one is missing, ask; if the figure cannot be stated without it, leave the cell at 0 and list it under Open items. Never estimate an amount.
+
+- Each provider's itemized statement and, where served, its billing-records affidavit with the firm's paid / written-off / outstanding breakdown (`M, B, & R Records`).
+- Health-insurer EOBs and any lien or subrogation notice; Medicare conditional-payment or final-demand letters; Medicaid lien letters (`Liens & Subrogation`).
+- Hospital or EMS lien notices, letters of protection (LOPs), and any reduction already approved.
+- Child-support arrears or lien information, and every litigation-funding agreement (FA) with its current payoff.
+- Property damage: repair estimate or invoice, total-loss valuation, rental, out-of-pocket.
+- Wage loss: pay stubs, W-2s or tax returns, employer verification, Social Security earnings, business records (Client Evidence Checklist, "Lost Earning Capacity Lost Wages").
+- For the roll-up only: the gross settlement or offer, the fee percentage in the client's fee contract, the referring attorney's agreed share (POA.CTR.FSA folder), and the case expenses of the firm and of the referring attorney.
+
+## Steps
+
+1. **Start from the blank template**, never another client's sheet. Name it `0 - Economic Damages Spreadsheet. {{CLIENT}}` and set the title `Economic Damages - {{LAST}}, {{FIRST}}`. Keep every column, label and formula where the template puts it (`references/layout.md`).
+2. **One row per provider** (HCP), with Treatment Dates as first and last date of service. Add rows inside the provider block so every total's range still covers them.
+3. **Fill the money columns from the provider's own figures**: Original Price (total charged), Patient Paid (paid by the client or on the client's behalf), Amount Owed (outstanding balance the provider may still collect after adjustments), Insurance/Lien (paid by a health insurer or plan), Medicare/Medicaid (paid by either). Each figure cites its document and page.
+4. **Reconcile.** Original Price must equal Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + amounts written off. Any difference, and every write-off, goes in Notes/EOB Varriance with its source.
+5. **Set the proposed reductions.** Amount Owed: 70% reduction unless the attorney sets another (Playbook). Insurance/Lien and Medicare/Medicaid: no reduction until there is a basis (statute, plan terms, procurement costs or an approved reduction).
+6. **Fill the other economic losses**: child support and loans (from payoff letters), property damage, wage loss or business interruption, miscellaneous.
+7. **Check the totals** (`Paid/Incurred`, `Total Economic Damages`) by hand against the column sums.
+8. **Roll up a settlement** only when the attorney gives a gross figure: fee at the contract rate, referring attorney share, case expenses, child support, loans, medical bills, client share.
+9. **Draft the disclosure paragraph** if asked (`templates/damages-disclosure.md`).
+10. **Hand over** with the review note (`templates/economic-damages.md`), including the template checks below.
+
+## Playbook
+
+Full rules in `references/playbook.md`. The ones never to miss:
+
+- **Paid or incurred.** Recoverable past medical expenses are what was actually paid or incurred by or on behalf of the client (CPRC § 41.0105). Written-off amounts are not. The template's `Paid/Incurred` cell adds Patient Paid, Amount Owed, Insurance/Lien and Medicare/Medicaid, never Original Price.
+- **70% is the firm's opening reduction request** on amounts owed (Settlement SOP; 1,225 of the firm's reduction cells hold 0.7). For a provider whose charges are exorbitant, run the CPT codes and propose a reduction from them instead (ef-liens-and-reductions).
+- **Figures from documents only.** Every amount cites its bill, ledger, EOB, affidavit, lien letter or payoff, with page. No amount is carried from memory, a phone call or another sheet without a document.
+- **Do not double count a lien.** A hospital or provider lien secures that provider's own balance, already in Amount Owed. Only a payer's reimbursement claim (health plan, Medicare, Medicaid) goes in the lien columns.
+- **The fee follows the contract.** The template says 33%; the firm's sheets also use 40% (79 sheets) and 45% (10). Change the label and the formula together, only from the signed contract.
+- **Template checks.** The template has four formulas that can mislead; flag them every time, never change them silently (`references/layout.md`, "Template checks").
+
+## Output
+
+Fill `templates/economic-damages.md` (the sheet, cell by cell, and the review note) and, when asked, `templates/damages-disclosure.md`. The review note's header reads:
+
+`DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.1.0`
+
+The workbook carries the same label in cell N1, deleted when the attorney approves.
+
+## Verify before you hand it over
+
+- Every provider row cites its sources; every non-zero cell traces to a document and page.
+- For each row: Original Price = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + write-offs (difference explained in Notes/EOB Varriance).
+- Totals recomputed by hand match the template's SUM cells; no provider row sits outside a SUM range.
+- Reduction percentages match the Proposed Amount formulas (the template hard-codes 30%).
+- The fee label and formula match the contract; the referring attorney's share is not deducted twice.
+- Child support, loans and liens come from current payoff letters, dated.
+- Nothing from another matter.
+
+## Open items for attorney review
+
+End every review note with: providers without an itemized bill or affidavit, unreconciled differences, liens and payers without a final figure, reductions not yet approved, the fee rate and referral share to confirm, the template checks that applied, wage and property figures still estimates or undocumented, and citations still `[UNVERIFIED]`.

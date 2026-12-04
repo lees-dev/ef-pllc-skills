@@ -1,0 +1,58 @@
+# Economic Damages spreadsheet and review note
+
+## The sheet (fill the firm's blank template; cells per `references/layout.md`)
+
+File: `0 - Economic Damages Spreadsheet. {{CLIENT}}`  Sheet: `Economic Damages`  N1: `DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.1.0`
+
+A1: `Economic Damages - {{LAST}}, {{FIRST}}`
+
+| HCP | Treatment Dates | Original Price | Patient Paid | Amount Owed | Reduction | Proposed Amount | Insurance/Lien | Lien Reduction | Propsoed Amount | Medicare/Medicaid | Reduction2 | Proposed Amount3 | Notes/EOB Varriance |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| {{PROVIDER}} | {{FIRST_DOS}} - {{LAST_DOS}} | {{AMOUNT}} | {{AMOUNT}} | {{AMOUNT}} | 0.7 | =(E*0.3) | {{AMOUNT}} | 0 | =(H*1) | {{AMOUNT}} | 0 | =(K*1) | Source: {{DOC p.}}; write-off {{AMOUNT}}; {{LOP / lien filed / approved RR}} |
+| Total | | =SUM | =SUM | =SUM | | =SUM | =SUM | | =SUM | =SUM | | =SUM | |
+
+`Paid/Incurred` (B17) `=SUM(D15,E15,H15,K15)`
+
+| Child Support | | Amount Owed | Reduction | Proposed Amount |
+|---|---|---|---|---|
+| {{PAYEE}} | | {{AMOUNT from payoff dated {{DATE}}}} | 0.2 | =(C21*0.8) |
+
+| Loan | | Amount Owed | Reduction | Proposed Amount |
+|---|---|---|---|---|
+| {{FUNDING COMPANY}} | | {{AMOUNT from payoff dated {{DATE}}}} | 0.2 | =(C24*0.8) |
+
+Property Damange: `{{AMOUNT}}` ({{source}}). Wage Loss/Business Interruption: `{{AMOUNT}}` ({{period, rate, gross or net, source}}). Miscellaneous: `{{AMOUNT}}` ({{what, source}}).
+
+`Total Economic Damages` (C35) `=SUM(B17, C27, C30, C33)`
+
+Roll-up (only with an offer or settlement from the attorney): Gross Settlement `{{AMOUNT}}`; Fees (`{{RATE}}`%) `=E37*{{RATE}}`; Referring Attorney `{{0 or AMOUNT, see check 3}}`; Case Expenses `=E52`; Child Support `=E21`; Loan `=E24`; Medical Bills `=SUM(D15,G15, J15,M15)` (see check 2); Client Share `=E37-E38-E41-E45-E39-E43-E44`.
+
+## Review note
+
+DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.1.0
+
+**Client:** {{LAST}}, {{FIRST}}  **Sheet updated through:** {{DATE}}  **File name of this note:** `YY.MM.DD Memo; Economic Damages update - {{LAST}}`
+
+| | Figure | From |
+|---|---|---|
+| Original Price (all providers) | {{AMOUNT}} | C15 |
+| Paid/Incurred | {{AMOUNT}} | B17 |
+| Written off (not recoverable) | {{AMOUNT}} | Notes column |
+| Proposed medical payments (G15 + J15 + M15) | {{AMOUNT}} | |
+| Total Economic Damages | {{AMOUNT}} | C35 |
+
+Per provider: sources used, and whether the row reconciles (Original Price = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + write-offs).
+
+Template checks that applied: {{1 hard-coded 30% / 2 Patient Paid in Medical Bills / 3 referral share / 4 Case Expenses link / fee label}}.
+
+Future medical (not in the template): {{basis and source, or "no life care plan yet"}}.
+
+### Open items for attorney review
+
+- Providers without an itemized bill or billing affidavit: {{list}}
+- Rows that do not reconcile, and by how much: {{list}}
+- Payers or lienholders without a final figure (Medicare final demand, Medicaid, plan): {{list}}
+- Reductions proposed but not approved: {{list}}
+- Fee rate and referring attorney share to confirm from the contract and fee-sharing agreement.
+- Wage and property figures that are estimates or lack documents: {{list}}
+- Citations still `[UNVERIFIED]` in `references/authorities.md` that this figure relies on.
