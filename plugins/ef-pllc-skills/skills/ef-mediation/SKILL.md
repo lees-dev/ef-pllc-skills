@@ -1,0 +1,81 @@
+---
+name: ef-mediation
+description: Use when preparing a case for mediation: net-to-client scenarios, the confidential mediation statement, client prep, tracking the moves, or drafting the mediated settlement or Rule 11 agreement.
+metadata:
+  version: "0.1.0"
+  updated: "2026-12-04"
+---
+
+# Mediation preparation and agreement
+
+> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's mediation spreadsheets (189 across 170 matters), its mediation letters and notes (86 firm drafts across 37 matters), the Economic Damages template, the DCO calculator, the main case workbook's Anchors and Defense Arguments sheets, and CPRC ch. 154.
+
+## What this does
+
+Gets a case ready for mediation the firm's way: the mediation spreadsheet with net-to-client scenarios, the confidential mediation statement to the mediator, the client's letter and prep meeting, the negotiation tracker for the day, and the mediated settlement (Rule 11) agreement signed before anyone leaves. Everything is a draft for the attorney, who alone decides numbers, authority and what the mediator may share.
+
+It does not resolve liens or send reduction requests (`ef-liens-and-reductions`), does not disburse a settlement (`ef-settlement-distribution`), and does not write a Stowers demand (`ef-stowers-demand`).
+
+## Before you start
+
+Gather these. Ask for anything missing; stop if the mediation date or the mediator is unknown.
+
+- The order or agreement setting mediation: date, time, place or Zoom link, mediator, deadline for submissions, fee per party (`ef-deadlines-dco` has the DCO dates).
+- The Economic Damages workbook (medical by provider, paid and incurred, liens, wage loss, property damage) and the Med Chron.
+- The case workbook sheets: Chronology, Defense Arguments, Anchors, Principles & Themes, Rules, Language of Case (`ef-case-workbook`).
+- The fee contract and any fee sharing agreement; the case expense total; funding payoffs and child support.
+- Lien and subrogation amounts, final or estimated (Medicare conditional payments, Medicaid, health plan, hospital liens).
+- The settlement history: every demand (including any Stowers demand and its deadline) and offer, with dates; the insurance tower (every policy and limit, including UM/UIM).
+- Who attends for each side (adjuster or corporate representative with authority).
+
+Never assume a limit, an offer, a lien or the client's authority. Missing items go to Open items.
+
+## Steps
+
+1. **Calendar.** Enter the mediation and the reminders (60 and 30 days) the firm's DCO calculator uses, the submission deadline and the client prep meeting.
+2. **Update the numbers.** Bring the Economic Damages and Reduction Requests sheets current; ask for Medicare conditional payment and plan itemizations now if not yet done (`ef-liens-and-reductions`).
+3. **Build the mediation spreadsheet** (`templates/mediation-spreadsheet.md`): the economic damages, then the net to the client at several gross numbers (the demand, a likely middle, the walk-away floor), with the fee at the contract's rate.
+4. **Draft the confidential mediation statement** (`templates/mediation-statement.md`) from the workbook and Med Chron, every fact cited, marked for what the mediator may share.
+5. **Prepare the presentation** if the attorney wants one (PowerPoint, per the General SOP): the rules, the story, the damage model, the anchors.
+6. **Send the client letter and hold the prep meeting** (`templates/client-mediation-letter.md`). Get the client's settlement authority in writing.
+7. **On the day**, keep the tracker (`templates/mediation-notes.md`): every move in the Plaintiffs | Mid-Point | Defendants table, the defense arguments as relayed, any mediator's proposal and its deadline.
+8. **If it settles**, fill and sign the agreement before leaving (`templates/mediated-settlement-agreement.md`), then hand off to `ef-settlement-distribution`. **If not**, record the impasse, any mediator's proposal, and the follow-up plan (updated demand, Stowers timing, depositions).
+
+## Playbook
+
+The full rules are in `references/playbook.md`. Never miss these:
+
+- **Net to client decides, not gross.** The client sees what they take home at each number, after fees, expenses, liens, loans and child support, from the mediation spreadsheet.
+- **Liens are known before the mediation.** Medicare, Medicaid, plan and hospital-lien numbers set the floor; an unknown lien is an open item, not a zero.
+- **The fee comes from the contract.** The firm's mediation sheets use 33% (40% in some matters); use the contract's rate for the stage reached.
+- **The damage model.** Documents, losses, witnesses, story (General SOP): every number in the statement traces to a record, and the non-economic number is tied to anchors from the evidence.
+- **Know their arguments.** Answer each item on the Defense Arguments sheet, with the record that answers it.
+- **Confidential means confidential.** Communications in the mediation are confidential and not admissible (CPRC 154.073); the mediator shares only what we authorize (154.053). Mark every document.
+- **Sign before you leave.** A settlement is written and signed at the table, with every essential term (TRCP 11; CPRC 154.071).
+
+## Output
+
+Fill the templates the step calls for. Every draft is headed:
+
+`DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.1.0`
+
+The mediation statement also carries `CONFIDENTIAL MEDIATION COMMUNICATION - CPRC 154.073 - FOR THE MEDIATOR ONLY` unless the attorney marks parts shareable. Name files the firm's way (`ef-house-style`), for example `YY.MM.DD Ltr to Mediator; Confidential Mediation Statement` and `YY.MM.DD Ltr to Client; Mediation`.
+
+## Verify before you hand it over
+
+- The date, time, place or link, and the deadlines match the order or the mediator's notice exactly.
+- Every fact in the statement cites its source (document and page, Bates number, or deposition page:line). Every number ties to the Economic Damages or mediation spreadsheet.
+- The net-to-client arithmetic is recomputed at each scenario, with the fee rate and expense order from the contract.
+- Nothing in a client letter or a shareable section states a fact or number the attorney has not approved; nothing from another matter, and no other case's verdict or settlement named.
+- Every authority is verified in `references/authorities.md` or marked `[UNVERIFIED]`.
+
+## Open items for attorney review
+
+End every output with this list:
+
+- Settlement authority and the walk-away number (client's written authority pending?).
+- Liens or payoffs still estimated, and how they move the floor.
+- What the mediator may share with the other side.
+- Insurance tower gaps, UM/UIM consent, and any Stowers deadline running.
+- Agreement terms still open (payment deadline, release terms, confidentiality, court approval for a minor).
+- Citations still `[UNVERIFIED]`, and dates to calendar.
