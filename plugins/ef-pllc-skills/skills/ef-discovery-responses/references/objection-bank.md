@@ -11,12 +11,11 @@ Each entry: when to use it, the wording, what to answer after it, and when not t
 - **Then:** "Subject to and without waiving the foregoing objections, Plaintiff responds as to {{REASONABLE_SCOPE}}: {{ANSWER}}."
 - **Not when:** the request is already limited to the incident, the injuries and a reasonable period.
 
-## O-2 Narrative better suited to deposition
+## O-2 Narrative questions: answer, do not defer
 
-- **Use when:** an interrogatory asks the client to describe at length how the incident happened, every conversation, or a full history.
-- **Wording:** "Plaintiff objects to this interrogatory as requiring a narrative answer better suited to a deposition, and reserves the right to develop this testimony fully at deposition or trial."
-- **Then:** a short, accurate summary, or "see Plaintiff's live petition" for the incident description; deposition testimony "if and when taken".
-- **Not when:** the question asks for a fact the client can state in a line (a date, a name, an employer).
+- **The firm's old form** objects that an interrogatory "requires a narrative answer better suited to a deposition" (48 matters). That is not a ground to withhold an answer: an interrogatory may ask about any matter within the scope of discovery (Rule 197.1), the response must be complete on the information reasonably available (Rule 193.1), and discovery may be taken in any sequence (Rule 192.2(b)). Do not use it.
+- **What to do instead:** answer the question asked, completely and concisely, in the client's own account, with the facts the client knows (how the incident happened, the injuries, the treatment). A concise answer is fine; an answer that leaves out known responsive facts is not, and neither is "see the petition".
+- **Real limits still apply:** if the interrogatory asks the client to marshal all of its proof, use O-3; if it is genuinely overbroad or unduly burdensome, make a specific objection that says why (O-1) and answer the part that is proper.
 
 ## O-3 Marshalling
 
@@ -50,11 +49,11 @@ Each entry: when to use it, the wording, what to answer after it, and when not t
 - **Wording:** "Plaintiff objects to this request to the extent it seeks Social Security records, which are confidential under 42 U.S.C. § 1306(a)."
 - **Note:** the firm's form adds a C.F.R. section that could not be found in the current Code of Federal Regulations. Leave it out unless the attorney supplies a verified current cite.
 
-## O-8 Collateral source and insurance
+## O-8 Payment sources and insurance: no collateral-source objection
 
-- **Use when:** the request asks who paid for treatment (health insurer, PIP, letters of protection, funding companies) or for the client's insurance.
-- **Wording:** "Plaintiff objects to this request as vague, overbroad, and, to the extent it seeks insurance or payment-source information, as violating the collateral source rule."
-- **Then:** answer what the attorney decides is discoverable (for example, paid-or-incurred amounts used in the damages computation). Letters of protection and medical funding are an attorney decision in every case: flag them.
+- **The firm's old form** objects to payment-source and insurance requests "as violating the collateral source rule" (43 matters). Do not use that objection. The collateral source rule limits what reduces damages and what is admitted at trial; it is not a discovery privilege, and inadmissibility at trial is not a ground for objection when the information appears reasonably calculated to lead to admissible evidence (Rule 192.3(a)). Who paid, and what was actually paid or incurred, bears directly on recoverable medical expenses (CPRC 41.0105), and provider rates and letter-of-protection arrangements may bear on the reasonableness of charges and on bias (In re K & L Auto Crushers, LLC, 627 S.W.3d 239 (Tex. 2021) `[UNVERIFIED in this skill]`).
+- **What to do instead:** answer with the paid-or-incurred amounts and the payment sources. Where a request truly reaches beyond the case (all insurance ever held, financial records unrelated to the treatment), make a specific scope or privacy objection that says why, and answer the proper part. Ask for a protective order for confidential terms rather than withholding them.
+- **Attorney decision, every case:** letters of protection and medical funding arrangements. Flag them; the attorney decides what is produced and under what protection. Keep the collateral source rule for trial: a motion in limine on insurance and write-offs (`ef-trial-outline`).
 
 ## O-9 Expert discovery outside Rule 195
 
@@ -71,16 +70,17 @@ Each entry: when to use it, the wording, what to answer after it, and when not t
 
 ## O-11 The defendant's own records
 
-- **Use when:** the request seeks documents the defendant itself created, received or holds (its reports, its correspondence with the client, its photographs).
-- **Wording:** "Plaintiff objects to this request to the extent it seeks documents already in Defendant's possession or generated or received by Defendant; those documents are equally available to Defendant, and a request that Plaintiff identify which of them counsel has gathered seeks counsel's mental impressions and selection, which are core work product (Rule 192.5(b)(1))."
-- **Then:** produce what the client has that the defendant may not (Bates range).
-- **Not when:** the client has documents the defendant does not; produce those.
+- **Use when:** the request seeks documents the defendant itself created, received or holds (its reports, its correspondence with the client, its photographs), or asks the client to identify which of the defendant's documents counsel has gathered.
+- **The rule:** a party must produce every responsive document in its possession, custody or control (Rule 192.3(b)). That the defendant also has a copy is not a ground to withhold it. What is protected is counsel's selection: a request that the client identify which of the defendant's documents counsel has gathered or chosen seeks counsel's mental impressions (core work product, Rule 192.5(b)(1)).
+- **Wording (only for the selection part):** "Plaintiff objects to this request to the extent it asks Plaintiff to identify which of Defendant's documents Plaintiff's counsel has gathered or selected, which would reveal counsel's mental impressions and is core work product (Rule 192.5(b)(1)). Plaintiff is producing all responsive documents in Plaintiff's possession, custody or control at {{BATES_RANGE}}."
+- **Then:** produce everything the client holds, including copies of the defendant's own documents.
+- **The firm's old form** objects that such documents are "equally available to Defendant". Do not use that as a reason to withhold anything the client has.
 
 ## O-12 Public records
 
 - **Use when:** the request seeks crash reports or other governmental reports.
-- **Wording:** "Plaintiff objects because the requested governmental reports are public records equally available to both parties."
-- **Then:** "Subject to and without waiving the foregoing, Plaintiff produces the copy in Plaintiff's possession at {{BATES_RANGE}}." The firm produces what it holds.
+- **The rule:** produce the copies the client or the firm holds (Rule 192.3(b)). There is no duty to obtain a public record the client does not have, and the response may say so; "equally available" is not a ground to withhold a copy in hand.
+- **Wording:** "Plaintiff produces the copy of {{REPORT}} in Plaintiff's possession at {{BATES_RANGE}}. Plaintiff has no other responsive governmental records in Plaintiff's possession, custody or control; such records are public and may be requested from the agency."
 
 ## O-13 Privacy: social media, phone records, criminal history, prior claims
 

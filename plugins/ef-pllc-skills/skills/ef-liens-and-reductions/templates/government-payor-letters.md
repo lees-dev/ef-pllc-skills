@@ -73,7 +73,7 @@ Medicare's procurement-cost reduction (42 CFR 411.37(c)), for the file:
 3. Medicare share of procurement costs = {{RATIO}} x conditional payments {{CP}} = {{SHARE}}.
 4. Expected recovery amount = {{CP}} - {{SHARE}} = {{EXPECTED}}. (If conditional payments equal or exceed the settlement: settlement - procurement costs; 411.37(d).)
 
-Hold at least the conditional payment amount in trust until the final demand is paid. Calendar payment within 60 days of the final demand (42 CFR 411.24(h)).
+Hold at least the conditional payment amount in trust until the final demand is paid. Calendar two dates: (1) 60 days from the day the settlement payment is received, the reimbursement deadline that runs from receipt of the primary payment (42 CFR 411.24(h)); and (2) any payment date or interest terms stated in Medicare's final demand letter. Pay by the earlier, and ask the attorney before letting either pass while a dispute or waiver request is pending.
 
 ---
 

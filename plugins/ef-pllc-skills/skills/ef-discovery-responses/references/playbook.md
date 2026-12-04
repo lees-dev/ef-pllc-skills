@@ -44,7 +44,7 @@ The firm opens every response set with a numbered General Reservations block (47
 3. Inadvertent production of privileged material is not a waiver (backed by Rule 193.3(d), which still requires the 10-day amendment).
 4. Definitions and instructions are objected to so far as they impose duties beyond the TRCP; the client responds under the TRCP.
 5. The requests are objected to so far as they reach material outside the client's possession, custody or control (Rule 192.7(b) defines control).
-6. Production requests are objected to so far as they seek documents already in the defendant's possession or equally available to it.
+6. Production requests are objected to so far as they seek documents already in the defendant's possession or equally available to it. **Corrected:** that is not a ground to withhold anything the client holds (Rule 192.3(b)); the template's item 6 now states that the client produces everything in its possession, custody or control and does not undertake to obtain documents it does not hold.
 7. A statement that the client "will produce" means a diligent search was made, not that responsive documents exist.
 8. The general reservations are incorporated into each response.
 
@@ -52,7 +52,7 @@ Rules for using it:
 
 - It never replaces a specific objection. Rule 193.2(a) requires each objection's legal or factual basis and the extent of refusal, request by request.
 - It never goes on required disclosures, pretrial disclosures or expert disclosures (Rule 194.5). Some older supplemental disclosures carried it; do not copy that.
-- Keep items 5 and 6 honest: if the client has the document, produce it; "equally available" is an objection for public records and the defendant's own records only.
+- Keep items 5 and 6 honest: if the client has the document, produce it. "Equally available" never justifies withholding a document in the client's possession, custody or control (Rule 192.3(b)); the only protected part of a request for the defendant's own documents is counsel's selection (objection bank O-11).
 
 ## 4. Objections: what the firm uses, what it does not
 
@@ -61,17 +61,17 @@ The wording is in `objection-bank.md`. Frequencies are across the firm's respons
 Used routinely:
 
 - Vague, overbroad, confusing; not reasonably calculated to lead to the discovery of admissible evidence (Rule 192.3(a) still states that test). 47-53 matters.
-- Requires a narrative better suited to deposition; reserve the right to develop testimony at deposition or trial. 48 matters.
+- Requires a narrative better suited to deposition; reserve the right to develop testimony at deposition or trial. 48 matters. **Retired:** not a ground to withhold an answer (Rules 192.2(b), 193.1, 197.1); answer completely and concisely instead (objection bank O-2).
 - Marshalling: a request that asks for all evidence supporting a claim (Rule 197.1 forbids interrogatories that require a party to marshal its proof). 55 matters.
 - Medical history beyond the injuries claimed, with the physician-patient and mental-health privileges (TRE 509, 510) and the exception for a condition a party relies on (TRE 509(e)(4), 510(d)(5)) defining the line. 49 matters.
 - Authorizations: blanket authorizations objected to as overbroad and invasive; the client signs authorizations tailored to the providers, dates and conditions at issue. 48 matters.
 - Tax returns: cumulative, overbroad and an invasion of privacy; earnings are proved by other documents (W-2s, pay records). 47 matters.
 - Social Security records: confidential under 42 U.S.C. § 1306(a). 45 matters. The firm's form also cites a C.F.R. section that could not be found in the current Code of Federal Regulations; drop it unless the attorney confirms a current cite.
-- Collateral source: who paid for treatment and insurance information. 43 matters.
+- Collateral source: who paid for treatment and insurance information. 43 matters. **Retired as a discovery objection:** the collateral source rule governs damages and admissibility, not discovery (Rule 192.3(a)); answer paid-or-incurred amounts and payment sources, object only to a specific overreach, and seek a protective order for confidential terms (objection bank O-8).
 - Expert discovery outside Rule 195: requests for consulting-expert files or expert materials beyond what Rule 195 allows. The firm's form says Rule 195 limits expert discovery to "reports, depositions, and requests for disclosure"; since the 2021 amendments it is disclosure under Rule 195, depositions and reports (Rule 195.1). Update the wording.
 - Trial witnesses and trial exhibits asked for early: the trial witnesses the client currently expects to call are answered now, by name, address and telephone, and supplemented (Rule 192.3(d)); the exhibits part may be met with a work-product objection until disclosure is ordered (Rule 192.5(c)(2)), at the attorney's choice (objection bank O-10). The firm's form calls the whole request "premature and violative of the work product privilege"; that is wrong for witnesses. See section 5.
-- The defendant's own records: requests for documents the defendant generated or received are objected to as equally available and as an attempt to learn which of them counsel has (counsel's selection is work product). Use only where it is true.
-- Public records from government agencies: equally available.
+- The defendant's own records: the firm's form objects to them as equally available and as an attempt to learn which of them counsel has. Keep only the selection objection (counsel's selection is core work product) and produce every copy the client holds (Rule 192.3(b); objection bank O-11).
+- Public records from government agencies: produce the copy held; no duty to obtain records the client does not hold (objection bank O-12).
 - Social media, cell phone records, criminal history and prior claims: answer what is relevant (prior injuries to the same body parts, the device in use at the time of the incident) and object to the rest as overbroad and invasive of privacy, with a time limit.
 
 Not used, or retired:

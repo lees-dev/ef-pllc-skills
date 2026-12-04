@@ -8,7 +8,7 @@ metadata:
 
 # Pretrial and Trial Outlines
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's blank Pretrial Outline (9 sheets) and the structure of its Trial Outline (13 sheets), the main case workbook's Case Checklist, Motion in Limine and Jury Charge sheets, and the recurring text of 113 limine, 102 jury charge, 243 witness-list and 117 exhibit-list documents across 35, 34, 54 and 36 matters, plus 1,500 received limine PDFs across 36 matters.
+> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's blank Pretrial Outline (9 sheets) and the structure of its Trial Outline (13 sheets), the main case workbook's Case Checklist, Motion in Limine and Jury Charge sheets, and the recurring text of 113 limine, 102 jury charge, 243 witness-list and 117 exhibit-list documents across 35, 34, 54 and 36 matters, plus a read of 1,500 of the 1,543 received limine PDFs (36 of 37 matters).
 
 ## What this does
 

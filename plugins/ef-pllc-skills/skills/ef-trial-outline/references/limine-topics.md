@@ -1,6 +1,6 @@
 # Motion in limine topics (the firm's standard asks)
 
-Built from the recurring items in 113 of the firm's limine documents across 35 matters and the limine motions received from defendants (1,500 PDFs across 36 matters). Topics only, in the firm's own words; nothing here comes from one matter. Cite each item's basis in the Limine and Source & Basis columns. Authorities marked in `authorities.md`; everything else is `[UNVERIFIED]`.
+Built from the recurring items in 113 of the firm's limine documents across 35 matters and the limine motions received from defendants (a read of 1,500 of the 1,543 limine PDFs, from 36 of 37 matters). Topics only, in the firm's own words; nothing here comes from one matter. Cite each item's basis in the Limine and Source & Basis columns. Authorities marked in `authorities.md`; everything else is `[UNVERIFIED]`.
 
 ## How the firm's motion is built
 

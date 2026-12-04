@@ -28,7 +28,7 @@ Plaintiff {{PLAINTIFF}} objects, answers and responds to Defendant {{DEFENDANT_S
 3. Inadvertent production of privileged information or documents is not a waiver of any privilege in that information, document or its contents.
 4. Plaintiff objects to Defendant's instructions and definitions to the extent they impose obligations beyond the Texas Rules of Civil Procedure. Plaintiff responds in accordance with those rules.
 5. Plaintiff objects to each request to the extent it seeks documents or information not in Plaintiff's possession, custody or control.
-6. {{RFP sets only:}} Plaintiff objects to each request for production to the extent it requires Plaintiff to produce documents already in Defendant's possession or equally available to Defendant.
+6. {{RFP sets only:}} Plaintiff produces all responsive documents in Plaintiff's possession, custody or control, including copies of documents Defendant also holds, and does not undertake to obtain documents that exist only in Defendant's possession or in public records Plaintiff does not hold.
 7. {{RFP sets only:}} When Plaintiff responds that Plaintiff will produce responsive documents, that does not mean responsive documents exist; it means Plaintiff has made a diligent search for them.
 8. Plaintiff incorporates these general reservations into each specific response below, without waiving them.
 

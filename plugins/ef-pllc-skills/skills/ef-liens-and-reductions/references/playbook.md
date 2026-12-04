@@ -69,7 +69,7 @@ The firm keeps a running list of common providers and lienholders with how to re
 
 - Settlement funds go into the IOLTA account; nothing is paid from trust until the funds have cleared and the claim's final number is in writing.
 - Undisputed amounts are paid promptly; a disputed portion stays in trust until resolved (TDRPC 1.15(c)).
-- Government payors: pay the Medicare final demand within its 60-day window and the Medicaid final lien amount on receipt of the final letter; keep the receipt in the payee's final accounting folder.
+- Government payors: Medicare must be reimbursed within 60 days of the day the settlement payment is received (42 CFR 411.24(h)), not 60 days from the final demand; calendar that date when the check arrives, and also any payment and interest terms in the final demand letter, and pay by the earlier. Pay the Medicaid final lien amount on receipt of the final letter. Keep the receipt in the payee's final accounting folder.
 - After payment, get the discharge or release: a hospital lien is discharged by a certificate filed with the county clerk (Property Code 55.006); a child support lien by a release (Fam. Code 157.322). Keep a copy.
 
 ## 10. Tone

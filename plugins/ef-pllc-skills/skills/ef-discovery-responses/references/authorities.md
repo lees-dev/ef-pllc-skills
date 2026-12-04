@@ -19,7 +19,7 @@ Sources:
 | 191.3 | Every response and objection is signed by the attorney with bar number, address, telephone and fax if any; the signature certifies a reasonable inquiry and good faith. |
 | 191.4(a) | Discovery responses and produced documents are not filed. |
 | 191.5 | Every response is served on all parties of record. |
-| 192.2(b) | Forms of discovery may be combined in one document. |
+| 192.2(b) | Forms of discovery may be combined in one document and taken in any order or sequence. |
 | 192.3(a)-(j) | Scope: not privileged and relevant to the subject matter; persons with knowledge, trial witnesses, experts, insurance, settlement agreements, witness statements, contentions. |
 | 192.3(e) | Consulting experts whose opinions no testifying expert reviewed are not discoverable. |
 | 192.5 | Work product; core work product not discoverable; exceptions in 192.5(c) (persons with knowledge, witness statements, photographs of underlying facts, trial exhibits, expert information). |

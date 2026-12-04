@@ -1,6 +1,6 @@
 # The docket control order: its standard events, in order
 
-Recovered from the recurring text of the docket control and scheduling orders in the firm's matters (1,500 PDFs named as docket control or scheduling orders, read across 99 matter folders; each paragraph below recurs in at least 8 folders). No dates or parties are kept. The wording below is a summary in our own words; read the order in the matter, which controls.
+Recovered from the recurring text of the docket control and scheduling orders in the firm's matters (a read of 1,500 of the 2,017 PDFs named as docket control or scheduling orders, from 99 of 103 matter folders; each paragraph below recurs in at least 8 folders). No dates or parties are kept. The wording below is a summary in our own words; read the order in the matter, which controls.
 
 ## Title and opening
 
