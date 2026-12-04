@@ -56,7 +56,8 @@ Generic questions in the firm's phrasing, by topic, in the firm's sequence. Rewr
 
 ## Physical pain and mental anguish (ask each separately)
 
-- "Mental anguish is the worry, fear, anxiety and uncertainty an injury causes. Who here does not believe those things are real? Who does not believe anguish should be compensated?"
+- "Mental anguish, in the law, is more than everyday worry or upset: it is a high degree of mental pain and distress, the kind that seriously disrupts a person's daily life. Who here does not believe that kind of suffering is real? Who does not believe it should be compensated when the evidence shows it?"
+- Keep the two ideas apart: the severity of the anguish is what the evidence must show; more likely than not is how sure the jury must be that it was shown. Do not suggest that ordinary worry or anxiety is enough. (Parkway Co. v. Woodruff; Gregory v. Chohan.)
 - "Who here does not believe pain should be compensated?"
 - "Could you award damages for mental anguish on more likely than not? Would you require more?" Repeat for physical pain.
 - "Each element of damages stands on its own. If the law allows it and the evidence is there, who could not award a large amount for mental anguish?" Repeat for physical pain. (Attorney approves any specific figure.)

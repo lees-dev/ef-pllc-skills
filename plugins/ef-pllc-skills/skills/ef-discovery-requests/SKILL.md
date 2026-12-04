@@ -22,7 +22,7 @@ Gather these. If one is missing, ask; if the set cannot be served safely without
 
 - **Live petition** and the **discovery level**: the level pleaded, and whether the court has signed a Level 3 order. Without an order, Level 2 limits apply (TRCP 190.4(b)).
 - **Each defendant**: exact name, role (driver, employer, motor carrier, owner, lessor, premises owner or occupier, contractor, rideshare company), counsel of record and service email.
-- **Answer date** of the first answer, and the date the defendant's initial disclosures were due and were served (TRCP 194.2(a)). Discovery cannot be served before those disclosures are due unless agreed or ordered (192.2(a)).
+- **Date of the first answer or general appearance** (whichever came first), and the date the defendant's initial disclosures were due and were served (TRCP 194.2(a)). Discovery cannot be served before those disclosures are due unless agreed or ordered (192.2(a)).
 - **The defendant's initial disclosures**: read them first (Case Checklist: "Review Defendant's Required Disclosures") for insurance, witness statements, potential parties and responsible third parties.
 - **Docket control order**, if any: end of the discovery period and any limits it sets.
 - **Incident facts**: date, vehicle(s) or premises, the crash or incident report, so requests name the right vehicle, trailer, area and time window.

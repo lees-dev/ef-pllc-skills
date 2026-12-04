@@ -26,7 +26,7 @@ Sources:
 | 193.3(a), (b) | Withholding statement; on written request, a description of withheld items within 15 days with a specific privilege for each. |
 | 193.4(a), (b) | Any party may request a hearing on objections or privilege at any reasonable time; the objecting party must present evidence (affidavits served at least 7 days before); in camera review; overruled material produced within 30 days of the ruling or as ordered. |
 | 193.5, 193.6 | Duty to supplement; exclusion of untimely disclosed evidence and witnesses. |
-| 194.1, 194.2(a), (b)(7) | Required disclosures without request, within 30 days after the first answer; insurance agreements among them. |
+| 194.1, 194.2(a), (b)(7) | Required disclosures without request, within 30 days after the filing of the first answer or general appearance; insurance agreements among them. |
 | 194.5 | No objection or work-product assertion to a required disclosure. |
 | Comment to 2021 change to Rule 194 | A party is not excused from its disclosures because it has not fully investigated, challenges another party's disclosures, or another party has not disclosed; disclosures must be signed, complete, served and supplemented like other written discovery. The firm's TRCP 194 motions rely on this comment. |
 | 196.2(b), 196.3(a), 196.4 | Production response must say what will be produced and when, or that a diligent search found nothing; production at the stated time and place; electronic data specifically requested and produced as reasonably available. |

@@ -19,7 +19,7 @@
 
 | Authority | Status | Rule |
 |---|---|---|
-| Tex. R. Civ. P. 194.2(b)(7) | Verified: https://www.txcourts.gov/media/1462349/texas-rules-of-civil-procedure.pdf, checked 2026-12-04 | Initial disclosures, due within 30 days after the first answer unless agreed or ordered otherwise, include any indemnity and insuring agreements described in Rule 192.3(f). |
+| Tex. R. Civ. P. 194.2(b)(7) | Verified: https://www.txcourts.gov/media/1462349/texas-rules-of-civil-procedure.pdf, checked 2026-12-04 | Initial disclosures, due within 30 days after the filing of the first answer or general appearance unless agreed or ordered otherwise, include any indemnity and insuring agreements described in Rule 192.3(f). |
 | Tex. R. Civ. P. 192.3(f) | Verified: same URL, checked 2026-12-04 | The existence and contents of any insurance or indemnity agreement that may satisfy part or all of a judgment are discoverable; disclosure does not make it admissible. |
 | Pre-suit disclosure of liability limits | Not found (negative search, 2026-12-04) | No Texas statute requiring a liability carrier to disclose limits to a third-party claimant before suit was found. HB 3391 (88th Leg., 2023), https://capitol.texas.gov/tlodocs/88R/billtext/html/HB03391I.htm, would have created such a duty; whether it passed was not confirmed [UNVERIFIED]. |
 

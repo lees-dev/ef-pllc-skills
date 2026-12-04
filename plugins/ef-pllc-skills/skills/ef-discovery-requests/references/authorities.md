@@ -28,7 +28,7 @@ Sources:
 | TRCP 193.5 | Verified, checked 2026-12-04 | Duty to amend or supplement; a supplement less than 30 days before trial is presumed not reasonably prompt. |
 | TRCP 193.6 | Verified, checked 2026-12-04 | Material or witnesses not timely disclosed are excluded unless good cause or no unfair surprise or prejudice. |
 | TRCP 193.7 | Verified, checked 2026-12-04 | Produced documents are authenticated for use against the producer unless it objects within 10 days after actual notice of intended use. |
-| TRCP 194.1, 194.2 | Verified, checked 2026-12-04 | Initial disclosures without request, due 30 days after the first answer (or after a later party's service or joinder); content includes insurance, settlement agreements, witness statements, medical records and responsible third parties. |
+| TRCP 194.1, 194.2 | Verified, checked 2026-12-04 | Initial disclosures without request, due 30 days after the filing of the first answer or general appearance (or after a later party's service or joinder); content includes insurance, settlement agreements, witness statements, medical records and responsible third parties. |
 | TRCP 194a | Verified, checked 2026-12-04 | Requests for disclosure now exist only in suits governed by the Family Code. |
 | Misc. Dkt. No. 20-9153 ¶2 | Verified, checked 2026-12-04 | The 2021 discovery amendments apply to cases filed on or after Jan. 1, 2021; earlier cases keep the prior rules. |
 | TRCP 195.1, 195.2 | Verified, checked 2026-12-04 | Testifying-expert information only through disclosures, reports and depositions; designation 90 days (party seeking relief) or 60 days (others) before the discovery period ends unless ordered otherwise. |

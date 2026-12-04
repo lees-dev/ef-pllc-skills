@@ -40,7 +40,7 @@ Nothing below happens until the attorney approves the petition.
 | {{CLIENT}} - [Deadline] SOL | {{date}} | CPRC 16.003, two years from the incident; CPRC 16.072 if a weekend or holiday |
 | {{CLIENT}} - [Reminder; 180 Days] SOL / [Reminder; 90 Days] SOL | {{dates}} | DCO calculator reminders |
 | {{CLIENT}} - [Deadline] Answer ({{DEFENDANT}}) | {{date}} | TRCP 99(b), from the date of service |
-| {{CLIENT}} - [Deadline] Disclosures | {{first answer + 30 days}} | TRCP 194.2(a); both sides' initial disclosures |
+| {{CLIENT}} - [Deadline] Disclosures | {{first answer or general appearance + 30 days}} | TRCP 194.2(a); both sides' initial disclosures |
 | {{CLIENT}} - [Reminder; 7 Days] Disclosures | {{date}} | DCO calculator reminder |
 
 Every date is recomputed by the attorney or paralegal from its trigger (TRCP 4; holidays; any court order).
@@ -54,7 +54,7 @@ Every date is recomputed by the attorney or paralegal from its trigger (TRCP 4; 
 | Return of Service Filed? | | | | |
 | When Answer is received, enter opposing counsel information on Docket sheet, Fax Sheet, Court Letter, and Style | | | | |
 | Calendar dates in case Master spreadsheet and Outlook | | | | |
-| Complete Required Disclosures | | | | due 30 days after first answer |
+| Complete Required Disclosures | | | | due 30 days after the first answer or general appearance |
 
 ## Open items for attorney review
 

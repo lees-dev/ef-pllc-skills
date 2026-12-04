@@ -130,4 +130,4 @@ Open items for attorney review
 5. CPRC 30.014 last-three-digit identifiers: include (statute) or omit (firm form). Home service addresses and TRCP 21c.
 6. Gross negligence and negligence per se: confirm each Defendant and each statute is supported.
 7. Citations still [UNVERIFIED]: {{list}}
-8. Deadlines to calendar: limitations {{date}}; answer date after service (TRCP 99(b)); Defendants' initial disclosures 30 days after first answer (TRCP 194.2(a)); jury fee; pleadings and joinder deadlines once the docket control order issues.
+8. Deadlines to calendar: limitations {{date}}; answer date after service (TRCP 99(b)); Defendants' initial disclosures 30 days after the first answer or general appearance (TRCP 194.2(a)); jury fee; pleadings and joinder deadlines once the docket control order issues.

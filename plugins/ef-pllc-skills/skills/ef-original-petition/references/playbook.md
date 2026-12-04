@@ -74,7 +74,7 @@ The modules and their element checklists are in `causes-of-action.md`. Positions
 | Pre-existing condition / aggravation | 4 / 24 | Include when records show prior complaints in the same body part. |
 | Misnomer / alter ego | 10 / 39 | Include when entity names or relationships are uncertain. |
 | Conditions precedent (TRCP 54) | 6 / 23 | Include when a condition exists (notice to a governmental unit, contract claim). |
-| Request for disclosure | 1 / 59 | Remove. Disclosures are automatic under TRCP 194 for suits filed on or after Jan. 1, 2021; defendants' initial disclosures are due 30 days after the first answer (194.2(a)). |
+| Request for disclosure | 1 / 59 | Remove. Disclosures are automatic under TRCP 194 for suits filed on or after Jan. 1, 2021; defendants' initial disclosures are due 30 days after the first answer or general appearance (194.2(a)). |
 | "Forward this to your insurance carrier" notice | 0 / 11 | Dropped from the current form; do not add. |
 
 ## 8. Known errors in the firm's form: fix every time
@@ -108,7 +108,7 @@ The firm amends often: 51 amended-petition drafts across 13 matters (25 first, 1
 4. Save the **file-stamped** copy to the main Pleadings folder. "FS" is never written into the name, because file-stamped copies are the only ones kept there.
 5. Add a row to the main case workbook's **Pleadings Index** sheet: `Party | Pleading | Date | Notes`.
 6. Request citations and arrange service; when service is done, file the return (Case Checklist: "Service on Defendant Accomplished?", "Return of Service Filed?").
-7. Calendar the answer date (10:00 a.m. on the Monday after 20 days from service, TRCP 99(b)) and, once an answer arrives, the initial disclosures due 30 days after the first answer (194.2(a)). When the answer arrives, enter opposing counsel on the docket sheet, fax sheet, court letter and style (Case Checklist).
+7. Calendar the answer date (10:00 a.m. on the Monday after 20 days from service, TRCP 99(b)) and, once an answer arrives, the initial disclosures due 30 days after the first answer or general appearance (194.2(a)). When the answer arrives, enter opposing counsel on the docket sheet, fax sheet, court letter and style (Case Checklist).
 8. Calendar names follow the DCO calculator: `<Client> - [Deadline] <Event>` and `<Client> - [Reminder; N Days] <Event>`.
 
 ## 11. Case Checklist: the litigation block this skill feeds

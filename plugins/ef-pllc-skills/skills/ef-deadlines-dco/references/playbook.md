@@ -34,7 +34,7 @@ Reminders count back from the deadline (deadline minus N days).
 | Def Expert Designation (w/o Rpt) | DCO (b) | none | |
 | Joinder | DCO | 90, 30, 7 | |
 | NOFA | answer filed + 90 days | 30, 7 | |
-| Disclosures | answer filed + 30 days | 7 | |
+| Disclosures | first answer or general appearance filed + 30 days | 7 | |
 | SOL | incident (DOA) + 730 days | 180, 90 | |
 | Written Disc | served + 30 days | 14, 7 | |
 
@@ -53,7 +53,7 @@ Notes the skill writes into the bodies of the "See Notes" reminders (proposed; t
 | Calculator line | Calculator date | What the rule says | What to calendar |
 |---|---|---|---|
 | NOFA | answer filed + 90 | CPRC 18.001(d): serve each 18.001 affidavit by the earliest of 90 days after the defendant files an answer, the offering party's expert designation date under a court order, or the date under the TRCP; (d-2) file a notice of service with the clerk when serving. | The earlier of answer + 90 and the plaintiff's expert designation date. With several defendants, count from the first answer unless the attorney decides otherwise. |
-| Disclosures | answer filed + 30 | TRCP 194.2(a): initial disclosures within 30 days after the first answer or general appearance; a party joined later, 30 days after being served or joined; unless agreed or ordered otherwise. | Answer + 30; a late-joined party's own date. |
+| Disclosures | answer filed + 30 | TRCP 194.2(a): initial disclosures within 30 days after the first answer or general appearance; a party joined later, 30 days after being served or joined; unless agreed or ordered otherwise. | First answer or general appearance + 30 (the calculator's "answer filed" cell takes whichever came first); a late-joined party's own date. |
 | SOL | DOA + 730 | CPRC 16.003: suit not later than two years after the day the cause accrues; death claims accrue at death; CPRC 16.072 extends a weekend or holiday last day to the next day county offices are open. | The calculator's date. When the two years cross a February 29, incident + 730 lands one day before the anniversary: the safe side, keep it. Never calendar later than the anniversary. Run the tolling checklist (`references/limitations.md`). |
 | Written Disc | served + 30 | TRCP 196.2(a), 197.2(a), 198.2(a): written responses within 30 days after service; TRCP 21a(c): +3 days when served by mail; a request for admissions not answered in time is deemed admitted (198.2(c)). | Served + 30 (+3 for mail); flag requests for admissions in the entry. |
 

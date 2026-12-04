@@ -14,7 +14,8 @@ Use only the rules the evidence shows were broken, and cite the proof of each vi
 | A driver following another vehicle must keep an assured clear distance, so that it can stop safely without hitting the vehicle ahead or veering into anyone else. | Tex. Transp. Code § 545.062(a). |
 | A driver must not turn, change lanes or move right or left unless the move can be made safely. | Tex. Transp. Code § 545.103; on a laned roadway, § 545.060(a). |
 | A driver turning left must yield to oncoming traffic close enough to be an immediate hazard. | Tex. Transp. Code § 545.152. |
-| A driver at a stop or yield sign must stop and yield to traffic in or approaching the intersection. | Tex. Transp. Code §§ 545.151, 545.153. |
+| A driver at a stop sign must stop, then yield to a vehicle already in the intersection or approaching so closely as to be an immediate hazard. | Tex. Transp. Code §§ 545.151(a), 545.153(b). |
+| A driver approaching a yield sign must slow to a reasonable speed and yield to a vehicle in the intersection or approaching so closely as to be an immediate hazard. A yield sign does not require a stop; but a driver who passes it without stopping and collides with a vehicle in the intersection has, prima facie, failed to yield. | Tex. Transp. Code § 545.153(c), (d). |
 | A driver leaving a private road or driveway must yield to traffic on the highway. | Tex. Transp. Code § 545.155. |
 | A driver must obey traffic signals. | Tex. Transp. Code § 544.007. |
 | A driver must not read, write or send an electronic message while driving. | Tex. Transp. Code § 545.4251 (check its exceptions against the facts). |

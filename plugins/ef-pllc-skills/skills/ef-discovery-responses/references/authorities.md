@@ -32,7 +32,7 @@ Sources:
 | 193.6 | Untimely disclosed evidence or witnesses excluded unless good cause or no unfair surprise or prejudice. |
 | 193.7 | A party's own production authenticates the document against it unless objected to within 10 days of notice of use. |
 | Comment 3 to Rule 193 (1999) | Withholding statements are made only when specific material is withheld, not prophylactically; lawyer-litigation material need not be listed. |
-| 194.1, 194.2 | Required initial disclosures without a request, within 30 days after the first answer; the twelve categories, including medical records and bills in an injury case. |
+| 194.1, 194.2 | Required initial disclosures without a request, within 30 days after the filing of the first answer or general appearance; the twelve categories, including medical records and bills in an injury case. |
 | 194.4 | Pretrial disclosures of witnesses and exhibits at least 30 days before trial. |
 | 194.5 | No objection or work-product assertion to a required disclosure. |
 | 195.1, 195.2, 195.5, 195.6 | Expert discovery only by disclosure, deposition and report; designation 90/60 days before the end of discovery unless ordered; contents of disclosure; drafts and attorney-expert communications protected; supplementation. |

@@ -29,7 +29,7 @@ Put one or more codes in the Written Discovery Review sheet's `Compel/Strike Obj
 | COMPEL-LOG | Withholding statement served; description requested; description missing or too thin to assess the privilege | 193.3(b), 193.4(a) | Serve a compliant description; in camera review |
 | COMPEL-VERIFY | Interrogatory answers not signed under oath by the party | 197.2(d) | Point out the defect; verified answers |
 | COMPEL-INS | Insurance or indemnity agreements not produced | 192.3(f), 194.2(b)(7) | Produce the agreements (the firm's orders name them) |
-| DISC-194 | Required initial disclosures not served, or incomplete, 30 days after the first answer | 194.1, 194.2(a) | Complete disclosures within a stated number of days, and expenses |
+| DISC-194 | Required initial disclosures not served, or incomplete, 30 days after the first answer or general appearance | 194.1, 194.2(a) | Complete disclosures within a stated number of days, and expenses |
 | RFA-SUFF | RFA answer that neither admits nor denies, qualifies without good faith, or pleads lack of knowledge without the reasonable-inquiry statement | 198.2(b), 215.4(a) | Motion to determine sufficiency: the court orders the matter admitted or an amended answer |
 
 ## Not compel (note it, use it elsewhere)

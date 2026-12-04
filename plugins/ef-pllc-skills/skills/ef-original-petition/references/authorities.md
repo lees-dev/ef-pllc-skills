@@ -30,7 +30,7 @@ Sources:
 | TRCP 169 | Verified (Misc. Dkt. 26-9079), checked 2026-12-04 | Expedited actions: all claimants plead only monetary relief aggregating $325,000 or less (excluding interest, statutory or punitive damages and penalties, attorney fees and costs). |
 | TRCP 190.1, 190.3, 190.4 | Verified (TRCP PDF), checked 2026-12-04 | Level pleaded in the first numbered paragraph; Level 2 applies unless Level 1 or a court-ordered Level 3 plan; Level 3 limits default to Level 2 unless the order changes them. |
 | TRCP 193.7 | Verified (TRCP PDF), checked 2026-12-04 | A party's production authenticates the document for use against it unless it objects within 10 days after actual notice that the document will be used. |
-| TRCP 194.1, 194.2(a), (b) | Verified (TRCP PDF), checked 2026-12-04 | Initial disclosures are automatic, due 30 days after the first answer (or after a later party is served or joined); content includes potential parties and responsible third parties. |
+| TRCP 194.1, 194.2(a), (b) | Verified (TRCP PDF), checked 2026-12-04 | Initial disclosures are automatic, due 30 days after the filing of the first answer or general appearance (or after a later party is served or joined); content includes potential parties and responsible third parties. |
 | Misc. Dkt. 20-9153 ¶2 | Verified, checked 2026-12-04 | The 2021 amendments (automatic disclosures, Rule 47 brackets of that date) apply to cases filed on or after Jan. 1, 2021; earlier cases keep the old rules (requests for disclosure). |
 | TRCP 216 | Verified (TRCP PDF), checked 2026-12-04 | Written jury request filed a reasonable time before trial and not less than 30 days in advance; jury fee deposited within that time. |
 

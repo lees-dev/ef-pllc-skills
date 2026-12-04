@@ -37,7 +37,7 @@ Every date below is a proposal. **Attorney to confirm each against the court's o
 
 | Item | Date | Rule | Trigger (source) | Computation | Weekday / flag |
 |---|---|---|---|---|---|
-| Initial disclosures | {{DATE}} | TRCP 194.2(a) | first answer filed {{DATE}} | + 30 | |
+| Initial disclosures | {{DATE}} | TRCP 194.2(a) | first answer or general appearance filed {{DATE}} (whichever first) | + 30 | |
 | 18.001 affidavits and NOFA | {{DATE}} | CPRC 18.001(d), (d-2) | answer filed {{DATE}}; Pltf designation {{DATE}} | earliest of answer + 90 and designation | |
 | 18.001 affidavits, later providers | {{DATE}} | CPRC 18.001(d-1) | Pltf designation | designation date | |
 | 18.001 supplements | {{DATE}} | CPRC 18.001(h)(1) | trial | trial minus 60 | |
