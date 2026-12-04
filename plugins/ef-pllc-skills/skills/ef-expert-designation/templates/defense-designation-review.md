@@ -22,9 +22,9 @@ DRAFT - FOR ATTORNEY REVIEW - ef-expert-designation v0.1.0
 
 ## Counteraffidavits (CPRC 18.001(e)-(f))
 
-| Provider controverted | Served | Due | Timely? | Qualified affiant? | Reasonable notice of basis? | Attacks causation? | Action |
+| Provider controverted | Served | Due | Timely? | Qualified affiant? | Reasonable notice of basis? | Causation opinion included? | Action |
 |---|---|---|---|---|---|---|---|
-| {{PROVIDER}} | {{DATE}} | {{DATE}} | {{Y/N}} | {{Y/N}} | {{Y/N}} | {{Y/N}} | {{motion to strike / none}} |
+| {{PROVIDER}} | {{DATE}} | {{DATE}} | {{Y/N}} | {{Y/N}} | {{Y/N}} | {{Y/N: if yes, note for an admissibility objection at trial; never a ground to strike by itself (Chefs' Produce)}} | {{motion to strike, only if untimely, unqualified or without reasonable notice / none}} |
 
 ## Next steps
 

@@ -32,7 +32,7 @@ The Case Checklist ties the medical and billing affidavits to the designation de
 
 The Case Checklist's own lines (affidavits "90 days after Defendant's answer is due"; new treatment "by plaintiff's expert witness designation deadline"; supplements "60 days before trial"; motion to strike counteraffidavits keyed to "120 days after defendant answer OR Defendants DEW OR 30 days before trial") are reminders. The statute's wording (the date the answer is filed; the earlier of the listed dates) controls; when they differ, calendar the earlier date and flag it.
 
-A counteraffidavit must give reasonable notice of the basis for controverting, be made by a qualified person, and may not controvert causation (CPRC 18.001(f)). Late or deficient counteraffidavits are the target of the firm's motion to strike.
+A counteraffidavit must be timely, give reasonable notice of the basis for controverting, and be made by a qualified person; it may not be used to controvert causation (CPRC 18.001(e)-(f)). A counteraffidavit that meets those requirements is not struck because it also contains a causation opinion: that opinion does not become admissible by being in the affidavit, and its admissibility is a separate question for trial (In re Chefs' Produce of Houston, Inc., No. 22-0286 (Tex. 2023)). Late, unqualified or notice-deficient counteraffidavits are the target of the firm's motion to strike (`ef-18001-affidavits`).
 
 ### Reliability challenges
 
@@ -115,7 +115,7 @@ When the defense designates (calendar `Def Expert`):
 
 - Save it as `YY.MM.DD Def DEW (<Def short name>)`; add each expert to the Witness Index (with `Disclosed?` and role), and the defense's themes to the Defense Arguments sheet.
 - Check each retained defense expert for items 1 to 4(E) (current rules); missing items are raised by letter first, then a motion.
-- Counteraffidavits: were they served by the CPRC 18.001(e) date, by a qualified person, with reasonable notice of the basis, and without attacking causation? If not, calendar the motion to strike.
+- Counteraffidavits: were they served by the CPRC 18.001(e) date, by a qualified person, with reasonable notice of the basis? If any of those fails, calendar the motion to strike (`ef-18001-affidavits`). A causation opinion in an otherwise compliant counteraffidavit is not a ground to strike (Chefs' Produce); note it for an objection to its admissibility at trial.
 - Decide depositions (TRCP 195.3(b)) and rebuttal experts; note the extra deposition hours when the other side designates more than two experts (six hours each beyond two, TRCP 190.3(b)(2)).
 - Map challenge grounds against each opinion (qualification, method, analytical gap, fit) for the Expert Challenge deadline.
 - Send the designation and reports to our experts for rebuttal, and record that in their 4(A) lists.

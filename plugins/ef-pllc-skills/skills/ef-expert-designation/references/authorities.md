@@ -37,6 +37,7 @@ Sources:
 | TRE 705(c) | TRE PDF | 2026-12-04 | An opinion is inadmissible if the underlying facts or data do not provide a sufficient basis. |
 | TRE 902(10) | TRE PDF | 2026-12-04 | Business records with a complying affidavit, served at least 14 days before trial, are self-authenticating. |
 | CPRC 18.001 | https://statutes.capitol.texas.gov/Docs/CP/htm/CP.18.htm | 2026-12-04 | Reasonable-cost and necessity affidavits: (d) served by the earlier of 90 days after the answer or the offering party's designation deadline; (d-1) providers first seen after the answer, by the designation deadline; (d-2) notice filed; (e) counteraffidavits by the earlier of 120 days after the answer or the counter-offering party's designation deadline; (e-1) later-served affidavits; (f) counteraffidavit content, qualified affiant, not causation; (h) supplements 60 and 30 days before trial; (i) deadlines changeable by agreement or leave. |
+| In re Chefs' Produce of Houston, Inc., No. 22-0286 (Tex. 2023) (per curiam) | https://www.txcourts.gov/media/1456291/220286pc.pdf | 2026-12-04 | An 18.001(f) counteraffidavit is not struck because it includes a causation opinion; that opinion's admissibility is decided separately. (Read in ef-18001-affidavits.) |
 
 ## [UNVERIFIED]
 
