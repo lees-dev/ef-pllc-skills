@@ -1,0 +1,51 @@
+# Naming convention
+
+Measured on the firm's matters (counts only): of the file names that start with a date, 73,318 use the six-digit `NN.NN.NN` form. In 71,876 of those the first pair is above 12, so it is the year. The firm writes **year, month, day**. The SOPs call this the "6 number date".
+
+## General form
+
+```
+YY.MM.DD <Type>; <Detail>
+```
+
+- `YY.MM.DD` is the document's own date (signed, sent, file-stamped or received), not the day it was saved.
+- `<Type>` is the document type in the firm's abbreviations (`glossary.md`): Ltr, NOD, COD, NOI, Mtn, PO, Aff, ROG, RFP, RFA, Rsp, Supp, Amd, RR, FA, and so on.
+- `; ` separates the type from the detail. About 23,000 file names follow this exact shape.
+- `<Detail>` says who and what: the party, the target, the record type, an order number, an amount.
+
+## Patterns the SOPs set
+
+| Document | Pattern |
+|---|---|
+| Email from the other side | `YY.MM.DD HHMM <Sender> (<Party>) to EF - <subject>` |
+| Email from the firm | `YY.MM.DD HHMM EF to <Recipient> (<Party>) - <subject>` |
+| Defendant's deposition notice | `YY.MM.DD Def (<Party>) NOD; <Deponent> (<date> @ <time> in person / via Zoom)`; `NOD & SDT` when a subpoena duces tecum is attached |
+| DWQ notice of intent | `YY.MM.DD NOI. <Target> (<Record type>). (Order <no.>)` |
+| DWQ certificate / notice of delivery | `YY.MM.DD COD. <Target> (<Record type>). (Order <no.>)` |
+| A filing the defendant proposes | `YY.MM.DD [Def Proposed] <Document>`, e.g. `[Def Proposed] Mtn for Continuance` |
+| Reduction request | `YY.MM.DD OFFER. RR. <Provider>. <Client> [<billed>] - <offered>`; the same with `COUNTER.` and `APPROVED.` |
+| Final-accounting check | `YY.MM.DD Check <no.>. FA. <Payee>. <Client> - <amount>` |
+| Client disbursement check | `YY.MM.DD Check <no.>. Client Disbursement. <Client> - <amount>` |
+| Funding agreement | `YY.MM.DD Funding Agreement [No. <n>] - <amount>K` |
+
+File counts behind the email form: 29,814 names carry a time after the date; 9,820 are emails to the firm and 7,764 from it.
+
+## Workbooks
+
+The firm's own workbooks lead with `0 - ` (or `--`) so they sort first in the folder:
+
+- `0 - <Last>, <First>`: the main case workbook.
+- `0 - Med Chron; <Last>, <First>`
+- `0 - Economic Damages Spreadsheet. <Client>`
+- `0 - Reduction Rqst Efforts; <Last>`
+- `0 - Final Accounting Spreadsheet; <Last>, <First>`
+- `00 - Case Expenses & Invoices`
+- `0 - Pretrial Outline; <Plaintiff> v. <Defendant>`, `0 - Trial Outline; <Plaintiff> v. <Defendant>`
+
+## Abbreviations inside names
+
+`w` (with), `w.o` (without), `re` (regarding), `apprvd` (approved), `FS` (file stamp: never written into a name, because only file-stamped pleadings are kept in the main Pleadings folder), `v.` (version, in drafts).
+
+## Calendar entries
+
+`<Client> - [Deadline] <Event>`, and for reminders `<Client> - [Reminder; <N> Days] <Event>` (see ef-deadlines-dco).
