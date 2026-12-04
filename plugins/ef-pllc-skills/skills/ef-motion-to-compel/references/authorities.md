@@ -11,7 +11,7 @@ Sources:
 
 | Rule | Stands for |
 |---|---|
-| 4 | Exclude the trigger day; a last day on a Saturday, Sunday or legal holiday rolls to the next business day; periods of five days or less skip weekends and holidays, except the three-day periods in Rules 21 and 21a (so a 3-day hearing notice counts calendar days). |
+| 4 | Exclude the trigger day; a last day on a Saturday, Sunday or legal holiday rolls to the next business day; periods of five days or less skip weekends and holidays. The rule's exception, counting those days, is for the three-day periods of Rules 21 and 21a that extend other periods when service is made by mail. Rule 21(b)'s three-day minimum notice of a hearing is not a mail extension: count it without Saturdays, Sundays and legal holidays (which gives the longer notice on either reading), and follow any longer period the court's local rules or procedures set. |
 | 21(a), (b), (d) | Motions are filed with the grounds and relief stated and served at once; notice of a court proceeding is served at least 3 days before it and must give what participants need to take part (location or electronic joining instructions, the court's contact information, how to submit evidence); certificate of service on the filed motion. |
 | 21a | Service methods; electronic service through the filing manager; 3 days added only for mail service. |
 | 21c | Filed documents must have sensitive data redacted: government ID and financial account numbers, birth dates, home addresses, names of minors. |

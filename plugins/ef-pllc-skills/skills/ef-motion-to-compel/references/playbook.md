@@ -97,7 +97,7 @@ Matilda's drafting path (LEE-6135) drafts the four sections background, argument
 
 - **Submission** (Local Rule 3.3.3): the motion states a Monday at 8:00 a.m. as the submission date, at least 10 days after filing (unless the court gives leave); responses are due at least two working days before.
 - **Oral hearing** (Local Rule 3.3.4): settings come from the court clerk; the notice states the time and date. Many courts post their own hearing procedures (in person, by video): follow the assigned court's. [UNVERIFIED per court]
-- **Notice** (Rule 21(b)): served at least 3 days before the hearing unless the rules or the court provide otherwise; the notice must give what participants need to take part: the location or instructions for joining electronically, the court's designated contact information, and instructions for submitting evidence.
+- **Notice** (Rule 21(b)): served at least 3 days before the hearing, not counting Saturdays, Sundays or legal holidays (Rule 4), unless the rules or the court provide otherwise; the notice must give what participants need to take part: the location or instructions for joining electronically, the court's designated contact information, and instructions for submitting evidence.
 - **Which one:** submission for clean wins (no response, missing disclosures); oral hearing when evidence is needed (privilege, burden, forensic access) or when fees are sought and the attorney wants the record of an opportunity to be heard.
 - **Dead weeks** (Local Rule 3.4.4): no oral hearings without consent during the spring judicial conference week, the State Bar Convention week, the September Judicial Section conference week, and late-December weeks.
 

@@ -11,7 +11,7 @@ The firm's positions, written as rules. Built from the Settlement SOP (its reduc
 
 - One row per claimant on the Reduction Requests sheet: HCP | CPT Codes | Original Price | Patient Paid | Insurance/Lien | Adjustment | Medicare/Medicaid | Amount Owed | Reduction | Proposed Amount | Reduction Notes.
 - Separate blocks for Child Support, Loan (funding), Property Damage, Wage Loss/Business Interruption and Miscellaneous, then the settlement roll-up (see `templates/reduction-tracker.md`).
-- The template's sample rows show what belongs on the sheet: each healthcare provider, each lien holder, and each subrogation interest.
+- The template's sample rows show what belongs on the sheet: each healthcare provider, each lien holder, and each subrogation interest. Keep two kinds of row apart: a provider row records the bill once, split into Patient Paid, Insurance/Lien, Medicare/Medicaid and Amount Owed (never overlapping); a lien-holder or subrogation row is a payoff row that records only what must be repaid from the settlement. Only provider rows feed Paid/Incurred (CPRC 41.0105); payoff rows feed the Medical Bills line of the roll-up. A hospital with a filed lien is one provider row, not two.
 - Sort every bill into one of the firm's three categories, which the SDS uses later:
   - **Protected bills - Liens/LOPs**: protected by a lien or a contractual obligation (an LOP) to repay from the recovery. The firm pays these from the settlement.
   - **Guaranteed bills**: bills the firm guaranteed in writing (TDRPC 1.08(d) allows a lawyer to advance or guarantee reasonably necessary medical expenses). Paid from the settlement.

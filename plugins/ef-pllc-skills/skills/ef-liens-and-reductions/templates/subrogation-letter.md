@@ -24,16 +24,18 @@ Thank you for the subrogation itemization dated {{ITEMIZATION_DATE}}. This lette
 
 Our client's gross recovery is {{GROSS}}. {{IF_LIMITS: The responsible parties' liability coverage was {{LIMITS}}, and there is no other coverage or responsible party, so {{GROSS}} is the total gross recovery.}} Attached as Exhibit A is {{the release / the settlement agreement}}. Attached as Exhibit B is the firm's case expense sheet; total expenses and costs are {{EXPENSES}}. Attached as Exhibit C is Chapter 140 of the Texas Civil Practice and Remedies Code.
 
-Chapter 140 applies to your plan because {{REASON: insured plan / self-funded non-ERISA plan; source}}. Under section 140.005(c), the maximum subrogation interest is the lesser of:
+<!-- Before filling the fee lines, establish the fee basis under section 140.007 and record it in Open items: (a) a fee agreed between the firm and the plan, if the plan's interest is not actively represented by an attorney; (b) absent an agreement, a reasonable fee the court awards, not to exceed one-third of the plan's recovery; or (c) if the plan's own attorney actively participated in obtaining the recovery, a fee the court awards and apportions between the attorneys. One-third is a ceiling, not an automatic fee. If no agreement or award exists yet, the one-third figure is the firm's proposal and the letter says so. -->
+
+Chapter 140 applies to your plan because {{REASON: insured plan / self-funded non-ERISA plan; source}}. Under section 140.005(c), the plan's share is the lesser of:
 
 | Line | (c)(1) one-half of the gross recovery | (c)(2) total cost of benefits paid |
 |---|---|---|
 | Starting amount | one-half of {{GROSS}} = {{HALF_GROSS}} | benefits paid as of the last itemization = {{BENEFITS}} |
-| Less attorney's fees under 140.007 (one-third) | ({{FEE_1}}) | ({{FEE_2}}) |
+| Less attorney's fees under 140.007 ({{FEE_BASIS: the agreed fee of {{RATE}} / the court-awarded fee / proposed: one-third, the most section 140.007(b) allows}}) | ({{FEE_1}}) | ({{FEE_2}}) |
 | Less pro rata share of expenses under 140.007 (starting amount / gross recovery x total expenses) | ({{EXP_1}}) | ({{EXP_2}}) |
 | Total | {{TOTAL_1}} | {{TOTAL_2}} |
 
-The lesser amount is {{LESSER}}. Under section 140.005(c), that is the most the plan may claim from our client's recovery. {{IF_FIRST_PARTY: The plan may not recover from our client's own UM/UIM or MedPay benefits, for which our client paid the premiums (section 140.008).}}
+The lesser amount is {{LESSER}}. {{IF_AGREED_OR_AWARDED: With the fee {{agreed / awarded}} under section 140.007, that is the plan's share under section 140.005(c).}} {{IF_PROPOSED: We propose a fee of one-third, the most section 140.007(b) allows absent agreement; on that basis the plan's share under section 140.005(c) is {{LESSER}}. Please tell us if you agree to that fee.}} {{IF_FIRST_PARTY: The plan may not recover from our client's own UM/UIM or MedPay benefits, for which our client paid the premiums (section 140.008).}}
 
 The firm is ready to pay {{LESSER}} once you have reviewed the exhibits and checked our calculation. Please confirm in writing that you accept {{LESSER}} in full satisfaction of the plan's interest, with payment instructions and a W-9. If you disagree, please send a written explanation of your calculation and how you arrived at it. The disputed amount will stay in our trust account until this is resolved.
 

@@ -3,7 +3,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-motion-to-compel v0.1.0
 <!-- Choose ONE. File name: YY.MM.DD - NOS; Plf's MTC {{Subject}} or YY.MM.DD - NOH; Plf's MTC {{Subject}}.
 Submission (Local Rule 3.3.3): a Monday at 8:00 a.m., at least 10 days after filing unless the court grants leave; responses due two working days before.
 Oral hearing (Local Rule 3.3.4): get the setting from the court clerk; state the time and date.
-Rule 21(b): serve at least 3 days before the proceeding and give participants what they need to take part.
+Rule 21(b): serve at least 3 days before the proceeding, not counting Saturdays, Sundays or legal holidays (Rule 4), and give participants what they need to take part.
 Check the assigned court's posted procedures (in-person or remote, how to submit evidence). [UNVERIFIED per court] -->
 
 Cause No. {{CAUSE_NO}}

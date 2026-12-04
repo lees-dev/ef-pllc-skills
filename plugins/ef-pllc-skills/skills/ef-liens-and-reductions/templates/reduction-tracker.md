@@ -9,13 +9,21 @@ Built on the firm's Reduction Requests workbook. Column order and labels are the
 | HCP | CPT Codes | Original Price | Patient Paid | Insurance/Lien | Adjustment | Medicare/Medicaid | Amount Owed | Reduction | Proposed Amount | Reduction Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
 | {{PROVIDER_1}} | {{CPT_LIST}} | {{AMOUNT}} | {{AMOUNT}} | {{AMOUNT}} | {{AMOUNT}} | {{AMOUNT}} | {{AMOUNT}} | 0.7 | = Amount Owed x 0.3 | {{CATEGORY: Protected (LOP/lien) / Guaranteed / Unprotected}}; {{SOURCE}} |
-| {{LIEN_HOLDER}} | | | | {{AMOUNT}} | | | {{AMOUNT}} | 0 | = Amount Owed x 1 | {{STATUTE / FORMULA}}; {{SOURCE}} |
-| {{SUBROGATION_INTEREST}} | | | | {{AMOUNT}} | | {{AMOUNT}} | {{AMOUNT}} | 0 | = Amount Owed x 1 | {{PLAN TYPE; FORMULA}}; {{SOURCE}} |
-| **Total** | | sum | sum | sum | sum | sum | sum | | sum | |
+| **Providers total** | | sum | sum | sum | sum | sum | sum | | sum | |
 
-Paid/Incurred = Patient Paid + Insurance/Lien + Medicare/Medicaid + Amount Owed (totals row).
+### Payoff rows (liens and reimbursement claims): tracked here, never added to Paid/Incurred
 
-Default Reduction is 0.7 for providers (the firm's 70% ask) and 0 for liens and subrogation interests until a formula or an approved reduction changes it. Change a provider's Reduction only with a reason in Reduction Notes (CPT benchmark, LOP terms, timely-billing defect).
+| HCP | CPT Codes | Original Price | Patient Paid | Insurance/Lien | Adjustment | Medicare/Medicaid | Amount Owed | Reduction | Proposed Amount | Reduction Notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| {{LIEN_HOLDER}} (payoff only) | | | | | | | {{PAYOFF CLAIMED}} | 0 | = Amount Owed x 1 | {{STATUTE / FORMULA}}; which provider row holds the underlying bill; {{SOURCE}} |
+| {{SUBROGATION_INTEREST or MEDICARE / MEDICAID}} (payoff only) | | | | | | | {{REIMBURSEMENT CLAIMED}} | 0 | = Amount Owed x 1 | {{PLAN TYPE; FORMULA}}; which provider rows its payments sit on; {{SOURCE}} |
+| **Payoffs total** | | | | | | | sum | | sum | |
+
+Each provider row records its bill once. Its Patient Paid, Insurance/Lien (what an insurer or plan paid), Medicare/Medicaid (what those programs paid) and Amount Owed (the unpaid balance) are separate parts of that one bill and never overlap; Adjustment holds write-offs, which are not paid or incurred. A hospital that has filed a lien is a provider row (its category is Protected - Lien), not a second row. A health plan's or Medicare's reimbursement claim is a payoff row: the expense it paid is already on the provider rows.
+
+Paid/Incurred = Patient Paid + Insurance/Lien + Medicare/Medicaid + Amount Owed, from the **Providers total** row only (CPRC 41.0105). Payoff rows are what the settlement must repay, not more medical expense: they feed the Medical Bills line of the roll-up, never Total Economic Damages. Reconcile each payoff row to the provider rows it relates to (its claimed amount should not exceed what it paid on them).
+
+Default Reduction is 0.7 for providers (the firm's 70% ask) and 0 for payoff rows (liens and reimbursement claims) until a formula or an approved reduction changes it. Change a provider's Reduction only with a reason in Reduction Notes (CPT benchmark, LOP terms, timely-billing defect).
 
 ## Child Support
 
@@ -51,7 +59,7 @@ Total Economic Damages = Paid/Incurred + Property Damage + Wage Loss + Miscellan
 | Balance after Case Expenses | = Balance after fees - Case Expenses | |
 | Child Support | = Proposed Amount (child support block) | |
 | Loan | = Proposed Amount (loan block) | |
-| Medical Bills | = total of APPROVED amounts (Proposed until approved) to be paid from the settlement | |
+| Medical Bills | = total of APPROVED amounts (Proposed until approved) to be paid from the settlement: provider balances still owed plus payoff rows | |
 | Client Share | = Gross - Fees - Referring Attorney (if paid on top) - Case Expenses - Medical Bills - Child Support - Loan | |
 | Case Expenses (firm) | {{AMOUNT}} | |
 | Case Expenses from Referring Attorney | {{AMOUNT}} | |
