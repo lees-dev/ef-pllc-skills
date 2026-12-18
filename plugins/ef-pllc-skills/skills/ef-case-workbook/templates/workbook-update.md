@@ -15,7 +15,7 @@ Give each sheet's rows in its exact column order (see `references/sheets.md`). L
 
 ### {{Sheet tab title}}
 
-`{{header row, exactly as the template spells it}}`
+`{{header row, exactly as the MTD- copy spells it: the firm file's own headers, which may differ from the blank template's}}`
 
 | {{column 1}} | {{column 2}} | {{...}} | Source |
 |---|---|---|---|

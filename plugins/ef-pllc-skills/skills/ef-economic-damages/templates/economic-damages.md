@@ -39,7 +39,7 @@ Cell references below are working aids (template addresses; in an update, the ce
 |---|---|---|
 | Original Price (all providers) | {{AMOUNT}} | C15 |
 | Paid/Incurred (the sheet's cell) | {{AMOUNT}}{{; not to be relied on until attorney review, see the reconciled figure}} | B17 |
-| Reconciled Paid/Incurred (only when the copied layout has no column for a documented payment) | {{AMOUNT}} | Patient Paid + Amount Owed + each documented payer payment once: {{payer, amount, document and page}} |
+| Reconciled Paid/Incurred (whenever the sheet's formula leaves out a documented payment: no column for it, or a total that skips the column holding it) | {{AMOUNT}} | Patient Paid + Amount Owed + each documented payer payment once: {{payer, amount, document and page}} |
 | Adjusted or written off (not recoverable) | {{AMOUNT}} | Notes column |
 | Payers' reimbursement claims (not damages) | {{AMOUNT}} | Notes column, claim letters |
 | Proposed medical payments (G15 + J15 + M15) | {{AMOUNT}} | |

@@ -38,7 +38,7 @@ Write "None found in records reviewed through `{{DATE}}`" rather than leaving a 
 
 Row 21, exactly: `Photo | Date of Service | Healthcare Facility | Treating Provider(s) | Referring Provider(s) | Treatment | Treatment Notes | DX | Symptomology | RX | CF (Compare) | Notes` (11 cells; `Treatment | Treatment Notes` is one cell).
 
-Row 23 (red fill across A:K), cell F23 in a new chronology; in an update, the copy's incident row (red fill, date of injury) and its treatment column, found by header:
+Row 23 (red fill across A:K), cell F23 in a new chronology before any pre-incident row is inserted above it; in an update, the copy's incident row (red fill, date of injury) and its treatment column, found by header:
 
 ```
 Date of Injury: {{DOI}}

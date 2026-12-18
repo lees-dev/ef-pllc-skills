@@ -13,7 +13,7 @@ The firm's Economic Damages workbook, used as the mediation spreadsheet, drafted
 
 Insurance/Lien and Medicare/Medicaid hold what each payer paid. Their Proposed Amounts come from the payer's documented reimbursement claim (its itemization, final demand, or the CPRC ch. 140 or procurement-cost figure, recorded in Notes with its letter), never from what it paid: a payer that paid 100 and claims 60 is proposed at 60 before any reduction. With no claim letter yet, the Proposed Amount is an estimate, labelled so with its range, and an open item.
 
-Paid/Incurred = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid (totals), each payment counted once. It is the most CPRC 41.0105 allows, not proof that the amount is recoverable. If the copy has no payer columns, use the reconciled Paid/Incurred from the Economic Damages review note.
+Paid/Incurred = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid (totals), each payment counted once. It is the most CPRC 41.0105 allows, not proof that the amount is recoverable. Whenever the Economic Damages review note marks the sheet's Paid/Incurred not to be relied on, for any reason (a missing payer column, or a total formula that leaves one out), use the note's reconciled Paid/Incurred here, with the payments and documents it lists, and mark the sheet's totals the same way.
 
 ## Other economic damages
 
