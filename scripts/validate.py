@@ -21,9 +21,16 @@ SECTIONS = ("Before you start", "Steps", "Playbook", "Output", "Verify", "Open i
 MTD_RULE = "**Every file you create starts with `MTD-`**"
 # A date-led file name, or a `0 - ` workbook name with a placeholder, not preceded by `MTD-`.
 UNPREFIXED_NAME = re.compile(r"(?<![\w{-])(?:\{\{)?YY\.MM\.DD|`0{1,2} - [^`]*[<{]")
-NAMES_A_FILE = re.compile(r"(?i)\b(?:named\b|name (?:it|the|your)\b|(?:file|draft) names?\b[^.]*?:|sav(?:e|ed|es|ing)\b.*\bas\b|the (?:file|report) is\b)")
+NAMES_A_FILE = re.compile(r"(?i)\b(?:named\b|name (?:it|the|your)\b|(?:file|draft) names?\b(?:[^.]*?:|\s*`)|file:|sav(?:e|ed|es|ing)\b.*\bas\b|the (?:file|report) is\b)")
 OTHER_HANDS = re.compile(r"(?i)\b(?:staff|person|received|served|sent|signed|file-stamped)\b")
 CODE_SPAN = re.compile(r"`[^`]*`")
+# Instructions the file-name check must fail, and their prefixed forms it must pass.
+MUST_FAIL = (
+    "The report is named `YY.MM.DD Workbook Update; <Last>, <First>`.",
+    "Variant for a counteroffer: same letter, the firm's new figure as the Offer, file name `YY.MM.DD COUNTER. RR. ...`.",
+    "File: `0 - Trial Outline; {{PLAINTIFF}} v. {{DEFENDANT}}` for a new one.",
+)
+MUST_PASS = tuple(line.replace("`", "`MTD-", 1) for line in MUST_FAIL)
 
 
 KEY = re.compile(r"^( *)([A-Za-z0-9_-]+):(?: (.*))?$")
@@ -159,9 +166,19 @@ def check(skill: Path) -> list[str]:
     return problems
 
 
+def self_test() -> list[str]:
+    """The file-name check still fails each MUST_FAIL instruction and passes its prefixed form."""
+    missed = [line for line in MUST_FAIL if not unprefixed_names(line)]
+    flagged = [line for line in MUST_PASS if unprefixed_names(line)]
+    return [f"file-name check misses: {line}" for line in missed] + [f"file-name check wrongly fails: {line}" for line in flagged]
+
+
 def main() -> int:
     skills = sorted(p for p in SKILLS.iterdir() if p.is_dir())
     failures = 0
+    for problem in self_test():
+        print(f"validate.py: {problem}")
+        failures += 1
     for skill in skills:
         for problem in check(skill):
             print(f"{skill.name}: {problem}")
