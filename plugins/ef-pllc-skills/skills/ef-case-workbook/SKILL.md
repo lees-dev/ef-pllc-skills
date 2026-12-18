@@ -64,7 +64,7 @@ Fill `templates/break-the-case.md` for a new file and `templates/workbook-update
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-case-workbook v0.2.0`
 
-Your rows are in the draft copy, `MTD-` plus the firm's file name (`MTD-0 - <Last>, <First>` for a new one); the firm's workbook keeps its name and changes only when staff move approved rows into it. The report is named `YY.MM.DD Workbook Update; <Last>, <First>`.
+Your rows are in the draft copy, `MTD-` plus the firm's file name (`MTD-0 - <Last>, <First>` for a new one); the firm's workbook keeps its name and changes only when staff move approved rows into it. The main workbook's template has no notes cell outside its sheets' columns (`references/sheets.md`), so the draft label goes in the report only, and the report says so; the `MTD-` name marks the workbook as a draft. The report is named `YY.MM.DD Workbook Update; <Last>, <First>`.
 
 ## Verify before you hand it over
 
