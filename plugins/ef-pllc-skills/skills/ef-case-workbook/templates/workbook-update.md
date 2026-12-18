@@ -2,7 +2,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-case-workbook v0.2.0
 
 # Workbook update: {{LAST}}, {{FIRST}}
 
-- Workbook: `MTD-0 - {{LAST}}, {{FIRST}}` (draft copy; the firm's `0 - {{LAST}}, {{FIRST}}` is unchanged)
+- Workbook: `MTD-{{FIRM_FILE_NAME}}` (draft copy; the firm's `{{FIRM_FILE_NAME}}` is unchanged, and so are its tabs and columns)
 - Event: {{production received / production served / DWQ records / deposition / pleading / answer / expert designation / other}}
 - Source: {{firm file name(s)}}; Bates {{range}}; dated {{DATE}}
 - Prepared by: {{initials}}  |  For: {{attorney}}

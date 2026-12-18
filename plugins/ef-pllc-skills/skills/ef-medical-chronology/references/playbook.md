@@ -96,5 +96,5 @@ The SOP's definition of credibility: the incident and mechanism must make sense,
 ## Sources and confidentiality
 
 - The Med Chron is attorney work product. Keep it internal; the attorney decides whether any version goes to an expert or the other side.
-- Never copy text, names or facts from another client's chronology. Start from the blank template.
+- Never copy text, names or facts from another client's chronology. A new chronology starts from the blank template; an update works in an `MTD-` copy of the firm's current file, in its own layout.
 - Mask the SSN to the last four digits by default. If any part of the chronology is ever filed, redact sensitive data first (TRCP 21c, `authorities.md`).

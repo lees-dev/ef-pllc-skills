@@ -1,8 +1,8 @@
 # Economic Damages spreadsheet and review note
 
-## The sheet (fill the firm's blank template; cells per `references/layout.md`)
+## The sheet (new: the firm's blank template, cells per `references/layout.md`; update: the `MTD-` copy of the firm's sheet in its own layout, each cell found by its label)
 
-File: `MTD-0 - Economic Damages Spreadsheet. {{CLIENT}}` (a draft copy beside the firm's sheet)  Sheet: `Economic Damages`  N1: `DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.2.0`
+File: `MTD-` plus the firm's exact file name, beside it (a new one: `MTD-0 - Economic Damages Spreadsheet. {{CLIENT}}`)  Sheet: `Economic Damages`  N1 (above Notes/EOB Varriance; if not free, the label is in the review note only): `DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.2.0`
 
 A1: `Economic Damages - {{LAST}}, {{FIRST}}`
 
@@ -31,7 +31,7 @@ Roll-up (only with an offer or settlement from the attorney): Gross Settlement `
 
 DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.2.0
 
-**Client:** {{LAST}}, {{FIRST}}  **Sheet updated through:** {{DATE}}  **File name of this note:** `YY.MM.DD Memo; Economic Damages update - {{LAST}}`
+**Client:** {{LAST}}, {{FIRST}}  **Sheet:** `MTD-{{FIRM_FILE_NAME}}`, layout {{template / the firm file's own}}, draft label {{in the cell above Notes / in this note only}}  **Sheet updated through:** {{DATE}}  **File name of this note:** `YY.MM.DD Memo; Economic Damages update - {{LAST}}`
 
 Cell references below are working aids; each figure's evidence is the documents its rows cite.
 

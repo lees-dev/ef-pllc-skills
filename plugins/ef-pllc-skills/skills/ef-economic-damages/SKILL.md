@@ -12,7 +12,7 @@ metadata:
 
 ## What this does
 
-Builds or updates `0 - Economic Damages Spreadsheet. {{CLIENT}}`, as a draft copy named `MTD-0 - Economic Damages Spreadsheet. {{CLIENT}}`, in the firm's template: one row per healthcare provider with what was billed, paid, owed and written off; the proposed reductions of the amounts owed, the health-insurer liens and the Medicare or Medicaid claims; the client's Paid/Incurred total; child support, loans, property damage, wage loss and other economic losses; and, once there is an offer or a settlement, the roll-up from gross settlement to client share. It also drafts the "amount and method of calculating economic damages" paragraph for the client's disclosures.
+Builds a new Economic Damages spreadsheet from the firm's template, or updates the firm's existing one in its own layout, always as a draft copy named `MTD-` plus the firm's file name (`MTD-0 - Economic Damages Spreadsheet. {{CLIENT}}` for a new one): one row per healthcare provider with what was billed, paid, owed and written off; the proposed reductions of the amounts owed, the health-insurer liens and the Medicare or Medicaid claims; the client's Paid/Incurred total; child support, loans, property damage, wage loss and other economic losses; and, once there is an offer or a settlement, the roll-up from gross settlement to client share. It also drafts the "amount and method of calculating economic damages" paragraph for the client's disclosures.
 
 It does not send or negotiate reduction requests or lien payoffs (ef-liens-and-reductions), prepare the settlement distribution statement or final accounting (ef-settlement-distribution), prepare 18.001 affidavits (ef-18001-affidavits), or order records (ef-records-request).
 
@@ -30,7 +30,7 @@ Gather these. If one is missing, ask; if the figure cannot be stated without it,
 
 ## Steps
 
-1. **Work in a draft copy** named `MTD-0 - Economic Damages Spreadsheet. {{CLIENT}}`, beside the firm's sheet, and never write in the firm's file. For an update, copy the firm's current sheet; for a new one, copy the blank template, never another client's sheet. If the `MTD-` copy already exists, ask before replacing it. Set the title `Economic Damages - {{LAST}}, {{FIRST}}`. Keep every column, label and formula where the template puts it (`references/layout.md`).
+1. **Work in a draft copy** beside the firm's sheet; never write in the firm's file. For an update, copy the firm's current sheet to `MTD-` plus its exact file name and keep its layout, labels and formulas as they are. For a new one, copy the blank template (never another client's sheet) to `MTD-0 - Economic Damages Spreadsheet. {{CLIENT}}`, set the title `Economic Damages - {{LAST}}, {{FIRST}}`, and keep every column, label and formula where the template puts it (`references/layout.md`). If the `MTD-` copy already exists, ask before replacing it.
 2. **One row per provider** (HCP), with Treatment Dates as first and last date of service. Add rows inside the provider block so every total's range still covers them.
 3. **Fill the money columns from the provider's own figures**: Original Price (total charged), Patient Paid (paid by the client or on the client's behalf), Amount Owed (outstanding balance the provider may still collect after adjustments), Insurance/Lien (paid by a health insurer or plan), Medicare/Medicaid (paid by either). Each figure cites its document and page.
 4. **Reconcile.** Original Price must equal Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + amounts written off. Any difference, and every write-off, goes in Notes/EOB Varriance with its source.
@@ -52,6 +52,7 @@ Full rules in `references/playbook.md`. The ones never to miss:
 - **Figures from documents only.** Every amount cites its bill, ledger, EOB, affidavit, lien letter or payoff, with page. No amount is carried from memory, a phone call or another sheet without a document.
 - **Do not double count a lien.** A hospital or provider lien secures that provider's own balance, already in Amount Owed. Only a payer's reimbursement claim (health plan, Medicare, Medicaid) goes in the lien columns.
 - **The fee follows the contract.** The template says 33%; the firm's sheets also use 40% (79 sheets) and 45% (10). Change the label and the formula together, only from the signed contract.
+- **Cells by label, not address.** The cell addresses in this skill are the blank template's. In a copied sheet, find each cell by its label: inserted provider rows move the totals, and older sheets have no Insurance/Lien or Medicare/Medicaid columns. Never add a column; a figure with no column goes in Notes/EOB Varriance with its source and in Open items.
 - **Template checks.** The template has four formulas that can mislead; flag them every time, never change them silently (`references/layout.md`, "Template checks").
 
 ## Output
@@ -60,7 +61,7 @@ Fill `templates/economic-damages.md` (the sheet, cell by cell, and the review no
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.2.0`
 
-The workbook carries the same label in cell N1, deleted when the attorney approves.
+The workbook carries the same label in row 1 above the Notes/EOB Varriance column (N1 in the template), deleted when the attorney approves. If the copied layout has no free cell there, the label goes in the review note only, and the note says so.
 
 ## Verify before you hand it over
 
@@ -68,7 +69,8 @@ The workbook carries the same label in cell N1, deleted when the attorney approv
 - Original Price adds charges only: no credit, payment or adjustment line is counted as a charge.
 - The firm's own sheet is unchanged; the work is in the `MTD-` copy.
 - For each row: Original Price = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + write-offs (difference explained in Notes/EOB Varriance).
-- Totals recomputed by hand match the template's SUM cells; no provider row sits outside a SUM range.
+- A new sheet's layout matches `references/layout.md`; an updated one keeps the firm file's name, columns and layout.
+- Totals recomputed by hand match the sheet's SUM cells, found by their labels; no provider row sits outside a SUM range.
 - Reduction percentages match the Proposed Amount formulas (the template hard-codes 30%).
 - The fee label and formula match the contract; the referring attorney's share is not deducted twice.
 - Child support, loans and liens come from current payoff letters, dated.

@@ -1,10 +1,10 @@
 # The Med Chron workbook layout
 
-Read from the firm's blank Med Chron template and checked against Matilda's MedChron export, which reproduces it (`spine/api/medchron.py`, `ai/render/medchron-layout.json`). Reproduce every point here. When in doubt, copy the blank template rather than rebuilding it.
+Read from the firm's blank Med Chron template and checked against Matilda's MedChron export, which reproduces it (`spine/api/medchron.py`, `ai/render/medchron-layout.json`). A new Med Chron reproduces every point here; when in doubt, copy the blank template rather than rebuilding it. An update keeps the layout of the firm's file ("Older layouts" below).
 
 ## Workbook
 
-- File name: `0 - Med Chron; {{LAST}}, {{FIRST}}` (see ef-house-style); a draft is `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}`, beside it. It sits with the records in `M, B, & R Records`, or at the matter's top level.
+- File name: `0 - Med Chron; {{LAST}}, {{FIRST}}` (see ef-house-style). A draft is `MTD-` plus the firm's exact file name, beside it, even when that name departs from the pattern; a new one is `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}`. It sits with the records in `M, B, & R Records`, or at the matter's top level.
 - One sheet, named `Medical Chronology`.
 - Fonts: Times New Roman throughout (title 18 pt underlined; everything else 11 pt).
 - Dates: number format `mm-dd-yy`. Add the time (`h:mm AM/PM`) when the record gives it.

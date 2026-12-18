@@ -16,7 +16,7 @@ Sets up ("breaks") and keeps current the firm's main case workbook, `0 - <Last>,
 
 It does not build the companion workbooks (Med Chron, Provider List & Status, Economic Damages, Case Expenses, Reduction Requests, Settlement, Pretrial and Trial Outlines), compute deadlines (`ef-deadlines-dco`), or write discovery responses (`ef-discovery-responses`).
 
-**The workbook is the firm's answer key.** The firm's case system measures its own extraction against these filled workbooks. A workbook therefore holds only what a person at the firm entered or approved from that matter's own documents. So you never write in `0 - <Last>, <First>` itself: put your rows in a draft copy beside it, `MTD-0 - <Last>, <First>`, and staff move the approved rows into the firm's workbook. An `MTD-` file is never a source. Never copy a row, a sheet or a whole workbook from one matter into another, and never start a new workbook from another client's: start from the blank template every time.
+**The workbook is the firm's answer key.** The firm's case system measures its own extraction against these filled workbooks. A workbook therefore holds only what a person at the firm entered or approved from that matter's own documents. So you never write in `0 - <Last>, <First>` itself: put your rows in a draft copy beside it, `MTD-0 - <Last>, <First>`, and staff move the approved rows into the firm's workbook. An `MTD-` file is never a source. Never copy a row, a sheet or a whole workbook from one matter into another. A new workbook starts from the blank template, never another client's; an update copies the firm's current workbook.
 
 ## Before you start
 
@@ -24,7 +24,7 @@ Gather these. If one is missing, ask; if the work cannot be done safely without 
 
 - **The matter**: the client's name as the firm writes it (Last, First), and confirmation that you are working in that one matter.
 - **The job**: break a new file (a new sign-up or a referring attorney's file), or update after an event (a production served or received, records from a DWQ or subpoena, a deposition, a pleading, a new witness, an answer).
-- **The current workbook**, if one exists. If none exists, the blank template `0 - Client, Name`, saved as `0 - <Last>, <First>` at the matter's top level.
+- **The firm's current workbook**, if one exists; its draft copy is `MTD-` plus its exact file name, whatever that name is. If none exists, the blank template `0 - Client, Name`, saved as `MTD-0 - <Last>, <First>` at the matter's top level.
 - **The source documents**, named the firm's way (`YY.MM.DD Type; Detail`, see `ef-house-style`) with Bates numbers where they have them.
 - **For a production**: the producing party and the date of production. **For written discovery**: the party, the response and its date.
 
@@ -32,7 +32,7 @@ Never assume a date, a Bates number, a party's role or whether someone was depos
 
 ## Steps
 
-1. **Open the right workbook, and work in its copy.** One matter. Copy the firm's current workbook (or, for a new file, the blank template) to `MTD-0 - <Last>, <First>` and work there. If that copy already exists, ask before replacing it. Keep all 24 tabs, their order, their titles and their header rows exactly as the template spells them, typos included (`Wriiten Discovery Review`, `Affliation`, `Defintion`, `Refernce`, `18.001Filed (Y/N)`): the firm's tools find sheets and columns by those exact words. Never rename, reorder or delete a tab or a column. Add rows; do not add columns.
+1. **Open the right workbook, and work in its copy.** One matter. For an update, copy the firm's current workbook to `MTD-` plus its exact file name; for a new file, copy the blank template to `MTD-0 - <Last>, <First>`. Work there. If that copy already exists, ask before replacing it. Keep every tab, its order, its title and its header row exactly as the file has them; a new workbook has the template's 24, spelled as the template spells them, typos included (`Wriiten Discovery Review`, `Affliation`, `Defintion`, `Refernce`, `18.001Filed (Y/N)`): the firm's tools find sheets and columns by those exact words. Never rename, reorder or delete a tab or a column. Add rows; do not add columns.
 2. **Break the file first, then index it** (General SOP). Rename and folder the documents (`ef-house-style`); break combined PDFs and productions into individual Bates-labelled documents; then enter them in the workbook. Index from the broken, Bates-labelled documents, never from a combined PDF.
 3. **Fill the sheets the firm actually uses, in this order** (counts are matters with five or more filled rows, of 165): Witness Index (76), Production Index (43), Chronology (24), Glossary (20). Then, as the case moves toward mediation and trial: Rules/Principles/Themes, tab 14 (5), Concepts (5), Defense Arguments (4), Motion in Limine (2). The checklists (Investigation, Case Checklist, Client Evidence Checklist) are in every workbook; mark them as tasks are done. `references/playbook.md` has each sheet: what goes in, from which documents, when, and its conventions.
 4. **Leave the sheets the firm has not used as they are**, unless the attorney asks. In all 165 matters the main workbook's Pleadings Index, Discovery Index, Deposition Index, Subpoena Index, Written Discovery Review, Client Evidence Index, Credibility Issues, Jury Charge, Language of Case and Anchors hold nothing beyond the template's rows (one stray row on one Anchors sheet aside). If the attorney wants one filled (a motion to compel, trial preparation), fill it with that sheet's columns and conventions.
@@ -46,7 +46,7 @@ Never assume a date, a Bates number, a party's role or whether someone was depos
 
 The rules never to miss. The full sheet-by-sheet guide is in `references/playbook.md`; the exact columns are in `references/sheets.md`.
 
-- **One matter, from the blank template.** Never carry rows, terms, witnesses or themes from another matter, even "as an example". The workbook is the answer key the firm measures against.
+- **One matter.** A new workbook starts from the blank template; an update copies the firm's current workbook. Never carry rows, terms, witnesses or themes from another matter, even "as an example". The workbook is the answer key the firm measures against.
 - **Production Index group rows.** Each production opens with a one-cell group row in the Description column, `[Party] [Date of Production]` (for example `{{Producing party}} {{YY.MM.DD}} Production`), followed by one row per document in Bates order.
 - **Written Discovery Review group rows.** Each response opens with `[Party] [Written Response] [Date of Response]`, then one row per request: `Number | Request | Objections | Response/Production | Compel/Strike Objection | Notes/Analysis | Hot (Y/N) Reason`.
 - **Hot (Y/N) Reason.** `Y - <one line on why it matters>` or `N`. Hot is a proposal; the attorney decides.
@@ -64,13 +64,13 @@ Fill `templates/break-the-case.md` for a new file and `templates/workbook-update
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-case-workbook v0.2.0`
 
-Your rows are in the draft copy `MTD-0 - <Last>, <First>`; the firm's workbook keeps its name and changes only when staff move approved rows into it. The report is named `YY.MM.DD Workbook Update; <Last>, <First>`.
+Your rows are in the draft copy, `MTD-` plus the firm's file name (`MTD-0 - <Last>, <First>` for a new one); the firm's workbook keeps its name and changes only when staff move approved rows into it. The report is named `YY.MM.DD Workbook Update; <Last>, <First>`.
 
 ## Verify before you hand it over
 
 - Every row cites its source (firm file name and page, or Bates range), never an `MTD-` file. Nothing from another matter.
 - The firm's `0 - <Last>, <First>` is unchanged; the work is in the `MTD-` copy.
-- Tab titles, header rows and column order match `references/sheets.md` exactly. No tab or column renamed, moved or added.
+- A new workbook's tab titles, header rows and column order match `references/sheets.md` exactly; an updated one keeps the firm file's own. No tab or column renamed, moved or added.
 - Every production has its group row; document rows run in Bates order; `Bates Beginning` is not after `Bates End`.
 - Chronology rows sort by date; a row with an unknown date is in Open items, not guessed.
 - Each person appears once in the Witness Index; each term once in the Glossary.

@@ -4,7 +4,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.2.0
 
 File name: `YY.MM.DD Memo; Med Chron update - {{LAST}}` (work product; Attorney Notes & Memos)
 
-**Workbook:** `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}` (draft copy; the firm's `0 - Med Chron; {{LAST}}, {{FIRST}}` is unchanged), updated through records dated `{{LAST_DOS}}`.
+**Workbook:** `MTD-{{FIRM_FILE_NAME}}` (draft copy; the firm's `{{FIRM_FILE_NAME}}` is unchanged; a new one is `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}`), layout `{{current template / the firm file's own}}`, draft label `{{in K1 / in this note only}}`, updated through records dated `{{LAST_DOS}}`.
 **Date of injury / mechanism:** `{{DOI}}` / `{{MOI}}` (Source: `{{INCIDENT_SOURCE}}`)
 
 ## Records reviewed

@@ -1,15 +1,15 @@
 # Med Chron workbook: cell by cell
 
-Fill the firm's blank Med Chron template; this page shows what goes where. Layout, fonts, fills and widths are fixed by `references/layout.md`. Every `{{PLACEHOLDER}}` is replaced from a cited source or left for the attorney.
+A new Med Chron fills the firm's blank template, with layout, fonts, fills and widths fixed by `references/layout.md`; an update fills the `MTD-` copy of the firm's current file in its own layout. This page shows where things go in the current template. Every `{{PLACEHOLDER}}` is replaced from a cited source or left for the attorney.
 
-File: `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}` (a draft copy beside the firm's `0 - Med Chron; {{LAST}}, {{FIRST}}`)  Sheet: `Medical Chronology`
+File: `MTD-` plus the firm's exact file name, beside it (a new one: `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}`)  Sheet: `Medical Chronology`
 
 ## Title row and draft label
 
 | Cell | Content |
 |---|---|
 | A1 (merged A1:I1) | `Medical Chronology - {{LAST}}, {{FIRST}}` |
-| K1 | `DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.2.0` (deleted when the attorney approves) |
+| K1 (the cell above Notes) | `DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.2.0` (deleted when the attorney approves; if the copied layout has no free cell there, the label is in the cover note only) |
 
 ## Header block (label in A, value in merged B:E)
 

@@ -12,9 +12,9 @@ metadata:
 
 ## What this does
 
-Builds or updates the client's Med Chron, `0 - Med Chron; {{LAST}}, {{FIRST}}`, as a draft copy named `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}`, in the firm's exact template layout: a header block that summarises the injury story (date and mechanism of injury, diagnoses, symptoms, issues, pre-existing conditions, diagnostics, procedures, medications) and a visit grid with one row per date of service, holding the record's own words copied with fidelity and annotated in the firm's colour code. The attorney uses it to understand and prove medical causation, injury, symptoms, effect on daily living, permanence and future care, and to find every credibility issue before the defense does.
+Builds a new Med Chron in the firm's exact template layout, or updates the firm's existing one in its own layout, always as a draft copy named `MTD-` plus the firm's file name (`MTD-0 - Med Chron; {{LAST}}, {{FIRST}}` for a new one): a header block that summarises the injury story (date and mechanism of injury, diagnoses, symptoms, issues, pre-existing conditions, diagnostics, procedures, medications) and a visit grid with one row per date of service, holding the record's own words copied with fidelity and annotated in the firm's colour code. The attorney uses it to understand and prove medical causation, injury, symptoms, effect on daily living, permanence and future care, and to find every credibility issue before the defense does.
 
-The lead attorney's favourite thing about the firm's Med Chron is its layout. Reproduce it exactly (`references/layout.md`): same sheet, same rows, same 11 grid columns, same labels, same fonts and fills.
+The lead attorney's favourite thing about the firm's Med Chron is its layout. A new Med Chron reproduces it exactly (`references/layout.md`): same sheet, same rows, same 11 grid columns, same labels, same fonts and fills. An update keeps the layout the firm's file already has.
 
 It does not order records (ef-records-request), total bills or damages (ef-economic-damages), prepare 18.001 affidavits (ef-18001-affidavits), or keep the main workbook's general Chronology sheet (ef-case-workbook).
 
@@ -35,7 +35,7 @@ Never assume a date, provider, diagnosis or medication. A row whose source you c
 
 The firm's "mise en place" order (Med Chron SOP), with the General SOP's format rules:
 
-1. **Set up the workbook.** Work in a draft copy named `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}`, beside the firm's Med Chron, and never write in the firm's file. For an update, copy the firm's current Med Chron; for a new chronology, copy the blank template, never a filled chronology from another matter. If the `MTD-` copy already exists, ask before replacing it. Fill the title, Date of Injury, DOB and (masked) SSN, and write the date and mechanism of injury in the incident row's Treatment cell (F23).
+1. **Set up the workbook** in a draft copy beside the firm's Med Chron; never write in the firm's file. For an update, copy the firm's current Med Chron to `MTD-` plus its exact file name, and keep its layout as it is. For a new chronology, copy the blank template (never a filled chronology from another matter) to `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}`. If the `MTD-` copy already exists, ask before replacing it. Fill the title, Date of Injury, DOB and (masked) SSN, and write the date and mechanism of injury in the incident row's Treatment cell (F23).
 2. **Dates of service from the billing records.** Read each provider's itemized statement and list every date of service (DOS). One grid row per DOS per provider. If the record gives the time of a visit or procedure, put it in the DOS cell (`mm-dd-yy h:mm AM/PM`) so same-day entries sort exactly.
 3. **OCR and locate.** OCR each record (keep the OCR copy) and find the note for each DOS.
 4. **Copy with fidelity.** Copy the relevant sections of the note into `Treatment | Treatment Notes`: the visit type and treatment first, then the note text. Do not change a word. Only reformat (line breaks, spacing) so the entry sits in the cell, and underline the section labels (CC, HPI, ROS, Exam, Assessment, Impression, Plan) to call them out. End the cell with its source line (`templates/med-chron.md`).
@@ -69,11 +69,11 @@ Fill `templates/med-chron.md` (the workbook, cell by cell, as `references/layout
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.2.0`
 
-The workbook itself carries the same label in its Notes cell on the title row (K1), which the attorney deletes on approval.
+The workbook itself carries the same label in the title row's cell above the Notes column (K1 in the current template), which the attorney deletes on approval. If the copied layout has no free cell there, the label goes in the cover note only, and the note says so.
 
 ## Verify before you hand it over
 
-- Layout matches `references/layout.md`: sheet name, title row, header labels in rows 2 to 17, grid header in row 21 with the 11 columns in order, incident row 23, fonts, fills and widths.
+- A new Med Chron's layout matches `references/layout.md`: sheet name, title row, header labels in rows 2 to 17, grid header in row 21 with the 11 columns in order, incident row 23, fonts, fills and widths. An updated one keeps the firm file's name, columns and layout; only rows were added.
 - Every billed DOS has a row; every row has a DOS, a facility and a source line (document and page or Bates number).
 - No row comes from a credit, payment or adjustment line alone, and no source line names an `MTD-` file.
 - The firm's own Med Chron is unchanged; the work is in the `MTD-` copy.

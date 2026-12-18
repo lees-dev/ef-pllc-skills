@@ -1,6 +1,6 @@
 # The Economic Damages template, cell by cell
 
-From the firm's blank Economic Damages template. Keep every label (the template's spellings included), cell and formula where it is. One sheet, `Economic Damages`.
+From the firm's blank Economic Damages template. A new sheet keeps every label (the template's spellings included), cell and formula where it is. An update keeps the copied sheet's own layout: the addresses below are the template's, so find each cell there by its label. One sheet, `Economic Damages`.
 
 ## Provider block (rows 1 to 17)
 
@@ -69,4 +69,4 @@ Also check the fee label against the formula (a `Fees (40%)` label with `*0.33` 
 - `Reduction Requests` template: `HCP | CPT Codes | Original Price | Patient Paid | Insurance/Lien | Adjustment | Medicare/Medicad | Amount Owed | Reduction | Proposed Amount | Reduction Notes` (ef-liens-and-reductions).
 - `Final Distribution Spreadsheet`: `Entity | Type (Client, Ref Attn, Vendor, Expert, Medical, Lien Holder) | Apprvd Date | $ Amount | $ Refund | Paid Date | Payment Method (Check | Wire | CC) | Payment Details | Tracking | Notes` (ef-settlement-distribution).
 
-Layouts found across the firm's matters (header rows of 769 damages-type sheets): the full template above (262), the same without the lien and Medicare columns (301), a reduction-request layout (100), the CPT-code layout (75) and a final-accounting layout (16). A new sheet uses the full template.
+Layouts found across the firm's matters (header rows of 769 damages-type sheets): the full template above (262), the same without the lien and Medicare columns (301), a reduction-request layout (100), the CPT-code layout (75) and a final-accounting layout (16). A new sheet uses the full template. An update keeps whichever layout the firm's sheet has; where it lacks a column (the lien and Medicare columns in the shorter layout), the figure goes in Notes and Open items, not in a new column.
