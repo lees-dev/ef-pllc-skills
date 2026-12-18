@@ -42,7 +42,7 @@ The firm's own workbooks lead with `0 - ` (or `--`) so they sort first in the fo
 - `00 - Case Expenses & Invoices`
 - `0 - Pretrial Outline; <Plaintiff> v. <Defendant>`, `0 - Trial Outline; <Plaintiff> v. <Defendant>`
 
-A draft that Matilda or Claude makes of one of these workbooks is a new file beside it, named `MTD-` followed by the firm's file name exactly (`MTD-0 - Med Chron; <Last>, <First>`). It never replaces the firm's file, and it is never cited as a source.
+A draft that Matilda or Claude makes of one of these workbooks is a new file beside it, named `MTD-` followed by the firm's file name exactly (`MTD-0 - Med Chron; <Last>, <First>`), even when that name departs from the patterns above; a new workbook's draft uses the pattern. It never replaces the firm's file, and it is never cited as a source.
 
 ## Abbreviations inside names
 

@@ -25,7 +25,7 @@ It does not decide legal substance. The workflow skills (ef-stowers-demand, ef-o
 ## Steps
 
 1. **Label drafts.** Put `DRAFT - FOR ATTORNEY REVIEW - <skill> v<version>` at the top of anything an agent produced. An attorney removes it after approval.
-2. **Name the file** with the firm's convention (`references/naming.md`). The general form is `YY.MM.DD <Type>; <Detail>`: a two-digit year first, then month, then day, separated by dots.
+2. **Name the file** with the firm's convention (`references/naming.md`); firm workbooks and their `MTD-` drafts follow its "Workbooks" section instead. The general form is `YY.MM.DD <Type>; <Detail>`: a two-digit year first, then month, then day, separated by dots.
 3. **File it** in the matter's template folder (`references/folders.md`). File-stamped copies of pleadings are the only ones kept in the main Pleadings folder. Correspondence also goes to the main Correspondence folder.
 4. **Apply the blocks.** Use the letter and pleading blocks in `templates/blocks.md`: delivery line, Re: block, salutation, signature, certificate of service.
 5. **Use the firm's words.** Abbreviations from `references/glossary.md` in file names and workbooks; plain words in anything a client or a jury reads.
@@ -42,6 +42,7 @@ The firm's principles (General SOP), applied to writing:
 - **Get to zero. Clean station.** Finish what you open. Do not leave half-named files, untracked requests or loose ends. When you see a mistake, fix it: "If you see it and don't correct it, you coach it."
 - **Every task has six parts:** What (the task), Who (the responsible person), How (tools and method), Communication (shared language, inside and outside the firm), Style (the firm's output conventions) and Why (the rationale). Plus When (the deadline and logistics). Write instructions and checklists that way.
 - **Demonstratives:** show, don't tell; simple and clear; one consistent colour scheme; and one consistent identifier for each defendant in a multi-defendant case.
+- **Never write in the firm's files.** A draft of a firm workbook or document goes in a copy beside it, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`). Never cite an `MTD-` file.
 - **Words to use consistently:** in each case, pick the case's own names for people, events and things (its "language of the case", see `ef-rules-and-themes`) and never vary them.
 
 ## Output
@@ -50,7 +51,7 @@ The document itself, in house style, plus its file name and folder. When asked o
 
 ## Verify before you hand it over
 
-- The file name follows `references/naming.md`: the date is the document's date, `YY.MM.DD`, and the type and detail are separated by `; `.
+- A document's file name follows `references/naming.md`: the date is the document's date, `YY.MM.DD`, and the type and detail are separated by `; `. A firm workbook keeps its `0 - ` name (naming.md, "Workbooks"), and a draft of one is `MTD-` plus the firm's exact file name, even when that name is nonstandard.
 - The folder is one of the matter template folders.
 - The blocks match `templates/blocks.md`. The signature block holds placeholders until an attorney signs.
 - Abbreviations are the firm's own (`references/glossary.md`).
