@@ -61,7 +61,7 @@ Child support and loans are not damages: they are paid out of the client's share
 2. **Medical Bills includes Patient Paid.** E45 adds D15, money the client has already paid. Unless that money must be repaid to someone, deducting it again lowers the client's share. Ask the attorney before a distribution uses E45.
 3. **The referring attorney's share is deducted on top of the fee.** E46 subtracts E39 as well as E38. Where the referral share is paid out of the firm's fee, E39 must stay 0 in this sheet or E46 must not subtract it. Confirm against the fee-sharing agreement.
 4. **Case Expenses is typed, not linked.** E41 should equal E52 (firm plus referring attorney expenses). Link it (`=E52`) or reconcile the two and note it.
-5. **Proposed payer payments assume the claim equals the payment.** J is `H*1` and M is `K*1`, but a payer's reimbursement claim can differ from what it paid (the CPRC ch. 140 limit, Medicare's procurement-cost reduction under 42 CFR § 411.37, the payer's own final figure). When it does, keep H and K as payments, type the claim-based payment in J or M (or `=<claim>*(1-I3)`), and say so in the review note.
+5. **Proposed payer payments assume the claim equals the payment.** J is `H*1` and M is `K*1`, but a payer's reimbursement claim can differ from what it paid (the CPRC ch. 140 limit, Medicare's procurement-cost reduction under 42 CFR § 411.37, the payer's own final figure). When it does, keep H and K as payments, type the claim-based payment in J (or `=<claim>*(1-I3)`, the Lien Reduction) or M (or `=<claim>*(1-L3)`, Reduction2), and say so in the review note.
 
 Also check the fee label against the formula (a `Fees (40%)` label with `*0.33` is an error).
 

@@ -11,7 +11,7 @@ Map each provider's figures to the template from the provider's own documents. T
 | a. total amount charged | Original Price (C) |
 | b. total paid by private insurer | Insurance/Lien (H) |
 | c. total paid by Medicare/Medicaid | Medicare/Medicaid (K) |
-| d. total paid by the client or on the client's behalf | Patient Paid (D) |
+| d. total paid by the client or on the client's behalf, other than the payments in b and c | Patient Paid (D) |
 | e. total written off or charged off | not recoverable; record in Notes/EOB Varriance |
 | f. total presently outstanding that the provider may collect | Amount Owed (E) |
 | g. total paid plus total outstanding | check figure: D + E + H + K |

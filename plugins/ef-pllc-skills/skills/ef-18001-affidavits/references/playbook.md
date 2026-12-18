@@ -25,7 +25,7 @@ An 18.001 affidavit is sufficient evidence of reasonableness and necessity unles
 2. Oath: taken before an officer authorized to administer oaths: notary signature, printed name, commission expiry and seal (18.001(c)(1)). An unsworn declaration under CPRC 132.001 must carry the statutory jurat; whether to rely on one for 18.001 is the attorney's call.
 3. Itemized statement of the services and charges attached and referred to (18.001(c)(3)); the page count filled in and matching what is attached.
 4. Patient name, dates of service covered, and provider name match the bill.
-5. Billing breakdown completed (the firm's form): (a) total charged; (b) paid by private insurer; (c) paid by Medicare/Medicaid; (d) paid by the client or on the client's behalf; (e) written off; (f) presently outstanding that the provider is entitled to collect; (g) total paid plus outstanding. (g) must equal (b)+(c)+(d)+(f), and (a) must equal (g)+(e).
+5. Billing breakdown completed (the firm's form): (a) total charged; (b) paid by private insurer; (c) paid by Medicare/Medicaid; (d) paid by the client or on the client's behalf, not counting the payments in (b) and (c); (e) written off; (f) presently outstanding that the provider is entitled to collect; (g) total paid plus outstanding. (g) must equal (b)+(c)+(d)+(f), and (a) must equal (g)+(e).
 6. The reasonableness and necessity sentence is intact and not altered.
 7. Any charge on the attached bill that is not recoverable (written off, adjusted) is not presented as a charge; references to non-recoverable charges are not admissible (18.002(b-2)). Redact or explain before service.
 8. Radiology: the number of images or media stated, and the trustworthiness sentence present.

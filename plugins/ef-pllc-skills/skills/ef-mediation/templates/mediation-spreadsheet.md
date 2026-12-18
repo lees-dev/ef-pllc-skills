@@ -8,10 +8,12 @@ The firm's Economic Damages workbook, used as the mediation spreadsheet, drafted
 
 | HCP | Treatment Dates | Original Price | Patient Paid | Amount Owed | Reduction | Proposed Amount | Insurance/Lien | Lien Reduction | Proposed Amount | Medicare/Medicaid | Reduction | Proposed Amount | Notes/EOB Variance |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| {{PROVIDER}} | {{FIRST}} to {{LAST}} | {{AMOUNT}} | {{AMOUNT}} | {{AMOUNT}} | 0.7 | = Amount Owed x 0.3 | {{AMOUNT}} | 0 | = Insurance/Lien x 1 | {{AMOUNT}} | 0 | = Medicare/Medicaid x 1 | {{SOURCE; assumed/agreed; EOB variance}} |
+| {{PROVIDER}} | {{FIRST}} to {{LAST}} | {{AMOUNT}} | {{AMOUNT}} | {{AMOUNT}} | 0.7 | = Amount Owed x 0.3 | {{AMOUNT}} | 0 | = documented claim x (1 - Lien Reduction) | {{AMOUNT}} | 0 | = documented claim x (1 - Reduction) | {{SOURCE; assumed/agreed; EOB variance}} |
 | **Total** | | sum | sum | sum | | sum | sum | | sum | sum | | sum | |
 
-Paid/Incurred = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid (totals).
+Insurance/Lien and Medicare/Medicaid hold what each payer paid. Their Proposed Amounts come from the payer's documented reimbursement claim (its itemization, final demand, or the CPRC ch. 140 or procurement-cost figure, recorded in Notes with its letter), never from what it paid: a payer that paid 100 and claims 60 is proposed at 60 before any reduction. With no claim letter yet, the Proposed Amount is an estimate, labelled so with its range, and an open item.
+
+Paid/Incurred = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid (totals), each payment counted once. It is the most CPRC 41.0105 allows, not proof that the amount is recoverable. If the copy has no payer columns, use the reconciled Paid/Incurred from the Economic Damages review note.
 
 ## Other economic damages
 
@@ -45,7 +47,7 @@ Paid/Incurred = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid 
 Rules for this table:
 
 - Fee rate and expense order from the fee contract (the firm's sheets use 33%, or 40% in some matters).
-- Medical Bills = provider Proposed Amounts + lien Proposed Amounts + Medicare/Medicaid Proposed Amounts. Do not include Patient Paid (the client already paid it); the blank template's formula adds it, so check the cell.
+- Medical Bills = provider Proposed Amounts + the payers' claim-based Proposed Amounts (each documented reimbursement claim after its reduction, never what the payer paid). Do not include Patient Paid (the client already paid it); the blank template's formula adds it, so check the cell.
 - Recompute every column by hand once; the scenario numbers are the attorney's to choose.
 - Liens still estimated are shown as estimates, with the range.
 
@@ -53,4 +55,5 @@ Rules for this table:
 
 - {{ASSUMED REDUCTIONS NOT YET AGREED}}
 - {{ESTIMATED LIENS OR PAYOFFS}}
+- {{PAYERS WITHOUT A DOCUMENTED REIMBURSEMENT CLAIM (PROPOSED AMOUNT ESTIMATED)}}
 - {{SCENARIO NUMBERS TO SET}}

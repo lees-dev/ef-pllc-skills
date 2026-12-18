@@ -42,7 +42,8 @@ For the services provided, the charges break down as follows:
   a. $________  total amount charged
   b. $________  total amount paid by private insurer
   c. $________  total amount paid by Medicare/Medicaid
-  d. $________  total amount paid by {{CLIENT}} or on {{CLIENT}}'s behalf
+  d. $________  total amount paid by {{CLIENT}} or on {{CLIENT}}'s behalf,
+                not counting the payments in b and c
   e. $________  total amount written off or charged off
   f. $________  total amount presently outstanding that {{PROVIDER}} has the
                 legal right to collect after any adjustments or credits
