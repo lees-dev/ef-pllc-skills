@@ -31,7 +31,7 @@ Co-Counsel: {{CO_COUNSEL or none}}
 | Court Costs | | included in case expenses |
 | Cash Advances | {{FUNDING_COMPANY}} | -{{AMOUNT}} |
 | Guaranteed Bills | | -{{AMOUNT}} |
-| Medical Expenses | | {{AMOUNT}} |
+| Medical Expenses (protected bills, plus each unprotected bill paid at the client's direction; a bill left as the client's responsibility is not included) | | {{AMOUNT}} |
 | Net to Client | | {{AMOUNT}} |
 
 I acknowledge the receipt of ________________ in full and final settlement of my case.
@@ -68,8 +68,11 @@ Unprotected Bills (1):
 
 | Payee | Amount |
 |---|---|
-| {{PROVIDER}} | {{AMOUNT}} (client responsibility, or paid at the client's direction of {{DATE}}) |
+| {{PROVIDER}} | {{AMOUNT}} paid from the settlement at the client's direction of {{DATE}} (included in Balance to Medical Expenses) |
+| {{PROVIDER}} | {{AMOUNT}} client responsibility, not paid from the settlement |
 | or: None | |
+
+Each unprotected bill appears once, on one of the two rows: paid at the client's direction, or client responsibility.
 
 | | |
 |---|---|
@@ -126,12 +129,14 @@ Guaranteed Bills & Liens
 | {{PAYEE}} | | | | {{AMOUNT}} |
 | Subtotal Guaranteed Bills | | | | {{AMOUNT}} |
 
-Unprotected Bills
+Unprotected Bills Paid at the Client's Direction
 
 | Payee | | | | Amount |
 |---|---|---|---|---|
-| {{PAYEE}} (client responsibility) | | | | {{AMOUNT}} |
-| Subtotal Unprotected Bills | | | | {{AMOUNT}} |
+| {{PAYEE}} (paid at the client's direction of {{DATE}}) | | | | {{AMOUNT}} |
+| Subtotal Unprotected Bills Paid | | | | {{AMOUNT}} |
+
+Unprotected bills that remain the client's responsibility (not paid from the settlement and not in Total Expenses): {{PAYEE}} {{AMOUNT}}, or None. A bill paid at the client's direction is not listed here.
 
 Advances
 
