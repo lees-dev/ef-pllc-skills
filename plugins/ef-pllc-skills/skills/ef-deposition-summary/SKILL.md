@@ -8,7 +8,7 @@ metadata:
 
 # Deposition Summary
 
-> Changelog: 2026-12-18 v0.2.0 - Workbook pieces go in `MTD-` copies of the main workbook and Pretrial Outline, never the firm's files; prior statements cite the provider's record, not the Med Chron; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes.
+> Changelog: 2026-12-18 v0.2.0 - Workbook pieces go in `MTD-` copies of the main workbook and Pretrial Outline, never the firm's files; prior statements cite the provider's record, not the Med Chron; an `MTD-` file is never cited, so the Witness Index's `References` cite the transcript and exhibits, never the summary; every file it creates starts with `MTD-`, which only a person removes.
 
 ## What this does
 
@@ -74,6 +74,7 @@ Name the file the firm's way (`ef-house-style`): `MTD-YY.MM.DD Deposition Summar
 - No adjective about truthfulness, demeanour or credibility anywhere.
 - Every exhibit mentioned is in the exhibit index; unsupplied ones are in Open items.
 - Inconsistencies cite both the transcript and the prior statement (document and page).
+- Witness Index `References` cite the transcript by page:line and exhibits by Bates, never the summary; the Deposition Index names the summary only as a labelled locator, under its current `MTD-` name.
 - Every rule cited is in `references/authorities.md` as verified, or marked `[UNVERIFIED]`.
 - Nothing from another matter.
 

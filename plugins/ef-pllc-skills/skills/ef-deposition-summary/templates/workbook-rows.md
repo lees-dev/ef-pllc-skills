@@ -6,7 +6,7 @@ Workbook entries for one deposition. Paste into the `MTD-` copy of the matter's 
 
 | Party Noticing | Deponent | Date | Affiliation | Notes |
 |---|---|---|---|---|
-| {{Plf / Def (short name) / X-NOD}} | {{DEPONENT}} | {{DEPO_DATE}} | {{entity - role}} | {{mode}}; {{volumes, pages}}; read and sign {{status}}, errata due {{DATE}}; summary: `{{YY.MM.DD}} Deposition Summary; {{DEPONENT}} (Depo {{DEPO_DATE}})`; key: {{point}} ({{cite}}); follow-up: {{item}} |
+| {{Plf / Def (short name) / X-NOD}} | {{DEPONENT}} | {{DEPO_DATE}} | {{entity - role}} | {{mode}}; {{volumes, pages}}; read and sign {{status}}, errata due {{DATE}}; transcript: {{transcript file name}}; key: {{point}} ({{page:line}}); follow-up: {{item}}; draft summary, a locator and not a source: `MTD-{{YY.MM.DD}} Deposition Summary; {{DEPONENT}} (Depo {{DEPO_DATE}})` (its name as it stands; never assume a person has approved it or removed the prefix) |
 
 ## Witness Index (main workbook)
 
@@ -14,10 +14,10 @@ Update the deponent's row; add a row for each new person named in the testimony.
 
 | Photo | Name | Affliation | Role | References | Deposed | Disclosed? | Subpoena Range? (Tex -150 miles) (Fed - 100 miles) | Notes / Potential Admissions |
 |---|---|---|---|---|---|---|---|---|
-| | {{DEPONENT}} | {{ENTITY}} | {{ROLE}} | {{summary file}}; {{transcript}} | Y - {{DEPO_DATE}} | {{leave as is}} | {{leave as is}} | {{admission}} ({{page:line-page:line}}); {{admission}} ({{cite}}) |
-| | {{NEW PERSON}} | {{ENTITY}} | {{ROLE}} | named at {{page:line}} | N | {{unknown - check disclosures}} | {{unknown - see ef-dwq-subpoenas}} | |
+| | {{DEPONENT}} | {{ENTITY}} | {{ROLE}} | {{transcript file name}} {{page:line}}; Ex. {{N}} ({{Bates}}) | Y - {{DEPO_DATE}} | {{leave as is}} | {{leave as is}} | {{admission}} ({{page:line-page:line}}); {{admission}} ({{cite}}) |
+| | {{NEW PERSON}} | {{ENTITY}} | {{ROLE}} | {{transcript file name}} {{page:line}} (named) | N | {{unknown - check disclosures}} | {{unknown - see ef-dwq-subpoenas}} | |
 
-(The workbook spells the column "Affliation"; keep its spelling when pasting.)
+(The workbook spells the column "Affliation"; keep its spelling when pasting. `References` cites the transcript by page:line and exhibits by Bates or exhibit number and page, never the summary: the summary is an `MTD-` draft, not evidence.)
 
 ## Designation candidates (Pretrial Outline)
 
