@@ -36,7 +36,7 @@ Gather these. If one is missing, ask; if the figure cannot be stated without it,
 4. **Reconcile.** Original Price must equal Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + adjustments and write-offs. Any difference, and every adjustment and write-off, goes in Notes/EOB Varriance with its source.
 5. **Set the proposed reductions.** Amount Owed: 70% reduction unless the attorney sets another (Playbook). Insurance/Lien and Medicare/Medicaid: no reduction until there is a basis (statute, plan terms, procurement costs or an approved reduction). A payer's reimbursement claim is not the same figure as what it paid: record the claim in Notes with its letter, and base the proposed payment on the claim (template check 5).
 6. **Fill the other economic losses**: child support and loans (from payoff letters), property damage, wage loss or business interruption, miscellaneous.
-7. **Check the totals** (`Paid/Incurred`, `Total Economic Damages`) by hand against the column sums.
+7. **Check the totals** (`Paid/Incurred`, `Total Economic Damages`, each found by its label) by hand against the column sums. If the copied layout has no column for a documented payment, compute the reconciled Paid/Incurred and mark the sheet totals (Playbook).
 8. **Roll up a settlement** only when the attorney gives a gross figure: fee at the contract rate, referring attorney share, case expenses, child support, loans, medical bills, client share.
 9. **Draft the disclosure paragraph** if asked (`templates/damages-disclosure.md`).
 10. **Hand over** with the review note (`templates/economic-damages.md`), including the template checks below.
@@ -54,6 +54,7 @@ Full rules in `references/playbook.md`. The ones never to miss:
 - **Keep payments, balances and claims apart.** Insurance/Lien and Medicare/Medicaid hold what the payer actually paid. Amount Owed holds what the provider may still collect; a hospital or provider lien secures that balance, so record the lien in Notes only. A payer's reimbursement claim (health plan, Medicare, Medicaid) is a third figure: record it in Notes and use it only to set the proposed payment (template check 5).
 - **The fee follows the contract.** The template says 33%; the firm's sheets also use 40% (79 sheets) and 45% (10). Change the label and the formula together, only from the signed contract.
 - **Cells by label, not address.** The cell addresses in this skill are the blank template's. In a copied sheet, find each cell by its label: inserted provider rows move the totals, and older sheets have no Insurance/Lien or Medicare/Medicaid columns. Never add a column; a figure with no column goes in Notes/EOB Varriance with its source and in Open items.
+- **When the sheet cannot hold the whole figure, say so.** On an older sheet with no payer columns, a documented insurer or government payment is left out of the sheet's `Paid/Incurred` formula. Then give the reconciled Paid/Incurred separately in the review note (Patient Paid + Amount Owed + every documented payer payment, each counted once, each with its document and page), and mark the sheet's `Paid/Incurred` and `Total Economic Damages` as not to be relied on until the attorney reviews them: always in the review note, and in the cell beside each total when that cell is free. Never change the firm's formulas to make the figure fit.
 - **Template checks.** The template has five formulas that can mislead; flag them every time, never change them silently (`references/layout.md`, "Template checks").
 
 ## Output
@@ -70,9 +71,9 @@ The workbook carries the same label in row 1 above the Notes/EOB Varriance colum
 - Original Price adds charges only, and Treatment Dates run from the first to the last charged date: no credit, payment or adjustment line is counted as a charge or sets a date.
 - The firm's own sheet is unchanged; the work is in the `MTD-` copy.
 - For each row: Original Price = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + adjustments and write-offs (difference explained in Notes/EOB Varriance).
-- Each payment is in one column only, as a positive amount; no reimbursement claim or lien amount sits in Insurance/Lien, Medicare/Medicaid or Amount Owed on top of what it secures.
+- Each payment is in one column only, as a positive amount, or, where the copied layout has no column for it, in Notes/EOB Varriance and in the reconciled Paid/Incurred; no reimbursement claim or lien amount sits in Insurance/Lien, Medicare/Medicaid or Amount Owed on top of what it secures.
 - A new sheet's layout matches `references/layout.md`; an updated one keeps the firm file's name, columns and layout.
-- Totals recomputed by hand match the sheet's SUM cells, found by their labels; no provider row sits outside a SUM range.
+- Totals recomputed by hand match the sheet's SUM cells, found by their labels; no provider row sits outside a SUM range. Where the sheet's Paid/Incurred leaves out a documented payment, the review note gives the reconciled figure and marks both sheet totals not to be relied on until the attorney reviews them.
 - Reduction percentages match the Proposed Amount formulas (the template hard-codes 30%).
 - The fee label and formula match the contract; the referring attorney's share is not deducted twice.
 - Child support, loans and liens come from current payoff letters, dated.
@@ -80,4 +81,4 @@ The workbook carries the same label in row 1 above the Notes/EOB Varriance colum
 
 ## Open items for attorney review
 
-End every review note with: bill lines left out because their sign was unclear, providers without an itemized bill or affidavit, unreconciled differences, liens and payers without a final figure, reductions not yet approved, the fee rate and referral share to confirm, the template checks that applied, wage and property figures still estimates or undocumented, and citations still `[UNVERIFIED]`.
+End every review note with: sheet totals marked not to be relied on, with the reconciled figure; bill lines left out because their sign was unclear, providers without an itemized bill or affidavit, unreconciled differences, liens and payers without a final figure, reductions not yet approved, the fee rate and referral share to confirm, the template checks that applied, wage and property figures still estimates or undocumented, and citations still `[UNVERIFIED]`.

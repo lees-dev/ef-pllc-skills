@@ -55,7 +55,7 @@ Row 21 is the grid header: Times New Roman 11, bold, centred, wrapped, on a soli
 
 `Treatment | Treatment Notes` is one column with that literal header, a pipe between the two words. It is not two columns. The cell holds Treatment first, then Treatment Notes.
 
-Row 23 is the incident row: its whole width A to K has the salmon fill (RGB `FF7C80`), the "red box" of the colour code, and cell F23 reads `Date of Injury:` and `Mechanism of Injury:` with the values from rows 2 and 5. Visit rows follow from row 24, oldest first; pre-incident rows go above row 23 (insert rows so the incident row keeps its fill).
+Row 23 is the incident row: its whole width A to K has the salmon fill (RGB `FF7C80`), the "red box" of the colour code, and cell F23 reads `Date of Injury:` and `Mechanism of Injury:` with the values from rows 2 and 5. Visit rows follow from row 24, oldest first; pre-incident rows go above row 23 (insert rows so the incident row keeps its fill). Row 23 and F23 are the blank template's addresses. In a filled or updated workbook, find the incident row by its fill and its `Date of Injury:` text, and each column by its header.
 
 Body cells: Times New Roman 11, wrapped text, thin borders, no fill unless an annotation adds one.
 

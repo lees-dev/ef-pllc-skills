@@ -33,16 +33,17 @@ DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.2.0
 
 **Client:** {{LAST}}, {{FIRST}}  **Sheet:** `MTD-{{FIRM_FILE_NAME}}`, layout {{template / the firm file's own}}, draft label {{in the cell above Notes / in this note only}}  **Sheet updated through:** {{DATE}}  **File name of this note:** `MTD-YY.MM.DD Memo; Economic Damages update - {{LAST}}`
 
-Cell references below are working aids; each figure's evidence is the documents its rows cite.
+Cell references below are working aids (template addresses; in an update, the cell with that label); each figure's evidence is the documents its rows cite.
 
 | | Figure | From |
 |---|---|---|
 | Original Price (all providers) | {{AMOUNT}} | C15 |
-| Paid/Incurred | {{AMOUNT}} | B17 |
+| Paid/Incurred (the sheet's cell) | {{AMOUNT}}{{; not to be relied on until attorney review, see the reconciled figure}} | B17 |
+| Reconciled Paid/Incurred (only when the copied layout has no column for a documented payment) | {{AMOUNT}} | Patient Paid + Amount Owed + each documented payer payment once: {{payer, amount, document and page}} |
 | Adjusted or written off (not recoverable) | {{AMOUNT}} | Notes column |
 | Payers' reimbursement claims (not damages) | {{AMOUNT}} | Notes column, claim letters |
 | Proposed medical payments (G15 + J15 + M15) | {{AMOUNT}} | |
-| Total Economic Damages | {{AMOUNT}} | C35 |
+| Total Economic Damages | {{AMOUNT}}{{; not to be relied on until attorney review, when Paid/Incurred is}} | C35 |
 
 Per provider: sources used, and whether the row reconciles (Original Price = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + adjustments and write-offs). Paid/Incurred is the § 41.0105 ceiling, not a finding that the amounts are recoverable.
 
@@ -52,6 +53,7 @@ Future medical (not in the template): {{basis and source, or "no life care plan 
 
 ### Open items for attorney review
 
+- Sheet totals marked not to be relied on until attorney review, the payments they leave out, and the reconciled Paid/Incurred: {{list or none}}
 - Bill lines left out because their sign was unclear: {{list}}
 - Providers without an itemized bill or billing affidavit: {{list}}
 - Rows that do not reconcile, and by how much: {{list}}
