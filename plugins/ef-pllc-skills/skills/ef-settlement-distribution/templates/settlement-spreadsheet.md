@@ -15,8 +15,8 @@ Working sheet for the settlement (Settlement SOP step 6), drafted in an `MTD-` c
 | Balance after Case Expenses | = Balance After Fees - all Case Expenses | | |
 | Child Support | {{AMOUNT}} | {{estimate/final}} | payoff, {{DATE}} |
 | Loan (funding payoffs, each FA listed) | {{AMOUNT}} | {{estimate/final}} | payoff letter good through {{DATE}} |
-| Liens / Medicare / Medicaid / subrogation | {{AMOUNT}} | {{estimate/final}} | Reduction Requests sheet, Payoffs total (final demand or agreed amounts) |
-| Medical Bills (protected and guaranteed, approved amounts) | {{AMOUNT}} | {{estimate/final}} | Reduction Requests sheet, provider rows only (never the payoff rows, which are on the line above) |
+| Liens / Medicare / Medicaid / subrogation | {{AMOUNT}} | {{estimate/final}} | each final demand, payoff letter or written agreement, by document and page (the Reduction Requests sheet's Payoffs total is a calculation aid only) |
+| Medical Bills (protected and guaranteed, approved amounts) | {{AMOUNT}} | {{estimate/final}} | each provider's signed approval (`APPROVED. RR.` file) or itemized bill, by document and page; providers only, never the payoffs on the line above (the Reduction Requests sheet's provider rows are a calculation aid only) |
 | Partial distributions already paid | {{AMOUNT}} | final | Partial Distribution Confirmation Letter |
 | **Client Share** | = Gross - Fees - Referring Attorney (only if paid on top of the firm's fee) - Case Expenses - Child Support - Loan - Liens / Medicare / Medicaid / subrogation - Medical Bills - Partial distributions (each payee appears on one line only) | | |
 

@@ -24,7 +24,7 @@ Gather these from the matter file. If one is missing, ask; if a deadline or ruli
 - Live pleadings: Plf's live petition and Def's live answer, including affirmative defenses (they decide what the charge must submit and what Def bears the burden on).
 - The main case workbook ("0 - Client, Name"): Witness Index, Production Index, Evidence Index, Deposition Index, Theory & Law, Jury Charge, Rules, Principles & Themes, Language of Case, Defense Arguments, Credibility Issues.
 - Discovery: both sides' disclosures and supplements, expert designations (DEW), discovery responses, deposition transcripts with exhibits.
-- Damages proof: Med Chron, CPRC 18.001 affidavits served and any counteraffidavits, Economic Damages workbook, life care plan.
+- Damages proof: the medical and billing records, CPRC 18.001 affidavits served and any counteraffidavits, EOBs, the life care plan, each cited by exhibit, Bates or page. The Med Chron and the Economic Damages workbook help find and total them; they are never the proof.
 - Def's motion in limine, witness list, exhibit list and designations, once served.
 - The assigned court's standing order in limine, if it has one (the court's own published copy).
 

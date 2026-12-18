@@ -43,7 +43,7 @@ The rules the defendant broke: {{RULES from the Rules / Principles & Themes shee
 
 | Element | Amount | Basis (source) |
 |---|---|---|
-| Past medical (paid or incurred, CPRC 41.0105) | {{AMOUNT}} | Economic Damages sheet; billing records |
+| Past medical (paid or incurred, CPRC 41.0105) | {{AMOUNT}} | {{each provider's itemized bill and EOBs, by document and page or Bates}} (the Economic Damages sheet only totals them) |
 | Future medical | {{AMOUNT}} | {{life care plan / treating physician, page}} |
 | Past lost wages | {{AMOUNT}} | {{records}} |
 | Lost earning capacity | {{AMOUNT}} | {{economist / records}} |

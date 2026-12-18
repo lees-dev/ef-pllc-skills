@@ -22,7 +22,7 @@ Dear {{CONTACT_NAME}}:
 
 Thank you for the subrogation itemization dated {{ITEMIZATION_DATE}}. This letter tells you that our client's claim has resolved and gives you the documents and the calculation of the reduced subrogation interest that may be repaid from the settlement.
 
-Our client's gross recovery is {{GROSS}}. {{IF_LIMITS: The responsible parties' liability coverage was {{LIMITS}}, and there is no other coverage or responsible party, so {{GROSS}} is the total gross recovery.}} Attached as Exhibit A is {{the release / the settlement agreement}}. Attached as Exhibit B is the firm's case expense sheet; total expenses and costs are {{EXPENSES}}. Attached as Exhibit C is Chapter 140 of the Texas Civil Practice and Remedies Code.
+Our client's gross recovery is {{GROSS}}. {{IF_LIMITS: The responsible parties' liability coverage was {{LIMITS}}, and there is no other coverage or responsible party, so {{GROSS}} is the total gross recovery.}} Attached as Exhibit A is {{the release / the settlement agreement}}. Attached as Exhibit B are the invoices for the case expenses and costs, which total {{EXPENSES}}. Attached as Exhibit C is Chapter 140 of the Texas Civil Practice and Remedies Code.
 
 <!-- Before filling the fee lines, establish the fee basis under section 140.007 and record it in Open items: (a) a fee agreed between the firm and the plan, if the plan's interest is not actively represented by an attorney; (b) absent an agreement, a reasonable fee the court awards, not to exceed one-third of the plan's recovery; or (c) if the plan's own attorney actively participated in obtaining the recovery, a fee the court awards and apportions between the attorneys. One-third is a ceiling, not an automatic fee. If no agreement or award exists yet, the one-third figure is the firm's proposal and the letter says so. -->
 
@@ -41,7 +41,7 @@ The firm is ready to pay {{LESSER}} once you have reviewed the exhibits and chec
 
 {{SIGNATURE_BLOCK}}
 
-Enclosures: Exhibit A ({{RELEASE / AGREEMENT}}); Exhibit B (case expense sheet); Exhibit C (CPRC Chapter 140)
+Enclosures: Exhibit A ({{RELEASE / AGREEMENT}}); Exhibit B (case expense invoices); Exhibit C (CPRC Chapter 140)
 
 ---
 

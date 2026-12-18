@@ -66,7 +66,7 @@ The mediation statement also carries `CONFIDENTIAL MEDIATION COMMUNICATION - CPR
 ## Verify before you hand it over
 
 - The date, time, place or link, and the deadlines match the order or the mediator's notice exactly.
-- Every fact in the statement cites its source (document and page, Bates number, or deposition page:line). Every number ties to the Economic Damages or mediation spreadsheet.
+- Every fact in the statement cites its source (document and page, Bates number, or deposition page:line). Every number cites its bill, EOB, payoff letter, invoice or exhibit by document and page or Bates; the Economic Damages and mediation spreadsheets are calculation aids, never the source.
 - The net-to-client arithmetic is recomputed at each scenario, with the fee rate and expense order from the contract.
 - Nothing in a client letter or a shareable section states a fact or number the attorney has not approved; nothing from another matter, and no other case's verdict or settlement named.
 - Every authority is verified in `references/authorities.md` or marked `[UNVERIFIED]`.
