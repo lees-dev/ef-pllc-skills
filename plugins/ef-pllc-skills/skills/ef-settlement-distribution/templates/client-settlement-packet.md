@@ -68,12 +68,12 @@ Unprotected Bills (1):
 
 | Payee | Amount |
 |---|---|
-| {{PROVIDER}} | {{AMOUNT}} (client responsibility) |
+| {{PROVIDER}} | {{AMOUNT}} (client responsibility, or paid at the client's direction of {{DATE}}) |
 | or: None | |
 
 | | |
 |---|---|
-| BALANCE TO MEDICAL EXPENSES (total of protected and guaranteed bills paid): | {{AMOUNT}} |
+| BALANCE TO MEDICAL EXPENSES (total of protected and guaranteed bills paid, plus any unprotected bill paid at the client's direction): | {{AMOUNT}} |
 | Cash Advances: {{FUNDING_COMPANY}} | {{AMOUNT}} |
 | Child Support: {{PAYEE}} | {{AMOUNT}} |
 | TOTAL CLIENT RECOVERY: | {{AMOUNT}} |

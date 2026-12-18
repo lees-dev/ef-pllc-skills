@@ -16,7 +16,7 @@ Working sheet for the settlement (Settlement SOP step 6), drafted in a copy besi
 | Child Support | {{AMOUNT}} | {{estimate/final}} | payoff, {{DATE}} |
 | Loan (funding payoffs, each FA listed) | {{AMOUNT}} | {{estimate/final}} | payoff letter good through {{DATE}} |
 | Liens / Medicare / Medicaid / subrogation | {{AMOUNT}} | {{estimate/final}} | each final demand, payoff letter or written agreement, by document and page (the Reduction Requests sheet's Payoffs total is a calculation aid only) |
-| Medical Bills (protected and guaranteed, approved amounts) | {{AMOUNT}} | {{estimate/final}} | each provider's signed approval (`APPROVED. RR.` file) or itemized bill, by document and page; providers only, never the payoffs on the line above (the Reduction Requests sheet's provider rows are a calculation aid only) |
+| Medical Bills (protected and guaranteed, approved amounts, plus each unprotected bill the client directed the firm to pay) | {{AMOUNT}} | {{estimate/final}} | each provider's signed approval (`APPROVED. RR.` file) or itemized bill, by document and page, and for an unprotected bill the client's direction, by document and page; providers only, never the payoffs on the line above (the Reduction Requests sheet's provider rows are a calculation aid only) |
 | Partial distributions already paid | {{AMOUNT}} | final | Partial Distribution Confirmation Letter |
 | **Client Share** | = Gross - Fees - Referring Attorney (only if paid on top of the firm's fee) - Case Expenses - Child Support - Loan - Liens / Medicare / Medicaid / subrogation - Medical Bills - Partial distributions (each payee appears on one line only) | | |
 
@@ -24,7 +24,8 @@ Notes:
 
 - Fee percentage: the contract's percentage for the stage reached (settlement, trial, appeal). The templates' default is 33%; some matters use 40%. Confirm whether expenses come off before or after the fee.
 - Referring attorney: usually a share of the firm's fee under the FSA; confirm. List the referring attorney's case expenses separately.
-- Unprotected bills are not deducted; list them for the client as client responsibility.
+- An unprotected bill is not deducted; list it for the client as client responsibility, unless the client directs the firm to pay it from the settlement. Then it goes in Medical Bills once, citing that direction, and comes off the client responsibility list.
+- Never deduct what the client already paid a provider (Patient Paid). A documented duty to repay whoever funded a payment is a separate obligation, deducted once on its own line (Loan, or Liens / Medicare / Medicaid / subrogation).
 - Estimates stay labelled "estimate" until the written final number arrives. No disbursement on an estimate.
 
 ## Several clients

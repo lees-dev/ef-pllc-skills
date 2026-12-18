@@ -8,7 +8,7 @@ metadata:
 
 # Settlement to the last check
 
-> Changelog: 2026-12-18 v0.2.0 - Final accounting, settlement and case expense spreadsheets are drafted in `MTD-` copies, never the firm's files; expense figures cite the invoices; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; only the firm's authorized signer signs checks; lien and medical lines cite payoff letters and signed approvals; the client packet, reduction drafts and release redline carry `MTD-` in the SOP sequence, and every template that saves a draft gives its `MTD-` file name.
+> Changelog: 2026-12-18 v0.2.0 - Final accounting, settlement and case expense spreadsheets are drafted in `MTD-` copies, never the firm's files; expense figures cite the invoices; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; only the firm's authorized signer signs checks; lien and medical lines cite payoff letters and signed approvals; the client packet, reduction drafts and release redline carry `MTD-` in the SOP sequence, and every template that saves a draft gives its `MTD-` file name; the settlement spreadsheet, packet and checks deduct an unprotected bill once when the client directs the firm to pay it, never Patient Paid, and a repayment duty on its own line.
 
 ## What this does
 
@@ -74,8 +74,9 @@ Your drafts start with `MTD-`, followed by the template's file name. Staff name 
 
 ## Verify before you hand it over
 
-- The packet foots: Settlement - fees - case expenses - medical (protected and guaranteed) - advances and loans - child support - partial distributions = net to client, on every page and every client's sheet, and the Global sheet equals the sum of the clients.
+- The packet foots: Settlement - fees - case expenses - medical (protected and guaranteed, plus any unprotected bill the client directed the firm to pay) - advances and loans - child support - partial distributions = net to client, on every page and every client's sheet, and the Global sheet equals the sum of the clients.
 - Each line cites its source: agreement, fee contract, FSA, invoice, approved RR, payoff letter or final demand.
+- Each obligation the settlement pays comes off once: an unprotected bill only with the client's cited direction, never Patient Paid, and a repayment duty on its own line.
 - The fee percentage and the expense order match the fee contract; the referring-attorney share matches the FSA.
 - Every payee on the statement has a final accounting folder and a row in the Final Distribution Spreadsheet; every check's memo and file name follow the SOP.
 - Every authority is verified in `references/authorities.md` or marked `[UNVERIFIED]`.
