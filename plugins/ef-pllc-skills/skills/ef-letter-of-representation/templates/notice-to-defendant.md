@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-letter-of-representation v0.2.0
+DRAFT - FOR ATTORNEY REVIEW - ef-letter-of-representation v0.3.0
 
 <!-- Three variants. Use one per letter. File name: MTD-YY.MM.DD Ltr; {{RECIPIENT}} (Notice of Claim) | (Notice of Claim - Tort Claims Act) | (Notice; Texas Uniform Fraudulent Transfer Act). Delete comments before review. -->
 
@@ -64,6 +64,8 @@ This firm represents {{CLIENT_NAME}}. This letter gives notice of {{his/her}} cl
 
 **Time and place.** {{DATE}}, at approximately {{TIME}}, at {{EXACT_LOCATION}}.
 
+<!-- Required (CPRC 101.101(a)(1)): reasonably describe the damage or injury claimed. Unlike the other opening letters, this notice names the injuries. Name each injury known now from a record in the file and cite it in the open items; the attorney confirms the description is sufficient. -->
+
 **The injury and damage claimed.** {{CLIENT_NAME}} suffered bodily injuries, including {{INJURIES_KNOWN_NOW}}, and {{property damage to his/her vehicle}}. {{He/She}} claims damages for medical expenses, pain, mental anguish, physical impairment, lost earnings and property damage, in amounts not yet known.
 
 Please preserve all evidence related to the incident, including {{ITEMS: vehicle and its data, video, employee statements, reports, maintenance records}}, and forward this notice to the unit's risk manager and any insurer or administrator.
@@ -108,5 +110,6 @@ cc: {{ALL_COUNSEL_OF_RECORD_IF_SUIT_FILED}}
 
 - [ ] Each defendant's identity and address confirmed from: {{CRASH_REPORT | TxSOS | other}}
 - [ ] Governmental notice: incident date, six-month date, charter period, recipient and proof of delivery
+- [ ] Governmental notice: the injury and damage description is sufficient (CPRC 101.101(a)); each injury's source: {{RECORD, p.}}
 - [ ] Whether a health care provider is involved (stop: CPRC ch. 74 notice is the attorney's)
 - [ ] Variant 3 approved, and the produced policy's Bates cite checked

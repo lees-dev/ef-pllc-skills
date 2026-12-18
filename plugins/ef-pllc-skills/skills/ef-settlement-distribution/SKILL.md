@@ -2,13 +2,13 @@
 name: ef-settlement-distribution
 description: "Use when a case settles and the money must reach everyone: release review, settlement statement and client packet, IOLTA deposit, final accounting checks, referring-attorney fee, closing."
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   updated: "2026-12-18"
 ---
 
 # Settlement to the last check
 
-> Changelog: 2026-12-18 v0.2.0 - Final accounting, settlement and case expense spreadsheets are drafted in `MTD-` copies, never the firm's files; expense figures cite the invoices; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; only the firm's authorized signer signs checks; lien and medical lines cite payoff letters and signed approvals; the client packet, reduction drafts and release redline carry `MTD-` in the SOP sequence, and every template that saves a draft gives its `MTD-` file name; the settlement spreadsheet, packet and checks deduct an unprotected bill once when the client directs the firm to pay it, never Patient Paid, and a repayment duty on its own line.
+> Changelog: 2026-12-18 v0.3.0 - The release redline goes back to opposing counsel only after the attorney approves it, and a person sends it; the final accounting template, playbook and SOP sequence reserve each check's signature for the firm's authorized signer after the attorney approves the accounting; the SOP sequence's release steps wait for the attorney's approval.
 
 ## What this does
 
@@ -37,7 +37,7 @@ Follow `references/sequence.md`, which spells out each step with its naming, fol
 2. **Once the attorney approves the letters, tell everyone else and ask for final accounting**: providers (stop treatment, final bill, reduction request), vendors, experts, consultants, lienholders and funding companies (payoff), subrogation interests, and the referring attorney (final case expenses).
 3. **Run the county lien check** and the **case expenses review** (folder and spreadsheet agree; invoices named correctly; corrections go in `MTD-00 - Case Expenses & Invoices`).
 4. **Build the settlement spreadsheet** as an `MTD-` copy (`templates/settlement-spreadsheet.md`) from what is known; update it as reductions come back.
-5. **Review and redline the release** with `templates/release-review.md`; recirculate to opposing counsel.
+5. **Review and redline the release** with `templates/release-review.md`. Once the attorney approves the redlines, a person sends them to opposing counsel.
 6. **Draft the client settlement packet** (`templates/client-settlement-packet.md`) once every claim has a final number or a held amount.
 7. **Execute the release** once the attorney approves it: send it to the client, help with signing and notarization (in office, digital notary, or a bank or post-office notary, scanned back), send it to the defense and calendar the deadline for the check.
 8. **Receive and deposit**: follow up on the check, scan it and the IOLTA deposit receipt to the settlement folder's main page.
@@ -64,7 +64,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 Fill the templates the step calls for. Every draft is headed:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.2.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.3.0`
 
 Your drafts start with `MTD-`, followed by the template's file name. Staff name what they sign, scan or receive (`ef-house-style`):
 

@@ -2,13 +2,13 @@
 name: ef-letter-of-representation
 description: "Use when a new injury case needs its opening letters: representation (LOR) to carriers, PIP/UM claim, preservation (spoliation), notice to possible defendants, or a declarations-page request."
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   updated: "2026-12-18"
 ---
 
 # Letters of representation, notice and preservation
 
-> Changelog: 2026-12-18 v0.2.0 - Case Checklist and insurance entries go in an `MTD-` copy, never the firm's workbook; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval.
+> Changelog: 2026-12-18 v0.3.0 - The governmental notice is exempt from the no-injury-detail rule: it must reasonably describe the damage or injury claimed, the time and place, and the incident (CPRC 101.101(a)), and verification checks that its description is sufficient, with each injury taken from a cited record.
 
 ## What this does
 
@@ -58,8 +58,8 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Ask for every policy**: primary, excess, umbrella, supplemental and secondary, with declarations pages. Texas has no statute found that forces a liability carrier to disclose limits before suit, so the letter asks, and the limits come in the initial disclosures once suit is filed.
 - **Preserve first, inspect later.** Ask the holder to confirm in writing, to forward the letter to anyone else holding the evidence, and to set up an inspection; any destruction will be treated as intentional.
 - **Client's own carrier:** PIP and UM/UIM apply unless the named insured rejected them in writing, so ask for the signed rejection; ask for written permission to settle with the at-fault carrier for its limits and to sue, or a written reason for withholding it.
-- **Governmental unit: six months.** Notice must reach the unit within six months of the incident (a city charter may set less), describing the injury, the time and place, and the incident.
-- **No admissions and no medical detail.** These letters announce representation and demand preservation; injuries and treatment wait for the demand.
+- **Governmental unit: six months.** Notice must reach the unit within six months of the incident (a city charter may set less), reasonably describing the damage or injury claimed, the time and place, and the incident (CPRC 101.101(a)).
+- **No admissions, and no medical detail except in the governmental notice.** The other letters announce representation and demand preservation; injuries and treatment wait for the demand. The governmental notice must describe the injury and damage claimed, so it names each injury known now, taken from a record in the file.
 - **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 - **Nothing goes out until the attorney approves it.** You draft; a person sends, serves or files only after the attorney approves. You never sign: the attorney or the firm's authorized signer signs for the firm, and the client or custodian signs their own part.
@@ -68,7 +68,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 Fill the template for each recipient. The draft's first line is:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-letter-of-representation v0.2.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-letter-of-representation v0.3.0`
 
 File names, the firm's way (`ef-house-style`): `MTD-YY.MM.DD LOR; <Recipient>`, `MTD-YY.MM.DD LOR & POE; <Recipient>`, and `MTD-YY.MM.DD Ltr; <Recipient> (<subject>)` for other letters.
 
@@ -77,11 +77,12 @@ File names, the firm's way (`ef-house-style`): `MTD-YY.MM.DD LOR; <Recipient>`, 
 - The fee contract or consent to associate is signed before any letter is dated.
 - Every recipient, address, claim number and vehicle identifier comes from a document in the file (cite it in the open items), not from memory.
 - The right list is used: the commercial-vehicle list for any truck, bus or company vehicle; video requests to every business near the scene.
-- Each letter names the incident date and place, the client, and the insured or party, and nothing about injuries or treatment.
+- Each letter names the incident date and place, the client, and the insured or party. Every letter except the governmental notice says nothing about injuries or treatment.
+- The governmental notice reasonably describes the damage or injury claimed, the time and place, and the incident (CPRC 101.101(a)). Each injury it names comes from a record in the file (cite it in the open items), any property damage is included, and nothing the records do not support is added. The attorney confirms the description is sufficient.
 - The governmental notice deadline is computed from the incident date (six months, or the charter period if shorter) and stated with its rule.
 - Every authority is verified in `references/authorities.md` or marked `[UNVERIFIED]`.
 - Nothing from another matter.
 
 ## Open items for attorney review
 
-End every set of letters with: the recipient table (who, why, delivery method, sent date); recipients still unknown; any governmental or charter deadline and its computation; whether the firm or the client handles property damage; letters that need the attorney's signature; and the follow-up dates to calendar.
+End every set of letters with: the recipient table (who, why, delivery method, sent date); recipients still unknown; any governmental or charter deadline and its computation, and whether the governmental notice's injury and damage description is sufficient; whether the firm or the client handles property damage; letters that need the attorney's signature; and the follow-up dates to calendar.

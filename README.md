@@ -55,6 +55,7 @@ The skills correct these, and each is written into the skill as an item for the 
 - The firm's 18.001 notices say the affidavits are filed with the court. Since 2019 the affidavits are served and only a notice is filed. The counteraffidavit motion-to-strike form rests on superseded case law.
 - The firm's discovery objections raise privilege as an objection; TRCP 193.3 calls for a withholding statement instead. Its scope-of-discovery paragraph uses the federal "claim or defense" wording; TRCP 192.3(a) says "relevant to the subject matter".
 - The petition and discovery forms cite pre-2026 TRCP 47(c) brackets; the Supreme Court's October 2026 order raised the $250,000 bracket to $325,000.
+- The client deposition letter gives the client a set answer to "Is that all?". The skill's letter has the client answer from present memory and tell the attorney about any change from an earlier answer.
 - The calculator's limitations date (incident + 730 days) lands a day early across a leap day. That errs safe, and the skill shows both dates.
 
 ## Install later (not done)

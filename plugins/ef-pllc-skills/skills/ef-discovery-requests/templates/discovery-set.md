@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.2.0
+DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.3.0
 Draft name: MTD-{{YY.MM.DD}} Plf's {{1st}} ROG, RFP, and RFA to {{DEF_SHORT_NAME}}
 Defendant role: {{driver | commercial driver | employer/motor carrier | premises owner/occupier | rideshare driver}} | Level: {{2 | 3 (order signed {{date}})}} | Interrogatories in this set: {{n}} (total served on this party: {{n}} of {{limit}})
 Initial disclosures due: {{date}} (TRCP 194.2(a): first answer or general appearance {{date}} + 30, or, for a defendant first served or joined later, its service or joinder {{date}} + 30) | Earliest service: after that date (TRCP 192.2(a)) | Last day to serve: {{end of discovery period - 30 days}}

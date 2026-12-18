@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.2.0
+DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.3.0
 
 # Final Distribution Spreadsheet - {{CLIENT}}
 
@@ -36,7 +36,7 @@ Make one folder for each vendor, provider, lienholder, expert, the referring att
 
 Printing: checks face down, header away from you; set to print to page; lowest check number on top so numbers print in sequence.
 
-Signing and scanning: sign; scan; split the scan into one file per check; save each to its payee's folder:
+Signing and scanning: once the attorney approves the accounting, the firm's authorized signer signs each check (you never sign); then scan; split the scan into one file per check; save each to its payee's folder:
 
 - `YY.MM.DD Check {{NUM}}. FA. {{PAYEE}}. {{CLIENT}} - {{AMOUNT}}`
 - `YY.MM.DD Check {{NUM}}. Client Disbursement. {{CLIENT}} - {{AMOUNT}}`

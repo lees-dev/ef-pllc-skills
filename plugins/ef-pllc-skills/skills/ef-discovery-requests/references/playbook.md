@@ -8,7 +8,7 @@ The firm's positions, written as rules. Counts come from the firm's own Word dra
 - **Not before the defendant's initial disclosures are due.** In a suit filed on or after Jan. 1, 2021, a party cannot serve discovery on another party until that party's initial disclosures are due, unless agreed or ordered (TRCP 192.2(a)(1)). Disclosures are due 30 days after the filing of the first answer or general appearance, or 30 days after a later party is served or joined (194.2(a)). The firm sends the set as soon as that date passes.
 - **Old cases.** A suit filed before Jan. 1, 2021 keeps the old rules, including requests for disclosure (Misc. Dkt. 20-9153). Check the filing date before using this skill's disclosure assumptions.
 - **Last day to serve.** Requests must be served at least 30 days before the discovery period ends (196.1(a), 197.1, 198.1). Level 2 period: from the date initial disclosures are due to the earlier of 30 days before trial or nine months after initial disclosures are due (190.3(b)(1)(A)); Level 3: the court's order.
-- **Supplement our own discovery** on the Disc'y SOP cycle (separate from this skill): identify new material (medical, billing and radiology records; records with affidavits; studies; articles; plaintiff's photos and video; witnesses; expert materials), stage it in "Attn Review" or "NTP", draft the supplemental document (Supplemental DEW; Supplemental Disclosure), serve by email, and save proof of service to the discovery proof-of-service folder.
+- **Supplement our own discovery** on the Disc'y SOP cycle (separate from this skill): identify new material (medical, billing and radiology records; records with affidavits; studies; articles; plaintiff's photos and video; witnesses; expert materials), stage it in "Attn Review" or "NTP", draft the supplemental document (Supplemental DEW; Supplemental Disclosure); once the attorney approves it, a person serves it by email and saves proof of service to the discovery proof-of-service folder.
 
 ## 2. Form of the set
 
@@ -80,7 +80,7 @@ The request bank (`request-bank.md`) holds each module. Positions:
 
 - **Overbroad in time or scope** (In re CSX Corp. [UNVERIFIED]): use the bank's windows (24 hours, 72 hours, 14 days, 30 days, 6 months, 3 years, 5 years, 10 years) tied to the record type, not "all documents ever".
 - **ESI not reasonably available** (196.4; In re Weekley Homes): name the form; ask for the telematics dashboard access as an alternative; offer to confer.
-- **Work product and anticipation of litigation** (192.5) for investigation files and root-cause analyses: ask the interrogatory about the investigation anyway (facts are discoverable); when material is withheld, serve a written request to identify it, answered in 15 days (193.3(b)).
+- **Work product and anticipation of litigation** (192.5) for investigation files and root-cause analyses: ask the interrogatory about the investigation anyway (facts are discoverable); when material is withheld, draft a written request to identify it, answered in 15 days (193.3(b)); a person serves it only after the attorney approves it.
 - **Nonparty medical records**: requesting a defendant's or nonparty's medical records requires serving the nonparty (196.1(c)); do not ask the carrier for its driver's medical records without that step or a release.
 
 ## 9. Tracking and review

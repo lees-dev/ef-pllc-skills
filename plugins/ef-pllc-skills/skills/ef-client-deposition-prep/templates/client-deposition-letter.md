@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-client-deposition-prep v0.2.0
+DRAFT - FOR ATTORNEY REVIEW - ef-client-deposition-prep v0.3.0
 (Remove this line only when the attorney approves and signs the final letter.)
 <!-- File name: `MTD-YY.MM.DD Ltr to Client; Deposition Preparation` -->
 
@@ -35,7 +35,7 @@ Each side in a lawsuit has the right to question the other side's party under oa
 5. **Stay calm about personal questions.** Lawyers usually ask about your education, work and family history. That is routine.
 6. **Video.** If the deposition is videotaped, ignore the camera and focus on the question and the person asking it.
 7. **Answer the question, don't argue.** You are not there to convince the other lawyer of anything. Answer accurately, politely and briefly.
-8. **Testify only to what you remember.** You can only say what you remember seeing, doing or hearing. Some things you will remember clearly and some you will not.
+8. **Testify only to what you remember.** You can only say what you remember seeing, doing or hearing. Some things you will remember clearly and some you will not. If you now remember something differently from an earlier answer or statement, or remember more, tell us before the deposition. At the deposition, say what you remember.
 9. **It's fine not to remember exactly.** If you are not completely sure, say you are answering from memory, or to the best of your recollection.
 10. **Answer even if the question seems unfair.** Many questions would not be allowed at trial, but the other side is still entitled to an answer, unless your lawyer tells you not to answer.
 11. **Don't guess.** Never state as a fact something you do not know. An honest estimate is fine. A guess is not. If you would have to speculate, say "I don't know."
@@ -45,7 +45,7 @@ Each side in a lawsuit has the right to question the other side's party under oa
 15. **Watch for paraphrases.** If the lawyer restates your answer and any word is wrong, say so.
 16. **Objections.** Your lawyer may object. The only objections allowed are "form", "leading" and "non-responsive". After an objection, keep answering unless your lawyer tells you not to.
 17. **You cannot stop to talk to your lawyer.** Private talks with your lawyer during the questioning are allowed only to decide whether a privilege applies, or during agreed breaks. That is why we prepare beforehand.
-18. **Don't get boxed in.** When asked "Is that all?" or "What else?", say "That is all I can remember right now."
+18. **"Is that all?"** When asked "Is that all?" or "What else?", answer from what you remember. If you remember more, say it. If you have told all you remember, say so in your own words.
 19. **It's not a memory test.** Do not memorize answers. Answer slowly, calmly and honestly.
 20. **Make sure you understand.** Do not answer a question you did not hear or do not understand. Ask to have it repeated.
 21. **Ask for clarification.** "I do not understand the question. Could you please clarify it?" or "Please rephrase the question."

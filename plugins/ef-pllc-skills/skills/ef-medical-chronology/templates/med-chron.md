@@ -9,7 +9,7 @@ File: `MTD-` plus the firm's exact file name, beside it (a new one: `MTD-0 - Med
 | Cell | Content |
 |---|---|
 | A1 (merged A1:I1) | `Medical Chronology - {{LAST}}, {{FIRST}}` |
-| K1 in the template; in an update, the title-row cell above the copy's Notes column | `DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.2.0` (deleted when the attorney approves; if the copied layout has no free cell there, the label is in the cover note only) |
+| K1 in the template; in an update, the title-row cell above the copy's Notes column | `DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.3.0` (deleted when the attorney approves; if the copied layout has no free cell there, the label is in the cover note only) |
 
 ## Header block (label in A, value in merged B:E)
 

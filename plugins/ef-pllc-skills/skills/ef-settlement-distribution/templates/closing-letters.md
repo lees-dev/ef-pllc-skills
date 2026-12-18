@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.2.0
+DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.3.0
 
 Closing letters: (A) to opposing counsel on settlement, (B) thank-you to the referring attorney, (C) agent receipt letter, (D) client testimonial acknowledgment and release outline.
 

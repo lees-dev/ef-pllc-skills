@@ -2,13 +2,13 @@
 name: ef-records-request
 description: "Use when ordering or tracking a client's medical, billing or radiology records (M, B, R Recs): records requests, HIPAA authorizations, the provider list and status chart, follow-ups and re-orders."
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   updated: "2026-12-18"
 ---
 
 # Records requests (M, B, R Recs)
 
-> Changelog: 2026-12-18 v0.2.0 - The provider list is drafted in an `MTD-` copy beside the firm's chart; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; the authorization and provider-chart templates give their `MTD-` file names.
+> Changelog: 2026-12-18 v0.3.0 - In litigation the 18.001 affidavits and their records are served on every party and only the notice of service is filed (CPRC 18.001(d-2), checked 2026-12-18); the affidavits and records are filed only when another rule or an order requires it, and then redacted.
 
 ## What this does
 
@@ -57,7 +57,7 @@ Full rules in `references/playbook.md`. Never miss these:
 
 Fill `templates/records-request-letter.md` (one per provider), `templates/hipaa-authorization.md` (when a new authorization is needed) and `templates/provider-list-status.md` (the chart and the status report). Each draft is headed:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-records-request v0.2.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-records-request v0.3.0`
 
 The chart is a workbook sheet titled `Medical Provider List and Status Chart`; keep its columns exactly as the template lists them.
 
