@@ -34,12 +34,12 @@ If admission responses were late, write "DEEMED (TRCP 198.2(c))" in Notes and te
 
 | Number | Request | Objections | Response/Production | Compel/Strike Objection | Notes/Analysis | Hot (Y/N) Reason |
 |---|---|---|---|---|---|---|
-| ROG 1 | {{short form of the request}} | {{each objection, in the defense's terms}} | {{answer in brief; or Bates range produced}} | {{Strike: no specific basis or extent stated (193.2(a)) / Compel: incomplete or evasive (193.1) / 193.3(b) request / Deemed (198.2(c)) / None}} | {{what it means for the case; follow-up; conference date}} | {{Y - reason / N}} |
+| ROG 1 | {{request as served}} | {{objections as served, or "None"}} | {{answer as served; Bates range of anything produced; "none"}} | {{Strike: no specific basis or extent stated (193.2(a)) / Compel: incomplete or evasive (193.1) / 193.3(b) request / Deemed (198.2(c)) / None}} | {{what it means for the case; follow-up; conference date}} | {{Y - reason / N}} |
 | RFP 1 | | | | | | |
 | RFA 1 | | | | | | |
 
 Rules for the sheet:
-- One row per request, numbered as served (ROG, RFP, RFA). Quote nothing at length; summarize.
+- One row per request, numbered as served (ROG, RFP, RFA). Request, Objections and Response/Production hold the served text word for word, never paraphrased; summaries and analysis go in Notes/Analysis. ef-motion-to-compel fills the same sheet the same way.
 - Every fact in Response/Production cites its source: response page or Bates number.
 - "Hot" is Y only with a reason (an admission of course and scope, a prior accident, a log violation, video that existed and is gone).
 - When material was withheld, serve the written request to identify it (answer due in 15 days, 193.3(b)) and calendar it.

@@ -8,7 +8,7 @@ metadata:
 
 # Written discovery to defendants
 
-> Changelog: 2026-12-18 v0.2.0 - Discovery Index and review rows go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes.
+> Changelog: 2026-12-18 v0.2.0 - Discovery Index and review rows go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; Written Discovery Review rows quote the served text word for word, as ef-motion-to-compel needs; In re CSX and Marino v. King carry `[UNVERIFIED]`, and Marino's bad-faith exception is stated.
 
 ## What this does
 
@@ -40,7 +40,7 @@ Never assume a date, a name or a level. Put anything unconfirmed under Open item
 6. **Fix the known errors** in the firm's bank (`references/playbook.md`, section 7), including the removed federal rule the old set still cites.
 7. **Verify** (below) and list the Open items.
 8. **After attorney approval**: serve on all parties of record by e-service or email (TRCP 191.5, 21a); do not file (191.4); save the served set and proof of service to the Discovery folder; add the Discovery Index row; calendar the response date. Use `templates/tracking-and-review.md`.
-9. **When responses arrive**, build the Written Discovery Review block for that party and response, flag objections to compel or strike, deemed admissions and withheld material, and send the list to the attorney.
+9. **When responses arrive**, build the Written Discovery Review block for that party and response (the served request, objections and response word for word in their columns, summaries only in Notes/Analysis), flag objections to compel or strike, deemed admissions and withheld material, and send the list to the attorney.
 
 ## Playbook
 
@@ -71,6 +71,7 @@ Fill `templates/discovery-set.md` for each defendant and `templates/tracking-and
 - No request seeks testifying-expert discovery outside Rule 195; no request cites a removed rule (49 C.F.R. § 391.27).
 - Each statute, rule and case is listed as verified in `references/authorities.md` or marked `[UNVERIFIED]`. No invented citation, pin cite or quotation.
 - Response date computed from the service date and method (TRCP 4, 21a).
+- Written Discovery Review rows quote the served request, objections and response word for word; nothing is paraphrased outside Notes/Analysis.
 - Nothing from another matter: no other client's names, vehicles, facts or request wording tied to another case.
 
 ## Open items for attorney review

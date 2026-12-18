@@ -8,7 +8,7 @@ metadata:
 
 # Motion to Compel and to Strike Objections
 
-> Changelog: 2026-12-18 v0.2.0 - Discovery Index, review sheet and Pleadings Index rows go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval.
+> Changelog: 2026-12-18 v0.2.0 - Discovery Index, review sheet and Pleadings Index rows go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; review-sheet rows already present are checked against the served documents and rebuilt if they paraphrase.
 
 ## What this does
 
