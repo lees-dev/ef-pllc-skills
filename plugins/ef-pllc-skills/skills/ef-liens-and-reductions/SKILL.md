@@ -51,6 +51,7 @@ The full rules are in `references/playbook.md`; the per-claim rules are in `refe
 - **Government payors are paid in full on their final number.** Medicare and Medicaid amounts stay in trust until the final demand or final lien letter arrives; then pay promptly. Plan Medicare's windows before the case settles: resolve disputes, then download the time-stamped summary no more than 3 business days before the settlement date and settle inside that window; after settlement, submit the settlement information through the portal within 30 days (or the final amount is void), and reimburse within 60 days of receiving the payment (`references/claim-types.md`).
 - **The plan document decides ERISA.** Get the plan documents before conceding anything; a self-funded ERISA plan is outside Chapter 140.
 - **Disputed money stays in trust.** Pay the undisputed portion; hold the disputed portion until it is resolved (TDRPC 1.15).
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Work in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - Reduction Rqst Efforts; <Last>`); if that copy exists, ask before replacing it. Never cite an `MTD-` file.
 
 ## Output
@@ -59,10 +60,13 @@ Fill `templates/reduction-tracker.md` and the letters it calls for. Every draft 
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.2.0`
 
-Name files the firm's way (`ef-house-style`):
+Name files the firm's way (`ef-house-style`). Your drafts:
 
-- `YY.MM.DD OFFER. RR. {{PROVIDER}}. {{CLIENT}} [{{BILLED}}] - {{OFFER}}`
-- `YY.MM.DD COUNTER. RR. {{PROVIDER}}. {{CLIENT}} [{{BILLED}}] - {{COUNTER}}`
+- `MTD-YY.MM.DD OFFER. RR. {{PROVIDER}}. {{CLIENT}} [{{BILLED}}] - {{OFFER}}`
+- `MTD-YY.MM.DD COUNTER. RR. {{PROVIDER}}. {{CLIENT}} [{{BILLED}}] - {{COUNTER}}`
+
+What staff save when it comes back:
+
 - `YY.MM.DD APPROVED. RR. {{PROVIDER}}. {{CLIENT}} [{{BILLED}}] - {{APPROVED}}`
 - `YY.MM.DD Funding Agreement [No {{N}}] - ${{N}}K` (saved to the funding vendor's main page)
 

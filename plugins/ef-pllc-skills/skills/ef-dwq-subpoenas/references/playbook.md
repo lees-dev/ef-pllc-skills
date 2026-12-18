@@ -70,7 +70,7 @@ Calendar entries follow the firm's DCO calculator style: `<Client> - [Deadline] 
 - Certificate of conference: counsel conferred (usually by email) and could not agree; state opposing counsel's position.
 - Proposed order: having considered the motion, responses and argument, the court grants the motion and quashes the DWQ, or limits it to stated terms.
 - File it, serve it on all parties and send it to the vendor before the compliance date (TRCP 176.6(e)); set it for hearing and calendar the hearing.
-- Name: `YY.MM.DD Plf Mtn to Quash & Objections to Def DWQ; <Target>`.
+- Name: `MTD-YY.MM.DD Plf Mtn to Quash & Objections to Def DWQ; <Target>` while it is Claude's draft.
 
 ## 7. After a DWQ is executed
 

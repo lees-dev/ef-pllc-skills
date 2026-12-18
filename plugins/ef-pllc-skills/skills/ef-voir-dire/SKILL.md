@@ -54,6 +54,7 @@ Full method in `references/playbook.md`; questions in `references/question-bank.
 - **Lock in a bias before anyone can rehabilitate it.** Commit the juror to the bias, then to "more than more likely than not", then to "nothing anyone says will change that", then make the challenge.
 - **No commitment to a verdict on the case's facts.** Ask about attitudes and kinds of evidence, not "if the evidence shows X, would you find Y?".
 - **Insurance follows the case type and the limine order.** Never suggest a defendant is insured in a third-party case.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`, `MTD-0 - Trial Outline; <Plaintiff> v. <Defendant>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
@@ -62,7 +63,7 @@ Fill `templates/voir-dire-outline.md` (Voir Dire sheet rows and the Trial Outlin
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-voir-dire v0.2.0`
 
-Name files the firm's way (`ef-house-style`), for example `YY.MM.DD Plf's Voir Dire Outline` and `YY.MM.DD Plf's Proposed Supplemental Juror Questionnaire`.
+Name files the firm's way (`ef-house-style`), for example `MTD-YY.MM.DD Plf's Voir Dire Outline` and `MTD-YY.MM.DD Plf's Proposed Supplemental Juror Questionnaire`.
 
 ## Verify before you hand it over
 

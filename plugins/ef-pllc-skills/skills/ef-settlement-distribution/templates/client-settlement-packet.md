@@ -4,7 +4,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.2.0
 
 Order of the packet: 1. Settlement Overview; 2. Settlement Distribution Statement (signed and notarized); 3. Settlement Case Expenses; then the cover sheets with their attachments (Case Expenses, Client Advances, Protected Bills, Unprotected Bills). Every amount ties to the settlement spreadsheet and to a source document in the file.
 
-File names: `YY.MM.DD Settlement Statement; Overview [{{CLIENT}}]`, `YY.MM.DD Settlement Statement; Distribution Statement [{{CLIENT}}]`, `YY.MM.DD Settlement Statement; Case Expenses [{{CLIENT}}]`.
+File names: `MTD-YY.MM.DD Settlement Statement; Overview [{{CLIENT}}]`, `MTD-YY.MM.DD Settlement Statement; Distribution Statement [{{CLIENT}}]`, `MTD-YY.MM.DD Settlement Statement; Case Expenses [{{CLIENT}}]`.
 
 ---
 

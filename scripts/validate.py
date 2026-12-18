@@ -18,6 +18,9 @@ NAME = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 CHANGELOG = re.compile(r"^> Changelog: \d{4}-\d{2}-\d{2} v\d+\.\d+\.\d+ - .+")
 FIELDS = {"name", "description", "metadata", "license", "compatibility", "allowed-tools"}
 SECTIONS = ("Before you start", "Steps", "Playbook", "Output", "Verify", "Open items for attorney review")
+MTD_RULE = "**Every file you create starts with `MTD-`**"
+FILE_NAME_LINE = re.compile(r"(?i)\b(?:file names?(?: of [a-z ]+)?|draft name):|\bfile name `")
+UNPREFIXED_DATE = re.compile(r"(?<![\w{-])(?:\{\{)?YY\.MM\.DD")
 
 
 KEY = re.compile(r"^( *)([A-Za-z0-9_-]+):(?: (.*))?$")
@@ -110,6 +113,12 @@ def check(skill: Path) -> list[str]:
             problems.append(f"missing section: {section}")
     if "DRAFT - FOR ATTORNEY REVIEW" not in body:
         problems.append("missing the draft header label")
+    if MTD_RULE not in body:
+        problems.append(f"Playbook must carry the line {MTD_RULE} (CONVENTIONS.md)")
+    for template in sorted((skill / "templates").glob("*.md")):
+        for number, line in enumerate(template.read_text(encoding="utf-8").splitlines(), start=1):
+            if FILE_NAME_LINE.search(line) and UNPREFIXED_DATE.search(line):
+                problems.append(f"templates/{template.name}:{number}: a draft's file name must start with MTD-")
     if not (skill / "references" / "playbook.md").is_file():
         problems.append("missing references/playbook.md")
     if not any((skill / "templates").glob("*.md")):

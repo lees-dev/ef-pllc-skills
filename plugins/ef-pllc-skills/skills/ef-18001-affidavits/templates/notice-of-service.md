@@ -2,7 +2,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-18001-affidavits v0.2.0
 
 # Notice of service of 18.001 affidavits
 
-File name: `YY.MM.DD Plf's Notice of Service of Affidavits (18.001); {{PROVIDERS or "All Providers"}}` (older firm notices: `Notice of Filing Affidavits`). Caption, signature block and certificate of service per ef-house-style. Filed with the clerk on the day the affidavits are served (CPRC 18.001(d-2)).
+File name: `MTD-YY.MM.DD Plf's Notice of Service of Affidavits (18.001); {{PROVIDERS or "All Providers"}}` (older firm notices: `Notice of Filing Affidavits`). Caption, signature block and certificate of service per ef-house-style. Filed with the clerk on the day the affidavits are served (CPRC 18.001(d-2)).
 
 ```
                               CAUSE NO. {{CAUSE_NO}}

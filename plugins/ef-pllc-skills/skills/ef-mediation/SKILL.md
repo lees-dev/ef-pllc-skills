@@ -52,6 +52,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Know their arguments.** Answer each item on the Defense Arguments sheet, with the record that answers it.
 - **Confidential means confidential.** Communications in the mediation are confidential and not admissible (CPRC 154.073); the mediator shares only what we authorize (154.053). Mark every document.
 - **Sign before you leave.** A settlement is written and signed at the table, with every essential term (TRCP 11; CPRC 154.071).
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Work in a copy beside the firm's mediation spreadsheet, named `MTD-` plus its exact file name; if that copy exists, ask before replacing it. The Economic Damages and Reduction Requests copies belong to their own skills. Never cite an `MTD-` file.
 
 ## Output
@@ -60,7 +61,7 @@ Fill the templates the step calls for. Every draft is headed:
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.2.0`
 
-The mediation statement also carries `CONFIDENTIAL MEDIATION COMMUNICATION - CPRC 154.073 - FOR THE MEDIATOR ONLY` unless the attorney marks parts shareable. Name files the firm's way (`ef-house-style`), for example `YY.MM.DD Ltr to Mediator; Confidential Mediation Statement` and `YY.MM.DD Ltr to Client; Mediation`.
+The mediation statement also carries `CONFIDENTIAL MEDIATION COMMUNICATION - CPRC 154.073 - FOR THE MEDIATOR ONLY` unless the attorney marks parts shareable. Name files the firm's way (`ef-house-style`), for example `MTD-YY.MM.DD Ltr to Mediator; Confidential Mediation Statement` and `MTD-YY.MM.DD Ltr to Client; Mediation`.
 
 ## Verify before you hand it over
 

@@ -65,6 +65,7 @@ Which modules (from `references/causes-of-action.md`) by case type:
 | Product / workplace | L Products / M Nonsubscriber, built with the attorney |
 | Death or spouse claims | N Wrongful death, survival, consortium |
 
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
@@ -73,7 +74,7 @@ Fill `templates/original-petition.md` (or `templates/amended-petition.md`), then
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-original-petition v0.2.0`
 
-Name the draft the firm's way: `YY.MM.DD Plf's Original Petition` (two or more plaintiffs: `Plfs' Original Petition`; amended: `Plf's 1st Amd Petition`, `2nd Amd`, `3rd Amd`). See `ef-house-style`.
+Name the draft the firm's way: `MTD-YY.MM.DD Plf's Original Petition` (two or more plaintiffs: `Plfs' Original Petition`; amended: `Plf's 1st Amd Petition`, `2nd Amd`, `3rd Amd`, always after `MTD-YY.MM.DD`). See `ef-house-style`.
 
 ## Verify before you hand it over
 

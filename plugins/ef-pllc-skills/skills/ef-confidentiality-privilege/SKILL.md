@@ -49,6 +49,7 @@ The full rules are in `references/playbook.md`. These are the ones never to miss
 - **Sensitive data is redacted before filing** (TRCP 21c): ID and account numbers, birth dates, home addresses, and the names of anyone who was a minor when suit was filed. Keep the unredacted copy.
 - **Settlement communications** are marked confidential and made under TRE 408.
 - **Waiver is easy and partial waiver spreads** (TRE 511). Disclosing a significant part of a privileged communication can waive it. Send nothing "just for context".
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output

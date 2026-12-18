@@ -51,6 +51,7 @@ The full list is in `references/playbook.md`; the objection wording is in `refer
 - **No objection to required disclosures.** Rule 194.5 forbids objections and work-product assertions there; the General Reservations block never goes on a disclosure.
 - **Bates every outgoing page.** Client initials, a space, six digits; ranges as `{{INITIALS}} 000001 - 000245`; production folders named `YY.MM.DD Plf's Initial Prod [1-245]`, then `Plf's Supp Prod [246-...]`.
 - **Supplement reasonably promptly.** A supplement served less than 30 days before trial is presumed late (Rule 193.5(b)), and the evidence may be excluded (Rule 193.6).
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
@@ -59,7 +60,7 @@ Fill `templates/plaintiff-responses.md` (one document per set) and, as needed, `
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.2.0`
 
-Name files the firm's way: `YY.MM.DD - Plf's Rsp Def {{ORDINAL}} {{ROG|RFP|RFA}}; {{DEF_SHORT}} [{{FIRST_NO}}-{{LAST_NO}}]` and `YY.MM.DD - Plf's {{ORDINAL}} Supp Disclosures` (see ef-house-style).
+Name files the firm's way: `MTD-YY.MM.DD - Plf's Rsp Def {{ORDINAL}} {{ROG|RFP|RFA}}; {{DEF_SHORT}} [{{FIRST_NO}}-{{LAST_NO}}]` and `MTD-YY.MM.DD - Plf's {{ORDINAL}} Supp Disclosures` (see ef-house-style).
 
 ## Verify before you hand it over
 

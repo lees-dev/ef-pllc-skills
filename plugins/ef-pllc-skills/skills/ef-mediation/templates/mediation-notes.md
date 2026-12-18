@@ -4,7 +4,7 @@ CONFIDENTIAL - ATTORNEY WORK PRODUCT - MEDIATION COMMUNICATIONS (CPRC 154.073)
 
 # Mediation Notes - {{CLIENT}} ({{DATE}})
 
-File name: `YY.MM.DD Mediation Notes; {{CLIENT}}`
+File name: `MTD-YY.MM.DD Mediation Notes; {{CLIENT}}`
 
 ## Attendees
 

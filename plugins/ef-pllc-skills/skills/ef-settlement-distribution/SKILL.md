@@ -56,6 +56,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Several clients: consent to the aggregate.** Each client consents after disclosure of all the claims and each person's share (TDRPC 1.08(f)); one Global sheet and one sheet per client.
 - **Minors need a court.** A next friend may compromise only with court approval (TRCP 44); the court decides a guardian ad litem and where the money goes (TRCP 173; Property Code ch. 142).
 - **Check memos and names follow the SOP exactly**, so every check can be traced from the bank to the folder.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Work in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - Final Accounting Spreadsheet; <Last>, <First>`, `MTD-00 - Case Expenses & Invoices`); if that copy exists, ask before replacing it. Never cite an `MTD-` file.
 
 ## Output
@@ -64,7 +65,7 @@ Fill the templates the step calls for. Every draft is headed:
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.2.0`
 
-File names (`ef-house-style`):
+Your drafts start with `MTD-`, followed by the template's file name. Staff name what they sign, scan or receive (`ef-house-style`):
 
 - `YY.MM.DD Check {{NUM}}. FA. {{PAYEE}}. {{CLIENT}} - {{AMOUNT}}`
 - `YY.MM.DD Check {{NUM}}. Client Disbursement. {{CLIENT}} - {{AMOUNT}}`

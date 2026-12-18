@@ -32,7 +32,7 @@ Stop and ask the attorney before drafting the terms when: more than one claimant
 
 ## Steps
 
-1. **Confirm the case is ready.** The firm's Case Checklist sends the demand only after the reports and records are in: police report, witness statements, records and billing affidavits. List anything still outstanding.
+1. **Confirm the case is ready, and open the draft file.** The firm's Case Checklist sends the demand only after the reports and records are in: police report, witness statements, records and billing affidavits. List anything still outstanding. A new demand is drafted in `MTD-YY.MM.DD Stowers Demand; <Recipient>`. To update a demand, copy the firm's file beside it as `MTD-` plus its exact file name and work in that copy; if it already exists, ask before replacing it.
 2. **Fill the terms sheet** (`templates/demand-terms-sheet.md`) with the attorney's terms, the tower and the liens. Every limit cites its source (declarations page, disclosure, carrier letter).
 3. **Facts and Admission.** Tell what happened in short, plain paragraphs, each fact cited. Put the insured's admissions first: crash report contributing factors, recorded or video statements, deposition answers. Label images `Figure N - <source>`.
 4. **Evaluation of liability.** State the black-letter safety rules the insured broke (`references/safety-rules.md`, built the `ef-rules-and-themes` way), each with its source and the cited proof of the violation. Then the law, in the firm's order: negligence elements, the specific driving duties, proximate cause, foreseeability, then employer liability. Answer the defense's likely arguments (sudden emergency, comparative fault) briefly.
@@ -41,7 +41,7 @@ Stop and ask the attorney before drafting the terms when: more than one claimant
 7. **Write the opening last.** The offer, the value-proposition sentence, and the numbered reasons the offer is reasonable, ending with why the time to evaluate is adequate.
 8. **Add the Stowers terms** (numbered 1-7 in the template) and the list of materials incorporated by reference, each with its Bates range.
 9. **Verify** (below), then hand the draft and its open items to the attorney, with the citations routed through `ef-citation-check`.
-10. **After the attorney sends it**: name and file it (`YY.MM.DD Stowers Demand; <Recipient>`, with `YY.MM.DD Demand Cover Page; <Recipient>` for a cover page), calendar the expiry and reminders (`ef-deadlines-dco`), and log every response.
+10. **After the attorney sends it**: the person who sent it removes `MTD-` from the sent file's name (`YY.MM.DD Stowers Demand; <Recipient>`, with `YY.MM.DD Demand Cover Page; <Recipient>` for a cover page); you calendar the expiry and reminders (`ef-deadlines-dco`) and log every response.
 
 ## Playbook
 
@@ -55,6 +55,8 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Defects in writing, before expiry.** The letter asks the carrier and counsel to point out in writing, before the deadline, any way the demand fails Stowers, so the firm can cure it.
 - **Liability is rules, not adjectives.** Each rule prescribes conduct, is easy to understand, cannot credibly be disputed, was violated, and matters. Then: "There is no excuse for the conduct."
 - **Every fact and figure cites its Bates number.** Totals are recomputed from the records.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Update a demand in a copy beside the firm's file, named `MTD-` plus its exact file name; if that copy exists, ask before replacing it. Never cite an `MTD-` file.
 - **Leave out**: verdict reports, other firms' "comparable verdict" lists with party names, industry stories naming companies, and any figure, plan or fact from another client's matter.
 
 ## Output
@@ -63,7 +65,7 @@ Fill `templates/stowers-demand.md`; keep the terms sheet with it in the matter f
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-stowers-demand v0.2.0`
 
-The letter itself carries `CONFIDENTIAL - FOR SETTLEMENT PURPOSES ONLY` and a Re: block naming it a TRE 408 Stowers demand. Name the file the firm's way (`ef-house-style`).
+The letter itself carries `CONFIDENTIAL - FOR SETTLEMENT PURPOSES ONLY` and a Re: block naming it a TRE 408 Stowers demand. The file is `MTD-YY.MM.DD Stowers Demand; <Recipient>` (`ef-house-style`), or for an update `MTD-` plus the firm's exact file name.
 
 ## Verify before you hand it over
 
@@ -76,6 +78,7 @@ Report each of these as confirmed, failed or unverified. Only an attorney turns 
 - **Clear liability**: each safety rule has a source and each violation a cite.
 - Numbers add up: the paid-and-incurred table, the future-care total, and every figure in the opening match their sources.
 - Every authority is verified in `references/authorities.md` or marked `[UNVERIFIED]`; none from the "do not cite" list in the playbook.
+- The draft is in an `MTD-` file; for an update, the firm's earlier demand is unchanged.
 - Nothing from another matter.
 
 ## Open items for attorney review

@@ -82,4 +82,4 @@ When the insured holds evidence, add the preservation request (section 4) and ti
 - Delivery: the firm's letters go "Via Facsimile", "Via E-Mail", or certified mail, often more than one; carriers get "Attention: Legal Department" or the claims department.
 - Salutation: "To whom it may concern," for preservation letters to a business or custodian; the adjuster's name when known.
 - Close: thanks, and the attorney's direct contact (from the firm's Forms, never typed from memory).
-- File names: `YY.MM.DD LOR; <Recipient>`, `YY.MM.DD LOR & POE; <Recipient>`, `YY.MM.DD Ltr; <Recipient> (<subject>)`.
+- File names: `YY.MM.DD LOR; <Recipient>`, `YY.MM.DD LOR & POE; <Recipient>`, `YY.MM.DD Ltr; <Recipient> (<subject>)`, with `MTD-` in front while the letter is Claude's draft.

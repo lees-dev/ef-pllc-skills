@@ -46,7 +46,7 @@ Never assume a date, a name or a level. Put anything unconfirmed under Open item
 
 The full rules are in `references/playbook.md`; the instruction and definition blocks in `references/instructions-definitions.md`. Never miss these:
 
-- **One combined set per defendant.** TRCP 192.2(b) lets the forms be combined; the firm always does. File name: `YY.MM.DD Plf's 1st ROG, RFP, and RFA to <Def>`.
+- **One combined set per defendant.** TRCP 192.2(b) lets the forms be combined; the firm always does. Draft file name: `MTD-YY.MM.DD Plf's 1st ROG, RFP, and RFA to <Def>`.
 - **Keep the firm's instruction that asks counsel to call instead of objecting** ("If you have any objections such as vague, overbroad, etc., please do not object. Instead, call me ...", in sets from 59 matters). It sets up the conference record a motion to compel needs.
 - **Specify the ESI form.** TRCP 196.4 requires the request to name the form; the firm's native-format protocol does that. Keep it in every set.
 - **Ten-year default period** for document requests unless a request says otherwise; narrower windows for logs and data (bank). Overbroad periods invite objections (In re CSX Corp.).
@@ -54,6 +54,7 @@ The full rules are in `references/playbook.md`; the instruction and definition b
 - **Requests for admission fix facts, not the verdict.** Venue, jurisdiction, correct name, employment, course and scope, equipment present, statements taken, insurance. The firm's "admit you were negligent" requests are served too, but a deemed admission on the merits will not survive (Marino v. King); never build the case on them.
 - **No discovery of testifying experts by request.** Rule 195.1 limits that to disclosures, reports and depositions. Ask only about consulting experts whose work a testifying expert reviewed (192.3(e)).
 - **Track every set.** Discovery Index row on service; response due 30 days after service (plus 3 days if served by mail); Written Discovery Review on receipt.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output

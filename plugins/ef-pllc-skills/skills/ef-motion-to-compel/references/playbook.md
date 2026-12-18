@@ -109,7 +109,7 @@ Matilda's drafting path (LEE-6135) drafts the four sections background, argument
 4. Calendar a follow-up.
 5. Save the file-stamped copy to the main Pleadings folder. File-stamped copies are the only copies kept there, so "FS" is not added to the name.
 
-Names: `YY.MM.DD Plf's MTC {{Subject}}`; `YY.MM.DD [Proposed] Order re Plf's MTC {{Subject}}`; `YY.MM.DD - NOS; Plf's MTC {{Subject}}` or `YY.MM.DD - NOH; Plf's MTC {{Subject}}`. Use `Mtn`, `PO`, `NOH`, `NOS`, `MTS` (motion to strike) as the Pleadings SOP abbreviates them. A defendant's proposed order or agreed order goes in the defendant-proposed pleading folder named with `[Def Proposed]` after the date, and the firm's reply email goes to correspondence.
+Names: `YY.MM.DD Plf's MTC {{Subject}}`; `YY.MM.DD [Proposed] Order re Plf's MTC {{Subject}}`; `YY.MM.DD - NOS; Plf's MTC {{Subject}}` or `YY.MM.DD - NOH; Plf's MTC {{Subject}}`, each with `MTD-` in front while it is Claude's draft. Use `Mtn`, `PO`, `NOH`, `NOS`, `MTS` (motion to strike) as the Pleadings SOP abbreviates them. A defendant's proposed order or agreed order goes in the defendant-proposed pleading folder named with `[Def Proposed]` after the date, and the firm's reply email goes to correspondence.
 
 Exhibits are filed (Rule 191.4(c)(2) allows filing discovery materials in support of a motion); redact sensitive data first (Rule 21c).
 

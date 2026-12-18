@@ -49,7 +49,7 @@ Sending: mail with tracking (save the tracking to the folder); ACH (executed ACH
 
 ## Partial Distribution Confirmation Letter
 
-File name: `YY.MM.DD Letter; Partial Distribution Confirmation Letter ({{CLIENT}})` (glossary name)
+File name: `MTD-YY.MM.DD Letter; Partial Distribution Confirmation Letter ({{CLIENT}})` (glossary name)
 
 Re: Partial Distribution; Confirmation of Wire Information | {{STYLE}}
 

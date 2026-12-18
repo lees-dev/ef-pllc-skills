@@ -60,6 +60,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Client's own carrier:** PIP and UM/UIM apply unless the named insured rejected them in writing, so ask for the signed rejection; ask for written permission to settle with the at-fault carrier for its limits and to sue, or a written reason for withholding it.
 - **Governmental unit: six months.** Notice must reach the unit within six months of the incident (a city charter may set less), describing the injury, the time and place, and the incident.
 - **No admissions and no medical detail.** These letters announce representation and demand preservation; injuries and treatment wait for the demand.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
@@ -68,7 +69,7 @@ Fill the template for each recipient. The draft's first line is:
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-letter-of-representation v0.2.0`
 
-File names, the firm's way (`ef-house-style`): `YY.MM.DD LOR; <Recipient>`, `YY.MM.DD LOR & POE; <Recipient>`, and `YY.MM.DD Ltr; <Recipient> (<subject>)` for other letters.
+File names, the firm's way (`ef-house-style`): `MTD-YY.MM.DD LOR; <Recipient>`, `MTD-YY.MM.DD LOR & POE; <Recipient>`, and `MTD-YY.MM.DD Ltr; <Recipient> (<subject>)` for other letters.
 
 ## Verify before you hand it over
 

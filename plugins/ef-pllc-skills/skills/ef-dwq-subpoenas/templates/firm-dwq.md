@@ -2,7 +2,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.2.0
 
 # Plaintiff's DWQ to {{PROVIDER}} - {{M / B / R / P}} records
 
-One DWQ per provider per record type. File name of our notice: `{{YY.MM.DD}} NOI. {{PROVIDER}} ({{M / B / R}}). (Order {{ORDER_NO}})`.
+One DWQ per provider per record type. File name of our notice: `MTD-{{YY.MM.DD}} NOI. {{PROVIDER}} ({{M / B / R}}). (Order {{ORDER_NO}})`.
 
 ## Checklist before it goes to the vendor
 

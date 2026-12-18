@@ -6,7 +6,7 @@ Two letters: (A) a health plan under CPRC Chapter 140, (B) a workers' compensati
 
 ## A. Health plan: Chapter 140 calculation
 
-File name: `YY.MM.DD Ltr to {{PLAN}} (Subro); {{CLIENT}} - Chapter 140 Calculation`
+File name: `MTD-YY.MM.DD Ltr to {{PLAN}} (Subro); {{CLIENT}} - Chapter 140 Calculation`
 
 {{FIRM_LETTERHEAD}}
 
@@ -47,7 +47,7 @@ Enclosures: Exhibit A ({{RELEASE / AGREEMENT}}); Exhibit B (case expense sheet);
 
 ## B. Workers' compensation carrier: waiver of subrogation
 
-File name: `YY.MM.DD Ltr to {{CARRIER}} (Subro); {{CLIENT}} - Waiver of Subrogation`
+File name: `MTD-YY.MM.DD Ltr to {{CARRIER}} (Subro); {{CLIENT}} - Waiver of Subrogation`
 
 {{FIRM_LETTERHEAD}}
 

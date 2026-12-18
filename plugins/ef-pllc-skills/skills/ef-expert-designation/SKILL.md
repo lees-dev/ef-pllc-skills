@@ -55,6 +55,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Cross-designate all of the defendants' experts and witnesses**, reserving every challenge.
 - **Reserve de-designation**: a withdrawn expert may be re-designated as consulting only.
 - **Supplement reasonably promptly** and never inside 30 days of trial without the attorney's decision (TRCP 193.5, 193.6).
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
@@ -63,7 +64,7 @@ Fill `templates/designation.md` (the DEW), `templates/deadline-worksheet.md`, an
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-expert-designation v0.2.0`
 
-Name files the firm's way (`ef-house-style`): `YY.MM.DD Plf DEW`, `YY.MM.DD Plf 1st Supp DEW`, `YY.MM.DD Plf 1st Amd DEW`, `YY.MM.DD Plf 2nd Supp to 1st Amd DEW`; the defense's as `YY.MM.DD Def DEW (<Def short name>)`.
+Name your drafts the firm's way (`ef-house-style`): `MTD-YY.MM.DD Plf DEW`, `MTD-YY.MM.DD Plf 1st Supp DEW`, `MTD-YY.MM.DD Plf 1st Amd DEW`, `MTD-YY.MM.DD Plf 2nd Supp to 1st Amd DEW`. Staff save the defense's as `YY.MM.DD Def DEW (<Def short name>)`.
 
 ## Verify before you hand it over
 

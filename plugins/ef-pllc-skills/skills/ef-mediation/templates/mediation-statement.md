@@ -2,7 +2,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.2.0
 
 CONFIDENTIAL MEDIATION COMMUNICATION - CPRC 154.073 - FOR THE MEDIATOR ONLY
 
-File name: `YY.MM.DD Ltr to Mediator; Confidential Mediation Statement`
+File name: `MTD-YY.MM.DD Ltr to Mediator; Confidential Mediation Statement`
 
 {{FIRM_LETTERHEAD}}
 

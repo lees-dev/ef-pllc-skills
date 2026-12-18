@@ -119,6 +119,6 @@ Sheet title: `Plf's Deposition Designations - <Deponent>` (sheet 1) or `Def's De
 
 ## 12. File handling
 
-- Save as `YY.MM.DD Deposition Summary; <Deponent> (Depo <date>)` in the deposition's folder. Per `ef-house-style`, `YY.MM.DD` is the summary's own date; the deposition date goes in the detail. Keep the transcript, exhibits and summary together.
+- Save as `MTD-YY.MM.DD Deposition Summary; <Deponent> (Depo <date>)` in the deposition's folder; a person removes `MTD-` when the attorney approves it. Per `ef-house-style`, the date is the summary's own; the deposition date goes in the detail. Keep the transcript, exhibits and summary together.
 - Update the Deposition Index and Witness Index in the `MTD-` copy the same day ("clean station").
 - If the summary is shared outside the firm (an expert, co-counsel), check `ef-confidentiality-privilege` first; the summary is work product.

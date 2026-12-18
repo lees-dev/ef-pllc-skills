@@ -55,6 +55,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Admissions are labelled, not concluded.** "Notable Admissions" lists testimony that helps prove an element or defeats a defense; whether it is usable at trial is the attorney's call (TRE 801(e)(2), 801(e)(3)).
 - **Inconsistencies are compared only against prior statements supplied.** Give both versions with cites; never characterise them.
 - **Our own client's transcript** gets the same neutrality. Testimony that conflicts with records or earlier answers is flagged for the attorney, with the 20-day errata window computed (TRCP 203.1(b)); the skill never drafts changes to testimony.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`, `MTD-0 - Pretrial Outline; <Plaintiff> v. <Defendant>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
@@ -63,7 +64,7 @@ Fill `templates/deposition-summary.md`. For the workbook, fill `templates/workbo
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-deposition-summary v0.2.0`
 
-Name the file the firm's way (`ef-house-style`): `YY.MM.DD Deposition Summary; <Deponent> (Depo <date>)`, where `YY.MM.DD` is the summary's own date, and save it in the deposition's folder beside the transcript.
+Name the file the firm's way (`ef-house-style`): `MTD-YY.MM.DD Deposition Summary; <Deponent> (Depo <date>)`, where the date is the summary's own, and save it in the deposition's folder beside the transcript.
 
 ## Verify before you hand it over
 

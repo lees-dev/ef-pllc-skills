@@ -47,6 +47,7 @@ The full rules are in `references/playbook.md`. These are the ones never to miss
 - **The rules at the table.** Objections are limited to "Objection, form", "Objection, leading" and "Objection, non-responsive". The client keeps answering unless told not to. Private conferences are allowed only to decide whether to assert a privilege, or during agreed breaks. Each side has six hours with the witness. The letter explains all of this because the client cannot ask during the deposition.
 - **Privilege.** The client does not discuss conversations with the firm or documents prepared for the case. The prep meeting is where those questions get answered.
 - **Plain words.** The letter and the agenda are written for the client, not for lawyers.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
@@ -55,7 +56,7 @@ The full rules are in `references/playbook.md`. These are the ones never to miss
 2. The prep-meeting agenda (`templates/prep-meeting-agenda.md`), an internal work-product document that keeps the draft header.
 3. The notice handling: the file name, calendar entries and Deposition Index row.
 
-Name the letter `YY.MM.DD Ltr to Client; Deposition Preparation` (`ef-house-style`).
+Name the letter `MTD-YY.MM.DD Ltr to Client; Deposition Preparation` (`ef-house-style`).
 
 ## Verify before you hand it over
 

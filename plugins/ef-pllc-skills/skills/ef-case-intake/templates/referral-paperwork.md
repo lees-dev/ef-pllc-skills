@@ -1,6 +1,6 @@
 DRAFT - FOR ATTORNEY REVIEW - ef-case-intake v0.2.0
 
-<!-- Two documents for a referred case. The consent is signed BEFORE the association (Rule 1.04(f)(2)). File names: YY.MM.DD CTA; {{REFERRING_ATTORNEY}} and YY.MM.DD Ltr; {{REFERRING_ATTORNEY}} (Thank You & Fee Arrangement). A Spanish consent exists in the firm's Forms. Delete comments before review. -->
+<!-- Two documents for a referred case. The consent is signed BEFORE the association (Rule 1.04(f)(2)). File names: MTD-YY.MM.DD CTA; {{REFERRING_ATTORNEY}} and MTD-YY.MM.DD Ltr; {{REFERRING_ATTORNEY}} (Thank You & Fee Arrangement). A Spanish consent exists in the firm's Forms. Delete comments before review. -->
 
 ## Document 1: Consent to associate counsel (structure of the firm's form)
 

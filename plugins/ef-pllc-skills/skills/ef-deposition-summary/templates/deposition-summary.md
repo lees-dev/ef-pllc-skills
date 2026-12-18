@@ -1,6 +1,6 @@
 DRAFT - FOR ATTORNEY REVIEW - ef-deposition-summary v0.2.0
 
-File name: `{{YY.MM.DD}} Deposition Summary; {{DEPONENT_LAST}}, {{DEPONENT_FIRST}} (Depo {{DEPO_DATE}})` (`YY.MM.DD` = the summary's date)
+File name: `MTD-{{YY.MM.DD}} Deposition Summary; {{DEPONENT_LAST}}, {{DEPONENT_FIRST}} (Depo {{DEPO_DATE}})` (the date is the summary's own)
 
 DOI: {{DATE_OF_INCIDENT}}
 

@@ -30,7 +30,7 @@ Gather these. If one is missing, ask; do not send a request without the signed a
 
 1. **Build or update the provider list** in an `MTD-` copy beside the firm's chart: copy the firm's current file for an update, the blank template for a new one (`templates/provider-list-status.md`): one row per provider, with its contact block and status of treatment.
 2. **Prepare each request package** (`templates/records-request-letter.md`): the letter to the custodian of records, the signed HIPAA authorization, and the three unsigned custodian affidavits (medical, billing, radiology) from ef-18001-affidavits. Ask for the records electronically, but only if the electronic fee does not exceed the paper fee.
-3. **Send it** by the provider's stated channel (fax, email, portal or mail) and keep the transmission proof. Name the request `YY.MM.DD Records Request w Affidavit (M, B, R); {{PROVIDER}}` and save it in `M, B, & R Records`; save the cover correspondence in the main Correspondence folder too.
+3. **Send it** by the provider's stated channel (fax, email, portal or mail) and keep the transmission proof. The request's draft is `MTD-YY.MM.DD Records Request w Affidavit (M, B, R); {{PROVIDER}}`; the person who sends it removes the prefix and saves it in `M, B, & R Records`; save the cover correspondence in the main Correspondence folder too.
 4. **Log it** on the chart: Date Ordered, and in Comments About Order / What was Ordered the record types, date range and channel.
 5. **Follow up** when the statutory response time has run (15 days for a hospital after request and payment; 15 business days for a physician), then by phone and in writing; log each contact in Comments.
 6. **Receive and name** each production: `DOS {{FIRST}}-{{LAST}} M. {{PROVIDER}}. Aff ({{YY.MM.DD}}) ({{N}} pg)`, `... B. {{PROVIDER}}. Aff (...) (... pg). ${{AMOUNT}}`, `... R. {{PROVIDER}}. ...`; `No Aff.` when no affidavit came back. Log Date Billing / Medical Records Rx'd and Admis. or Inadmis.
@@ -49,6 +49,7 @@ Full rules in `references/playbook.md`. Never miss these:
 - **The chart is the truth.** Every request, follow-up, receipt, production and affidavit is logged on the provider's row the day it happens. If it is not on the chart, it did not happen.
 - **Authorizations are checked before use.** The HIPAA must have all the federal core elements and statements (45 CFR 164.508(c)), be signed and dated by the right person, and be unexpired. Psychotherapy notes need their own authorization.
 - **Watch the defense's subpoenas.** A defense DWQ or subpoena to our client's provider is reviewed at once for scope (limit or quash), and once delivered, the firm asks for a copy (TRCP 203/205 request) before depositions and expert reports, then indexes it.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Work in a copy beside the firm's Provider List & Status file, named `MTD-` plus its exact file name; if that copy exists, ask before replacing it. Never cite an `MTD-` file.
 
 ## Output

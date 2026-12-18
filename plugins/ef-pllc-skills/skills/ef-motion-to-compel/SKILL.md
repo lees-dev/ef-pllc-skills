@@ -51,6 +51,7 @@ The full list is in `references/playbook.md`. Never miss these:
 - **Disclosures are compelled without objection.** No objection or work-product assertion is allowed to a required disclosure (Rule 194.5); the firm's "Motion to Compel TRCP 194 Required Disclosures" is its most repeated compel motion.
 - **RFAs are not compelled.** Move to determine the sufficiency of the answers (Rule 215.4(a)).
 - **Redact filed exhibits.** Responses and records attached to a motion are filed; redact sensitive data (Rule 21c), including minors' names, birth dates and home addresses.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
@@ -59,7 +60,7 @@ Fill `templates/written-discovery-review.md`, `templates/deficiency-letter.md`, 
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-motion-to-compel v0.2.0`
 
-File names (see ef-house-style): `YY.MM.DD Plf's MTC {{Subject}}`, `YY.MM.DD [Proposed] Order re Plf's MTC {{Subject}}`, `YY.MM.DD - NOH; Plf's MTC {{Subject}}` or `YY.MM.DD - NOS; Plf's MTC {{Subject}}`. A defendant-proposed order is saved with `[Def Proposed]` after the date.
+File names (see ef-house-style): `MTD-YY.MM.DD Plf's MTC {{Subject}}`, `MTD-YY.MM.DD [Proposed] Order re Plf's MTC {{Subject}}`, `MTD-YY.MM.DD - NOH; Plf's MTC {{Subject}}` or `MTD-YY.MM.DD - NOS; Plf's MTC {{Subject}}`. Staff save a defendant-proposed order with `[Def Proposed]` after the date.
 
 ## Verify before you hand it over
 

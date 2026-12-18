@@ -55,6 +55,7 @@ The full rules are in `references/playbook.md` and the limine topics in `referen
 - **A limine ruling preserves nothing.** Object again at trial (TRE 103(a)); offer excluded evidence by an offer of proof before the charge is read (TRE 103(c)).
 - **Opening states what Plf expects to prove and the relief sought** (TRCP 265(a)); it is not argument. Closing opens with the whole case; rebuttal only answers Def (TRCP 269(b)).
 - **Charge requests are separate from charge objections** and are tendered in writing in substantially correct wording (TRCP 273, 274, 278).
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Work in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - Pretrial Outline; <Plaintiff> v. <Defendant>`, `MTD-0 - Trial Outline; <Plaintiff> v. <Defendant>`); if that copy exists, ask before replacing it. Never cite an `MTD-` file.
 
 ## Output
@@ -65,7 +66,7 @@ Fill, as the task needs:
 - `templates/trial-outline.md` (the Trial Outline, in `MTD-0 - Trial Outline; <Plaintiff> v. <Defendant>`, and the trial notebook tab list)
 - `templates/motion-in-limine.md`, `templates/witness-list.md`, `templates/exhibit-list.md`, `templates/proposed-jury-charge.md`
 
-Every output starts with the header `DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.2.0`. Name files the firm's way (`ef-house-style`), for example `YY.MM.DD Plf's Motion in Limine`, `YY.MM.DD Plf's TRCP 194.4 Witness List`, `YY.MM.DD Plf's TRCP 194.4 Exhibit List`, `YY.MM.DD Plf's Deposition Designations; <Deponent>`, `YY.MM.DD Plf's Proposed Jury Charge`.
+Every output starts with the header `DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.2.0`. Name files the firm's way (`ef-house-style`), for example `MTD-YY.MM.DD Plf's Motion in Limine`, `MTD-YY.MM.DD Plf's TRCP 194.4 Witness List`, `MTD-YY.MM.DD Plf's TRCP 194.4 Exhibit List`, `MTD-YY.MM.DD Plf's Deposition Designations; <Deponent>`, `MTD-YY.MM.DD Plf's Proposed Jury Charge`.
 
 ## Verify before you hand it over
 

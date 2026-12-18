@@ -6,7 +6,7 @@ Two parts: (A) the letter to the client, (B) the agenda for the prep meeting. Re
 
 ## A. Letter to the client
 
-File name: `YY.MM.DD Ltr to Client; Mediation`
+File name: `MTD-YY.MM.DD Ltr to Client; Mediation`
 
 {{FIRM_LETTERHEAD}}
 

@@ -68,6 +68,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Every executed DWQ gets a TRCP 203/205 request** before the next deposition, expert designation or expert report. The goal is no gaps: everyone, experts included, works from complete information.
 - **Every subpoena is a row in the Subpoena Index**, per plaintiff in a multi-plaintiff case.
 - **The firm's names and folders** (issuing party, then target, then correspondence and production) are not optional.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output

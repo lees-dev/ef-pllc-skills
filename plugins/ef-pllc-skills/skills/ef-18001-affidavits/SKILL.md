@@ -50,6 +50,7 @@ Full rules in `references/playbook.md`; deadlines in `references/deadlines.md`. 
 - **The billing affidavit must show paid or incurred.** The firm's form breaks the charges into paid by insurer, by Medicare/Medicaid, by or for the client, written off, and outstanding. Only paid or incurred amounts are recoverable (CPRC 41.0105).
 - **Counteraffidavits after In re Allstate (2021), In re Chefs' Produce (2023) and the Nelapatla decision (No. 23-0953, 2026).** A counteraffidavit is struck only for failing 18.001(f): untimely, not sworn, counteraffiant not qualified, or no reasonable notice of the basis. Reliability goes to a Robinson motion or cross-examination; a causation opinion inside it is not a ground to strike; a partial counteraffidavit leaves the uncontroverted charges in evidence. The firm's older motion (built on Turner v. Peril's "greater burden") must be rewritten to this framework.
 - **A compliant counteraffidavit means an expert.** The controverted charges then need expert testimony on reasonableness and necessity, so designate the treating providers on reasonableness and necessity in every designation as a matter of course; a counteraffidavit served after the plaintiff's deadline calls for an amended or supplemental designation and, where needed, leave (TRCP 193.5, 193.6, 195.6).
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
@@ -58,7 +59,7 @@ Use `templates/affidavits.md` (medical, billing and radiology records affidavits
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-18001-affidavits v0.2.0`
 
-File names: `YY.MM.DD Medical Records Affidavit; {{PROVIDER}}` (and `Billing`, `Radiology`); the notice `YY.MM.DD Plf's Notice of Service of Affidavits (18.001); {{PROVIDERS or "All Providers"}}` (the firm's older notices are named `Notice of Filing Affidavits`; ef-house-style).
+File names (ef-house-style): your draft notice is `MTD-YY.MM.DD Plf's Notice of Service of Affidavits (18.001); {{PROVIDERS or "All Providers"}}` (the firm's older notices are named `Notice of Filing Affidavits`), and your draft forms `MTD-YY.MM.DD Medical Records Affidavit; {{PROVIDER}}` (and `Billing`, `Radiology`). A signed affidavit that comes back is saved by staff without the prefix.
 
 ## Verify before you hand it over
 

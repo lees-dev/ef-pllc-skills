@@ -54,6 +54,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Know the whole tower.** The money available, how to send demands, and how one layer can be played against another (General SOP).
 - **Ask how the client found the firm.** The questionnaire asks who referred the client; a contract procured by barratry is voidable.
 - **Nothing from other matters.** Experience may shape the questions; facts, figures and documents from another client never enter this file.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
@@ -62,7 +63,7 @@ Fill `templates/intake-evaluation-memo.md` first; then the package (`templates/s
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-case-intake v0.2.0`
 
-File names, the firm's way (`ef-house-style`): `YY.MM.DD Client Intake Questionnaire`, `YY.MM.DD CTA; <Referring Attorney>`, `YY.MM.DD Letter to Client; Welcome Letter`, and the workbook's draft `MTD-0 - <Last>, <First>` (staff save the approved workbook as `0 - <Last>, <First>`).
+File names, the firm's way (`ef-house-style`), each starting `MTD-` while it is your draft: `MTD-YY.MM.DD Client Intake Questionnaire`, `MTD-YY.MM.DD CTA; <Referring Attorney>`, `MTD-YY.MM.DD Letter to Client; Welcome Letter`, and the workbook's draft `MTD-0 - <Last>, <First>` (staff save the approved workbook as `0 - <Last>, <First>`).
 
 ## Verify before you hand it over
 

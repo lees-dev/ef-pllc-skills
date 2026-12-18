@@ -1,6 +1,6 @@
 DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.2.0
 
-File name: `YY.MM.DD Plf's Proposed Jury Charge`
+File name: `MTD-YY.MM.DD Plf's Proposed Jury Charge`
 
 CAUSE NO. {{CAUSE_NO}}
 

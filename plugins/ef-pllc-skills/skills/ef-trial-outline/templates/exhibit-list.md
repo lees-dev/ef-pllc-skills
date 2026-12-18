@@ -1,6 +1,6 @@
 DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.2.0
 
-File name: `YY.MM.DD Plf's TRCP 194.4 Exhibit List`
+File name: `MTD-YY.MM.DD Plf's TRCP 194.4 Exhibit List`
 
 CAUSE NO. {{CAUSE_NO}}
 
