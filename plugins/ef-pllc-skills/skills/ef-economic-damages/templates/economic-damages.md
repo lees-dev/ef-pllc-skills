@@ -8,7 +8,7 @@ A1: `Economic Damages - {{LAST}}, {{FIRST}}`
 
 | HCP | Treatment Dates | Original Price | Patient Paid | Amount Owed | Reduction | Proposed Amount | Insurance/Lien | Lien Reduction | Propsoed Amount | Medicare/Medicaid | Reduction2 | Proposed Amount3 | Notes/EOB Varriance |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| {{PROVIDER}} | {{FIRST_DOS}} - {{LAST_DOS}} | {{AMOUNT}} | {{AMOUNT}} | {{AMOUNT}} | 0.7 | =(E*0.3) | {{AMOUNT}} | 0 | =(H*1) | {{AMOUNT}} | 0 | =(K*1) | Source: {{DOC p.}}; write-off {{AMOUNT}}; {{LOP / lien filed / approved RR}} |
+| {{PROVIDER}} | {{FIRST_DOS}} - {{LAST_DOS}} | {{AMOUNT}} | {{AMOUNT}} | {{AMOUNT}} | 0.7 | =(E*0.3) | {{AMOUNT}} | 0 | =(H*1) | {{AMOUNT}} | 0 | =(K*1) | Source: {{DOC p.}}; adjustments and write-offs {{AMOUNT}}; payer's reimbursement claim {{AMOUNT, letter, date}}; {{LOP / lien filed / approved RR}} |
 | Total | | =SUM | =SUM | =SUM | | =SUM | =SUM | | =SUM | =SUM | | =SUM | |
 
 `Paid/Incurred` (B17) `=SUM(D15,E15,H15,K15)`
@@ -39,13 +39,14 @@ Cell references below are working aids; each figure's evidence is the documents 
 |---|---|---|
 | Original Price (all providers) | {{AMOUNT}} | C15 |
 | Paid/Incurred | {{AMOUNT}} | B17 |
-| Written off (not recoverable) | {{AMOUNT}} | Notes column |
+| Adjusted or written off (not recoverable) | {{AMOUNT}} | Notes column |
+| Payers' reimbursement claims (not damages) | {{AMOUNT}} | Notes column, claim letters |
 | Proposed medical payments (G15 + J15 + M15) | {{AMOUNT}} | |
 | Total Economic Damages | {{AMOUNT}} | C35 |
 
-Per provider: sources used, and whether the row reconciles (Original Price = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + write-offs).
+Per provider: sources used, and whether the row reconciles (Original Price = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + adjustments and write-offs). Paid/Incurred is the § 41.0105 ceiling, not a finding that the amounts are recoverable.
 
-Template checks that applied: {{1 hard-coded 30% / 2 Patient Paid in Medical Bills / 3 referral share / 4 Case Expenses link / fee label}}.
+Template checks that applied: {{1 hard-coded 30% / 2 Patient Paid in Medical Bills / 3 referral share / 4 Case Expenses link / 5 claim differs from payment / fee label}}.
 
 Future medical (not in the template): {{basis and source, or "no life care plan yet"}}.
 
