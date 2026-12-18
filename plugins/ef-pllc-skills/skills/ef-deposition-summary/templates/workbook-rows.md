@@ -1,6 +1,6 @@
 DRAFT - FOR ATTORNEY REVIEW - ef-deposition-summary v0.1.0
 
-Workbook entries for one deposition. Paste into the matter's main case workbook ("0 - <Last>, <First>") and, when trial is set, its Pretrial Outline. Column order is the workbooks'; do not add or reorder columns.
+Workbook entries for one deposition. Paste into the `MTD-` copy of the matter's main case workbook (`MTD-0 - <Last>, <First>`) and, when trial is set, of its Pretrial Outline (`MTD-0 - Pretrial Outline; <Plaintiff> v. <Defendant>`), never into the firm's own files. Column order is the workbooks'; do not add or reorder columns.
 
 ## Deposition Index (main workbook)
 

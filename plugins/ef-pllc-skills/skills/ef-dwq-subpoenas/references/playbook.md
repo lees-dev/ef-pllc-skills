@@ -78,7 +78,7 @@ Calendar entries follow the firm's DCO calculator style: `<Client> - [Deadline] 
 2. Update the Subpoena Index (`Received by OC`).
 3. Send the TRCP 203 & 205 request: the party that obtained the production must make it available for inspection and furnish copies on request at the requester's expense (TRCP 205.3(e)); a party receiving a deposition transcript must make it available for inspection and copying (TRCP 203.3(c)). It is not urgent the same day, but it is always done before any deposition, expert designation or expert report. Save the email to the main correspondence folder.
 4. When produced: save the production in the target's production folder as produced; record `Produced by OC` in the Subpoena Index.
-5. Review and index: Chronology (dated events), Discovery Index (party, discovery, date, notes), Med Chron (medical, billing and radiology entries).
+5. Review and index, in `MTD-` copies only: Chronology (dated events) and Discovery Index (party, discovery, date, notes) in the main workbook's copy; Med Chron entries through `ef-medical-chronology`.
 6. Compare with our own records: missing dates of service, providers new to us (order their records; a new provider's CPRC 18.001 affidavit has its own deadline, see `ef-expert-designation`), prior conditions the attorney must know about.
 7. Send to experts and treating doctors who need it and record it in their materials-reviewed list for the next designation supplement.
 8. Supplement our disclosures and discovery responses if the records reveal new people or documents (TRCP 193.5).

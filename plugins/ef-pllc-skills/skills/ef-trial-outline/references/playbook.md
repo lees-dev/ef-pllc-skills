@@ -69,7 +69,7 @@ Date | Note | Update. Every deadline, exchange, conference, ruling and agreement
 - Objection & Admissibility Analysis: disclosure timeliness (TRCP 193.6), qualifications and reliability for experts (TRE 702 to 705), personal knowledge (TRE 602), hearsay.
 - Documents & Exhibits: the exhibit numbers the witness sponsors or will be confronted with.
 - Impeachment: prior statements by page:line or Bates; for a non-party, lay the TRE 613(a) foundation (contents, time and place, person spoken to; chance to explain or deny). TRE 613(a) does not apply to an opposing party's own statement (TRE 613(a)(5)).
-- Credibility: bias, interest, payments, prior testimony, inconsistent records; also log these on the main workbook's Credibility Issues sheet.
+- Credibility: bias, interest, payments, prior testimony, inconsistent records; also log these on the Credibility Issues sheet of the main workbook's `MTD-` copy.
 
 ### Exhibit lists (sheets 7 and 8)
 

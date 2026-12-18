@@ -51,7 +51,7 @@ Every date below is a proposal. **Attorney to confirm each against the court's o
 | Responsible third party motion (Def) | {{DATE}} | CPRC 33.004(a) | trial | trial minus 60 | |
 | {{other: MSJ response, DWQ objections, quash}} | {{DATE}} | {{rule}} | {{trigger}} | {{computation}} | |
 
-## 4. Case Checklist rows (for ef-case-workbook)
+## 4. Case Checklist rows (for the main workbook's `MTD-` copy, `MTD-0 - <Last>, <First>`; ef-case-workbook)
 
 | Case Checklist row | Status | Date | Initials | Notes |
 |---|---|---|---|---|

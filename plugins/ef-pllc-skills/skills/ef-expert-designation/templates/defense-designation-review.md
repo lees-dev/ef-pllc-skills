@@ -30,7 +30,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-expert-designation v0.1.0
 
 - Request depositions of the defense's retained experts (TRCP 195.3(b)); the defense pays its expert's deposition fees (TRCP 195.7). Extra hours: six per expert beyond two (TRCP 190.3(b)(2)).
 - Send the designation and reports to our experts for rebuttal; add to their 4(A) lists and supplement.
-- Add each expert to the Witness Index; record the defense's themes on the Defense Arguments sheet.
+- Add each expert to the Witness Index; record the defense's themes on the Defense Arguments sheet (both in the main workbook's `MTD-` copy).
 - Calendar the Expert Challenge deadline ({{DATE}}) and any motion to strike.
 - Letter to defense counsel for missing required items before any motion.
 

@@ -26,7 +26,7 @@ Re-run the net-to-client sheet whenever the numbers move; show the client.
 
 ## Defense arguments (as relayed by the mediator)
 
-- {{AREA: liability / causation / damages}}: {{ARGUMENT}}. Our answer: {{ANSWER}} ({{SOURCE}}). Add to the Defense Arguments sheet if new.
+- {{AREA: liability / causation / damages}}: {{ARGUMENT}}. Our answer: {{ANSWER}} ({{SOURCE}}). Add to the Defense Arguments sheet of the main workbook's `MTD-` copy if new.
 
 ## Plaintiff arguments (as the mediator presented them)
 

@@ -2,7 +2,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-records-request v0.1.0
 
 # Medical Provider List and Status Chart
 
-The firm's chart (its workbook sheet "Provider List & Status", in 157 matters). Keep the columns and their bracketed prompts exactly; fill one row per billing provider. Dates `YY.MM.DD`.
+The firm's chart (its workbook sheet "Provider List & Status", in 157 matters), drafted in an `MTD-` copy beside the firm's file, never in it. Keep the columns and their bracketed prompts exactly; fill one row per billing provider. Dates `YY.MM.DD`.
 
 **Title row:** `Medical Provider List and Status Chart`  Client: `{{LAST}}, {{FIRST}}`  Case No. `{{CASE_NO}}`  DOI: `{{DOI}}`  SS#: `XXX-XX-{{LAST4}}`  DOB: `{{DOB}}`
 

@@ -37,7 +37,7 @@ A failed check means a fresh form to the custodian, not a correction by the firm
 - Serve each affidavit with its records on every party (e-service through the filing manager when the party's email is on file, TRCP 21a), by the deadline in `deadlines.md`.
 - File a notice of service with the clerk when serving (18.001(d-2)). The firm's notice lists, for each provider: the provider, the affiant's name and employer, each affidavit's type (Billing, Medical, Radiology), the billing amount, the date signed and the dates of service. It ends by advising the court and parties that the affidavits are offered for admission at trial under CPRC 18.001 and 18.002 and TRE 803(6) and 902(10).
 - The firm's older notices are titled "Notice of Filing" and say the affidavits are "filed with the Court". Since the 2013 and 2019 amendments neither the statute nor TRE 902(10) requires filing the affidavits; filing them puts medical records and sensitive data in the public file (TRCP 21c). File only the notice unless the attorney decides otherwise.
-- Record service: Provider List `Aff. Filed`, Client Evidence Checklist `18.001 Filed Date`, Production Index `18.001Filed (Y/N)`.
+- Record service, in the `MTD-` copies of the firm's files: Provider List `Aff. Filed`, Client Evidence Checklist `18.001 Filed Date`, Production Index `18.001Filed (Y/N)`.
 
 ## Counteraffidavits: the current framework
 

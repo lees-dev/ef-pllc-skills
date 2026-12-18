@@ -47,7 +47,7 @@ One DWQ per provider per record type. File name of our notice: `{{YY.MM.DD}} NOI
 ## After delivery
 
 - Save the COD or NOD as `{{YY.MM.DD}} COD. {{PROVIDER}} ({{M / B / R}}). (Order {{ORDER_NO}})`; update the Subpoena Index.
-- Index in the Med Chron and Chronology; send to experts who need it.
+- Index in the Chronology of the main workbook's `MTD-` copy; hand the records to `ef-medical-chronology` for the Med Chron's `MTD-` copy; send to experts who need it.
 - Produce to any party who asks, at its expense (TRCP 205.3(e)); supplement disclosures (TRCP 193.5).
 
 ## Open items for attorney review

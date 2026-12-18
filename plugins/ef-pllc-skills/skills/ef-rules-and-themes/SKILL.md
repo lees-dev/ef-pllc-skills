@@ -55,6 +55,7 @@ Full method in `references/playbook.md`. Never miss these:
 - **Harm and public give the rule its force.** Paint the backdrop in discovery and at trial so the jury knows why the rule exists and whom it protects. At trial, tie that backdrop to the standard of care in the charge, and stay inside the limine rulings.
 - **Simple, repeated, reinforced.** One name for each thing, used by everyone on the team, in every document, from the demand to closing.
 - **Anchors come from the evidence of this plaintiff's harm.** A number from outside the case is an attorney decision, checked against the damages-argument case in `references/authorities.md`.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 
@@ -62,7 +63,7 @@ Fill `templates/rules-of-the-road.md` (the annotated rules list and the Rules, P
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-rules-and-themes v0.1.0`
 
-These live in the main case workbook ("0 - Client, Name"); a stand-alone copy is named the firm's way (`ef-house-style`), for example `YY.MM.DD Rules of the Road; <Defendant>`.
+These go in the main workbook's `MTD-` copy (`MTD-0 - <Last>, <First>`), never the firm's own; a stand-alone copy is named the firm's way (`ef-house-style`), for example `YY.MM.DD Rules of the Road; <Defendant>`.
 
 ## Verify before you hand it over
 

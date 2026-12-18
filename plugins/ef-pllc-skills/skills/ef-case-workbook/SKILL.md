@@ -56,6 +56,7 @@ The rules never to miss. The full sheet-by-sheet guide is in `references/playboo
 - **CF.** "CF" columns cross-reference another sheet or document: `CF <Sheet>: <item> (<Bates or page>)`.
 - **Witness Index flags.** `Deposed` Y/N (the firm's most-used flag), `Disclosed?` (by whom and in which disclosure), `Subpoena Range?` (Texas 150 miles, TRCP 176.3(a); federal 100 miles, or anywhere in the state for a party, a party's officer, or a trial witness who would not incur substantial expense, FRCP 45(c)(1)(B); give the residence county and courthouse county or say "unknown").
 - **Every row cites its source.** No source, no row.
+- **Never write in the firm's files.** Work in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, ask before replacing it. Never cite an `MTD-` file.
 
 ## Output
 

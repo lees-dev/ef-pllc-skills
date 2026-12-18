@@ -38,7 +38,7 @@ Gather these from the matter file. If one is missing, ask. If a fact the petitio
 5. **Write the Facts** short and plain, from the crash report and client intake only: what happened, where, who, and "Plaintiff did nothing to cause or contribute to the crash." Insert the crash report field diagram and property-damage photos with their source cited underneath.
 6. **Correct the known form errors** listed in `references/playbook.md` (venue subsection, "clams", "trail", "future relief", "further of", subject-verb agreement, pronouns).
 7. **Verify** (below), then list the Open items.
-8. **After attorney approval**, follow `templates/filing-checklist.md`: e-file, save the envelope to `0 - E-File & E-Service`, request citations, calendar, save only the file-stamped copy to the main Pleadings folder, add the Pleadings Index row, and tick the Case Checklist.
+8. **After attorney approval**, follow `templates/filing-checklist.md`: e-file, save the envelope to `0 - E-File & E-Service`, request citations, calendar, save only the file-stamped copy to the main Pleadings folder, add the Pleadings Index row and tick the Case Checklist in the main workbook's `MTD-` copy.
 9. **Amending or adding a defendant**: use `templates/amended-petition.md` and the rules in `references/playbook.md` (amended petitions).
 
 ## Playbook
@@ -64,6 +64,8 @@ Which modules (from `references/causes-of-action.md`) by case type:
 | Premises | K Premises (invitee or licensee); negligent activity only for contemporaneous activity |
 | Product / workplace | L Products / M Nonsubscriber, built with the attorney |
 | Death or spouse claims | N Wrongful death, survival, consortium |
+
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 

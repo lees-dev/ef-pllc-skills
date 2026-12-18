@@ -28,7 +28,7 @@ Stop and tell the attorney at once if the due date has passed or will pass befor
 
 ## Steps
 
-1. **Calendar the deadline.** 30 days after service for ROG, RFP and RFA (Rules 196.2(a), 197.2(a), 198.2(a)); add 3 days only for service by mail (Rule 21a(c)); count under Rule 4. Enter the set in the Discovery Index (`Party | Discovery | Date | Notes`) and flag any RFA deadline as a deemed-admission date.
+1. **Calendar the deadline.** 30 days after service for ROG, RFP and RFA (Rules 196.2(a), 197.2(a), 198.2(a)); add 3 days only for service by mail (Rule 21a(c)); count under Rule 4. Enter the set in the Discovery Index of the main workbook's `MTD-` copy (`Party | Discovery | Date | Notes`) and flag any RFA deadline as a deemed-admission date.
 2. **Triage every request** into four piles: answer from the file; ask the client; attorney call (privilege, privacy, scope, anything sensitive); object. Count interrogatories against the level's limit, discrete subparts included (Rule 190).
 3. **Draft in the firm's form** (`templates/plaintiff-responses.md`): caption, title, the `To:` paragraph, the opening line, `I. General Reservations`, then each request copied word for word and followed by `Response:` (Rule 193.1).
 4. **Object only where the firm has a good-faith basis** (Rule 193.2(c)), using the wording in `references/objection-bank.md`. Each objection names its basis and how far the client is refusing (Rule 193.2(a)); then "Subject to and without waiving..." and the real answer, so the part not objected to is answered (Rule 193.2(b)).
@@ -36,7 +36,7 @@ Stop and tell the attorney at once if the due date has passed or will pass befor
 6. **Stage the production.** Responsive documents go to `0 - NTP`; anything that needs a judgement call (privilege, privacy, prior or unrelated treatment, social media, tax and Social Security records) goes to `0 - NTP/0 - Attorney Review`; a document held back is marked DNP. Label with the client's initials and a six-digit number, record each item in the Client Evidence Index, and cite Bates ranges in the response (`templates/production-log.md`).
 7. **RFAs.** Admit, deny, or explain in detail why the client cannot. "Deny as phrased" only when part of the request is true and part is not, and then say which part. Lack of knowledge needs the reasonable-inquiry statement (Rule 198.2(b)).
 8. **Verification.** The client signs the interrogatory answers under oath, by notary jurat or by a CPRC 132.001 unsworn declaration (`templates/verification.md`). Answers about persons with knowledge, trial witnesses and legal contentions need no client signature (Rule 197.2(d)).
-9. **Attorney review**, then the attorney signs (Rule 191.3). Serve on all counsel of record (Rule 191.5) by email or e-service; responses are not filed (Rule 191.4(a)). Save the service email to `0 - Proof of Service`, the Word draft to `0 - Word`, and update the Discovery Index and Production Index.
+9. **Attorney review**, then the attorney signs (Rule 191.3). Serve on all counsel of record (Rule 191.5) by email or e-service; responses are not filed (Rule 191.4(a)). Save the service email to `0 - Proof of Service`, the Word draft to `0 - Word`, and update the Discovery Index and Production Index in the `MTD-` copy.
 10. **Supplement on the Disc'y SOP routine** whenever new records, witnesses or expert materials arrive (Rule 193.5): identify what is new, stage it in NTP or Attn Rev, draft the supplemental response or disclosure (or supplemental DEW), serve by email, save proof of service (`templates/supplemental.md`).
 
 ## Playbook
@@ -51,6 +51,7 @@ The full list is in `references/playbook.md`; the objection wording is in `refer
 - **No objection to required disclosures.** Rule 194.5 forbids objections and work-product assertions there; the General Reservations block never goes on a disclosure.
 - **Bates every outgoing page.** Client initials, a space, six digits; ranges as `{{INITIALS}} 000001 - 000245`; production folders named `YY.MM.DD Plf's Initial Prod [1-245]`, then `Plf's Supp Prod [246-...]`.
 - **Supplement reasonably promptly.** A supplement served less than 30 days before trial is presumed late (Rule 193.5(b)), and the evidence may be excluded (Rule 193.6).
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 

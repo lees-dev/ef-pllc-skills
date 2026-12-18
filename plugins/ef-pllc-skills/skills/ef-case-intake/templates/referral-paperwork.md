@@ -82,5 +82,5 @@ Enclosure: Consent to Associate Counsel
 
 - [ ] Split and basis agreed with the referring attorney (and any fee sharing agreement between the firms matches)
 - [ ] Consent signed before the association; date: {{ }}
-- [ ] Referring attorney's file and expense list requested; record the split and expenses for the Final Accounting workbook's referring-attorney sheet
+- [ ] Referring attorney's file and expense list requested; record the split and expenses in the intake memo, for the Final Accounting workbook's referring-attorney sheet (`ef-settlement-distribution`)
 - [ ] Update schedule promised to the referring attorney

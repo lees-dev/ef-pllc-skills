@@ -54,10 +54,11 @@ Full method in `references/playbook.md`; questions in `references/question-bank.
 - **Lock in a bias before anyone can rehabilitate it.** Commit the juror to the bias, then to "more than more likely than not", then to "nothing anyone says will change that", then make the challenge.
 - **No commitment to a verdict on the case's facts.** Ask about attitudes and kinds of evidence, not "if the evidence shows X, would you find Y?".
 - **Insurance follows the case type and the limine order.** Never suggest a defendant is insured in a third-party case.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`, `MTD-0 - Trial Outline; <Plaintiff> v. <Defendant>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 
-Fill `templates/voir-dire-outline.md` (main workbook Voir Dire sheet rows, the Trial Outline voir dire sheet, and the cause-challenge log), and `templates/juror-questionnaire.md` when the court allows one. The header reads:
+Fill `templates/voir-dire-outline.md` (Voir Dire sheet rows and the Trial Outline voir dire sheet, each for the firm file's `MTD-` copy, and the cause-challenge log), and `templates/juror-questionnaire.md` when the court allows one. The header reads:
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-voir-dire v0.1.0`
 

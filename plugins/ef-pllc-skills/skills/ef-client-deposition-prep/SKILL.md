@@ -35,7 +35,7 @@ If the notice is missing, or it gives no date, stop and ask. If the date conflic
 3. **Draft the client letter** from `templates/client-deposition-letter.md`. Fill in the date, time, place or link, the defending attorney, the prep-meeting date, and the documents section (or delete that section when there is no SDT). Keep the firm's numbered pointers as written. Use the client's language. A translation is a separate draft for attorney review.
 4. **Build the prep-meeting agenda** from `templates/prep-meeting-agenda.md`, filled from the file. Every fact in it cites its source (document and page). Bring the case's weak points to the top (see Playbook).
 5. **List what the client must review** before the meeting. Their own discovery answers and recorded statements only. Never send them the attorney's notes, the Med Chron rationale columns or any work product.
-6. **Close out.** Add the deposition to the Deposition Index (`ef-case-workbook`): Party Noticing | Deponent | Date | Affiliation | Notes. Add calendar entries for the prep meeting and the deposition.
+6. **Close out.** Add the deposition to the Deposition Index of the main workbook's `MTD-` copy (`ef-case-workbook`): Party Noticing | Deponent | Date | Affiliation | Notes. Add calendar entries for the prep meeting and the deposition.
 
 ## Playbook
 
@@ -47,6 +47,7 @@ The full rules are in `references/playbook.md`. These are the ones never to miss
 - **The rules at the table.** Objections are limited to "Objection, form", "Objection, leading" and "Objection, non-responsive". The client keeps answering unless told not to. Private conferences are allowed only to decide whether to assert a privilege, or during agreed breaks. Each side has six hours with the witness. The letter explains all of this because the client cannot ask during the deposition.
 - **Privilege.** The client does not discuss conversations with the firm or documents prepared for the case. The prep meeting is where those questions get answered.
 - **Plain words.** The letter and the agenda are written for the client, not for lawyers.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 

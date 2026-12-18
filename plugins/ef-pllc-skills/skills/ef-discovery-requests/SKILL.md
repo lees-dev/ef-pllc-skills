@@ -12,7 +12,7 @@ metadata:
 
 ## What this does
 
-Drafts EF PLLC's first set of written discovery to each defendant: one combined document titled "Plaintiff's First Set of Interrogatories, Requests for Production, and Requests for Admission to Defendant ___", with the firm's instructions, ESI protocol, definitions, Rule 193.7 notice, and the standard requests for that defendant type (driver, employer or motor carrier, premises owner or occupier, rideshare driver). Then it logs service in the Discovery Index and, when responses arrive, builds the Written Discovery Review ("Discovery Analysis: Strike and Compel") sheet.
+Drafts EF PLLC's first set of written discovery to each defendant: one combined document titled "Plaintiff's First Set of Interrogatories, Requests for Production, and Requests for Admission to Defendant ___", with the firm's instructions, ESI protocol, definitions, Rule 193.7 notice, and the standard requests for that defendant type (driver, employer or motor carrier, premises owner or occupier, rideshare driver). Then it logs service in the Discovery Index of the main workbook's `MTD-` copy and, when responses arrive, builds the Written Discovery Review ("Discovery Analysis: Strike and Compel") sheet.
 
 It does not draft the plaintiff's own disclosures or responses, deposition notices, subpoenas or motions to compel. Petitions are `ef-original-petition`; names and folders follow `ef-house-style`.
 
@@ -54,6 +54,7 @@ The full rules are in `references/playbook.md`; the instruction and definition b
 - **Requests for admission fix facts, not the verdict.** Venue, jurisdiction, correct name, employment, course and scope, equipment present, statements taken, insurance. The firm's "admit you were negligent" requests are served too, but a deemed admission on the merits will not survive (Marino v. King); never build the case on them.
 - **No discovery of testifying experts by request.** Rule 195.1 limits that to disclosures, reports and depositions. Ask only about consulting experts whose work a testifying expert reviewed (192.3(e)).
 - **Track every set.** Discovery Index row on service; response due 30 days after service (plus 3 days if served by mail); Written Discovery Review on receipt.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 

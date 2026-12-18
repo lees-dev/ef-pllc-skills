@@ -34,7 +34,7 @@ Never assume a date, amount, ruling, witness's availability or what a witness wi
 
 1. **Calendar the pretrial deadlines** from the DCO and trial preparation order, and the rule deadlines in `references/playbook.md` (TRCP 194.4 at least 30 days before trial unless the court orders otherwise; TRE 902(10) service at least 14 days before trial; TRCP 193.7 notice; CPRC 18.001 dates). Count with TRCP 4. Write each into the Pretrial log (Date | Note | Update).
 2. **Work the Case Checklist's Trial Preparation block** (`references/playbook.md`, section 1): records complete, discovery and DEW supplemented, pleadings reviewed, pretrial documents listed with due dates.
-3. **Build the charge first.** Fill the Jury Charge sheet (Charge & Special Instruction | Note (CF) | Evidence | Evidence in Case | Case Law): every question, definition and instruction Plf needs, and the evidence that supports each. Draft Plf's Proposed Jury Charge from `templates/proposed-jury-charge.md`.
+3. **Build the charge first.** Fill the Jury Charge sheet of the main workbook's `MTD-` copy (Charge & Special Instruction | Note (CF) | Evidence | Evidence in Case | Case Law): every question, definition and instruction Plf needs, and the evidence that supports each. Draft Plf's Proposed Jury Charge from `templates/proposed-jury-charge.md`.
 4. **Witness lists.** Fill P's Witness List from the Witness Index, disclosures and DEW, then the filed list from `templates/witness-list.md`, separating witnesses Plf expects to present from those it may call if the need arises (TRCP 194.4(a)(1)). Fill D's Witness List from Def's filings with the objection and impeachment analysis.
 5. **Exhibit lists.** Number Plf's exhibits by group with reserved number blocks, Bates ranges and an admissibility analysis for each (`templates/exhibit-list.md`). Fill D's Exhibit List with Plf's objections.
 6. **Deposition designations.** For each deponent who will not testify live, fill P's Deposition Designations (Section | Page : Line | Cut | Note | Objection | Counter-Cut | Cross Reference); then answer Def's designations with objections and counter-cuts.
@@ -55,13 +55,14 @@ The full rules are in `references/playbook.md` and the limine topics in `referen
 - **A limine ruling preserves nothing.** Object again at trial (TRE 103(a)); offer excluded evidence by an offer of proof before the charge is read (TRE 103(c)).
 - **Opening states what Plf expects to prove and the relief sought** (TRCP 265(a)); it is not argument. Closing opens with the whole case; rebuttal only answers Def (TRCP 269(b)).
 - **Charge requests are separate from charge objections** and are tendered in writing in substantially correct wording (TRCP 273, 274, 278).
+- **Never write in the firm's files.** Work in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - Pretrial Outline; <Plaintiff> v. <Defendant>`, `MTD-0 - Trial Outline; <Plaintiff> v. <Defendant>`); if that copy exists, ask before replacing it. Never cite an `MTD-` file.
 
 ## Output
 
 Fill, as the task needs:
 
-- `templates/pretrial-outline.md` (the 9-sheet Pretrial Outline)
-- `templates/trial-outline.md` (the Trial Outline and the trial notebook tab list)
+- `templates/pretrial-outline.md` (the 9-sheet Pretrial Outline, in `MTD-0 - Pretrial Outline; <Plaintiff> v. <Defendant>`)
+- `templates/trial-outline.md` (the Trial Outline, in `MTD-0 - Trial Outline; <Plaintiff> v. <Defendant>`, and the trial notebook tab list)
 - `templates/motion-in-limine.md`, `templates/witness-list.md`, `templates/exhibit-list.md`, `templates/proposed-jury-charge.md`
 
 Every output starts with the header `DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.1.0`. Name files the firm's way (`ef-house-style`), for example `YY.MM.DD Plf's Motion in Limine`, `YY.MM.DD Plf's TRCP 194.4 Witness List`, `YY.MM.DD Plf's TRCP 194.4 Exhibit List`, `YY.MM.DD Plf's Deposition Designations; <Deponent>`, `YY.MM.DD Plf's Proposed Jury Charge`.

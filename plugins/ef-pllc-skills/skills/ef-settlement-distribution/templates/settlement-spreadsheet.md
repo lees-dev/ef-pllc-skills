@@ -2,7 +2,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.1.0
 
 # Settlement Spreadsheet - {{CLIENT_LAST}}, {{CLIENT_FIRST}} ({{EF_CASE_NO}})
 
-Working sheet for the settlement (Settlement SOP step 6). Same roll-up as the bottom of the firm's Economic Damages and Reduction Requests workbooks. Update it each time a reduction, payoff or invoice comes back. One copy per client, plus a Global copy when there are several clients.
+Working sheet for the settlement (Settlement SOP step 6), drafted in an `MTD-` copy beside the firm's file, never in it. Same roll-up as the bottom of the firm's Economic Damages and Reduction Requests workbooks. Update it each time a reduction, payoff or invoice comes back. One copy per client, plus a Global copy when there are several clients.
 
 | Line | Amount | Status (estimate / final) | Source |
 |---|---|---|---|

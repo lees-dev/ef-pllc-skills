@@ -60,6 +60,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Client's own carrier:** PIP and UM/UIM apply unless the named insured rejected them in writing, so ask for the signed rejection; ask for written permission to settle with the at-fault carrier for its limits and to sue, or a written reason for withholding it.
 - **Governmental unit: six months.** Notice must reach the unit within six months of the incident (a city charter may set less), describing the injury, the time and place, and the incident.
 - **No admissions and no medical detail.** These letters announce representation and demand preservation; injuries and treatment wait for the demand.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 

@@ -5,7 +5,7 @@ Discovery tracking and review: {{CLIENT}} | prepared {{YY.MM.DD}}
 
 Save the served set to the Discovery folder as `{{YY.MM.DD}} Plf's 1st ROG, RFP, and RFA to {{DEF}}`, and the email or e-service confirmation to the discovery proof-of-service folder (Disc'y SOP).
 
-**Discovery Index row** (main case workbook, sheet "Discovery Index"):
+**Discovery Index row** (sheet "Discovery Index" of the main workbook's `MTD-` copy, `MTD-0 - <Last>, <First>`):
 
 | Party | Discovery | Date | Notes |
 |---|---|---|---|

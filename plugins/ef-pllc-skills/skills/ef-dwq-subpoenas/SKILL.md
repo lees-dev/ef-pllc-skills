@@ -39,14 +39,14 @@ Never assume a service date, a deposition date or an order number. Put anything 
 4. Review the request to limit or quash with `references/playbook.md` section 3 (target, time period, record types, privacy, duplication, discovery period, form). Write the review in `templates/defense-dwq.md`.
 5. **Limit**: email defense counsel and the vendor (`templates/defense-dwq.md`, limit email): we object, the vendor holds until counsel confer or the court rules, here is the limit we will accept. Save the email in the DWQ folder and the main correspondence folder. If counsel agree, confirm the terms in writing and let the DWQ go forward as limited.
 6. **Quash**: draft the motion to quash and for protection, certificate of conference and proposed order (`templates/motion-to-quash.md`); file and serve it on all parties and the vendor before compliance; set it for hearing.
-7. Add the Subpoena Index row (`templates/subpoena-index.md`).
+7. Add the Subpoena Index row in the main workbook's `MTD-` copy (`templates/subpoena-index.md`).
 
 **B. Certificate or notice of delivery arrives (executed DWQ)**
 
 1. Download it from the e-file notification (or other transmission) and save it in the target's folder as `YY.MM.DD COD. <Target> (<record type>). (Order <no.>)`, or `NOD` when the vendor titles it a notice of delivery.
-2. Update the Subpoena Index: date the issuing party received the records.
+2. Update the Subpoena Index in the `MTD-` copy: date the issuing party received the records.
 3. Request the records from the issuing party under TRCP 203 and 205 by email (`templates/defense-dwq.md`, records request) and save the email to the main correspondence folder. It need not go out the same day, but it always goes out before any deposition, expert designation or expert report.
-4. When the records come: save them as produced, review them, and index them in the Chronology, the Discovery Index and the Med Chron. Compare them with our records: gaps, providers we did not know, and records our experts have not seen. Send them to every expert and treating doctor who needs them (`ef-expert-designation`), and supplement our disclosures if they reveal a new provider or witness (TRCP 193.5).
+4. When the records come: save them as produced, review them, and index them in the Chronology and the Discovery Index of the main workbook's `MTD-` copy; hand the medical, billing and radiology records to `ef-medical-chronology` for the Med Chron's `MTD-` copy. Compare them with our records: gaps, providers we did not know, and records our experts have not seen. Send them to every expert and treating doctor who needs them (`ef-expert-designation`), and supplement our disclosures if they reveal a new provider or witness (TRCP 193.5).
 
 **C. The firm issues a DWQ to a provider**
 
@@ -68,6 +68,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Every executed DWQ gets a TRCP 203/205 request** before the next deposition, expert designation or expert report. The goal is no gaps: everyone, experts included, works from complete information.
 - **Every subpoena is a row in the Subpoena Index**, per plaintiff in a multi-plaintiff case.
 - **The firm's names and folders** (issuing party, then target, then correspondence and production) are not optional.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 

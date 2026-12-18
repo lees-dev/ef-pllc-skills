@@ -12,7 +12,7 @@ metadata:
 
 ## What this does
 
-Reads one whole deposition transcript and writes the firm's deposition summary for the file: a header, topical sections by case element, Notable Admissions, Inconsistencies With Prior Statements, Instructions Not to Answer, an exhibit index, a chronological Pg : Line table and Open items. It also fills three workbook pieces: the Deposition Index row, the Witness Index "Potential Admissions" entry and, when trial is set or the attorney asks, designation candidates in the Pretrial Outline columns.
+Reads one whole deposition transcript and writes the firm's deposition summary for the file: a header, topical sections by case element, Notable Admissions, Inconsistencies With Prior Statements, Instructions Not to Answer, an exhibit index, a chronological Pg : Line table and Open items. It also drafts three workbook pieces, in `MTD-` copies of the firm's workbooks: the Deposition Index row, the Witness Index "Potential Admissions" entry and, when trial is set or the attorney asks, designation candidates in the Pretrial Outline columns.
 
 It does not judge credibility, prepare a witness (`ef-client-deposition-prep`), or file designations and answer the other side's (`ef-trial-outline`).
 
@@ -39,7 +39,7 @@ Never assume a date, a name's spelling, a role or what an exhibit says. Put anyt
 6. **List Notable Admissions** and **Inconsistencies With Prior Statements** (both versions cited, the prior statement by document and page).
 7. **List every instruction not to answer** with the question, the stated ground, the cite, and whether the question was later answered.
 8. **Index the exhibits**: number, description, page first marked or discussed, offered by, supplied or not, Bates range.
-9. **Fill the workbook pieces**: Deposition Index row, Witness Index entry (Deposed, Potential Admissions), and designation candidates if asked.
+9. **Fill the workbook pieces** in the `MTD-` copies: Deposition Index row, Witness Index entry (Deposed, Potential Admissions), and designation candidates if asked.
 10. **Write Open items**, run the checks below, and save as a draft for attorney review.
 
 ## Playbook
@@ -55,6 +55,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Admissions are labelled, not concluded.** "Notable Admissions" lists testimony that helps prove an element or defeats a defense; whether it is usable at trial is the attorney's call (TRE 801(e)(2), 801(e)(3)).
 - **Inconsistencies are compared only against prior statements supplied.** Give both versions with cites; never characterise them.
 - **Our own client's transcript** gets the same neutrality. Testimony that conflicts with records or earlier answers is flagged for the attorney, with the 20-day errata window computed (TRCP 203.1(b)); the skill never drafts changes to testimony.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`, `MTD-0 - Pretrial Outline; <Plaintiff> v. <Defendant>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 

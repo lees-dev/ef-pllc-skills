@@ -62,4 +62,4 @@ How the firm orders and tracks medical, billing and radiology records, from its 
 1. Save the notice of intent (NOI); calendar the time to object or quash (a DWQ notice must be served at least 20 days before the deposition, TRCP 200.1(a); a records subpoena to a nonparty needs 10 days' prior notice, TRCP 205.2).
 2. Review the scope; if too broad, write to defense counsel and the vendor to limit it, or move to quash. Save the emails in the DWQ folder and the main Correspondence folder.
 3. When the certificate of delivery (COD) is filed, ask the defense for the records (TRCP 203/205 request) before any deposition, expert designation or expert report.
-4. Index what comes back: Med Chron, discovery index, chronology. Compare it with what the provider sent us; any difference is a gap or an issue.
+4. Index what comes back, in `MTD-` copies only: Med Chron (`ef-medical-chronology`), discovery index, chronology. Compare it with what the provider sent us; any difference is a gap or an issue.

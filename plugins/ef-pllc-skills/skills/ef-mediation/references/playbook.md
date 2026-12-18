@@ -5,7 +5,7 @@ The firm's positions, written as rules. Built from the firm's mediation spreadsh
 ## 1. Calendar and logistics
 
 - The DCO calculator carries mediation as its own block: `{{CLIENT}} - [Deadline] Mediation`, with reminders `{{CLIENT}} - [Reminder; 60 Days] Mediation (See Notes)` and a 30-day reminder. Add the submission deadline and the prep meeting.
-- The mediator's notice gives the date, time, place or Zoom details, the fee schedule (full or half day, per party) and the mediator's rules; save it to Correspondence. The fee is a case expense: put the invoice on the case expense spreadsheet. Mediators usually ask for a W-9 exchange and a signed agreement to mediate; read the rules for confidentiality, cancellation and fee terms.
+- The mediator's notice gives the date, time, place or Zoom details, the fee schedule (full or half day, per party) and the mediator's rules; save it to Correspondence. The fee is a case expense: put the invoice in the Case Expenses folder and on the case expense spreadsheet's `MTD-` copy (`ef-settlement-distribution`). Mediators usually ask for a W-9 exchange and a signed agreement to mediate; read the rules for confidentiality, cancellation and fee terms.
 - Confirm who attends for the defense (adjuster or corporate representative with authority) and for each carrier in the tower.
 
 ## 2. The numbers

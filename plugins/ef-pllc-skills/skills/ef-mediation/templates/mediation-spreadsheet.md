@@ -2,7 +2,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.1.0
 
 # Economic Damages / Mediation - {{CLIENT_LAST}}, {{CLIENT_FIRST}}
 
-The firm's Economic Damages workbook, used as the mediation spreadsheet. Keep the column order. Label every assumed figure "assumed" in Notes until it is agreed in writing. Every number cites its source.
+The firm's Economic Damages workbook, used as the mediation spreadsheet, drafted in an `MTD-` copy beside the firm's file, never in it. Keep the column order. Label every assumed figure "assumed" in Notes until it is agreed in writing. Every number cites its source.
 
 ## Medical
 

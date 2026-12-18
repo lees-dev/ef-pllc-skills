@@ -89,7 +89,7 @@ Facts only; no assessment.
 
 ## Pg : Line Summary
 
-Workbook-ready; paste into a sheet. Link = path or anchor to the exhibit or transcript page where the matter file supports it.
+Workbook-ready; paste into a new sheet or an `MTD-` copy, never into a firm workbook. Link = path or anchor to the exhibit or transcript page where the matter file supports it.
 
 | Pg : Line | Topic | Testimony | Exhibit | Link |
 |---|---|---|---|---|

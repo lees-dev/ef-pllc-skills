@@ -57,6 +57,7 @@ The rules never to miss. The full schedule, rule table and Case Checklist mappin
 - **Dispositive motions under the 2026 rule.** A defense MSJ starts our clock on filing: our response is due 21 days after the motion is filed (TRCP 166a(d)(1)), and the defense reply 7 days after our response ((e)(1)). Calendar both the day the motion is filed.
 - **Weekends are flagged**, as the calculator's Notes column does, never silently moved.
 - **Every deadline line carries**: rule, trigger, date, and "attorney to confirm against the court's order".
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 

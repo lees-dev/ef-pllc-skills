@@ -12,7 +12,7 @@ metadata:
 
 ## What this does
 
-Finds every claim on a client's recovery, works out what each claimant can lawfully take, and drafts the firm's requests to cut each one down before any money leaves trust: provider reduction requests (RR), hospital and EMS liens, Medicare, Texas Medicaid, health-plan and ERISA subrogation, workers' compensation, child support, litigation-funding payoffs and letters of protection (LOP). The output is the filled Reduction Requests sheet, the letters, and the open-items list the settlement distribution needs.
+Finds every claim on a client's recovery, works out what each claimant can lawfully take, and drafts the firm's requests to cut each one down before any money leaves trust: provider reduction requests (RR), hospital and EMS liens, Medicare, Texas Medicaid, health-plan and ERISA subrogation, workers' compensation, child support, litigation-funding payoffs and letters of protection (LOP). The output is the Reduction Requests sheet, drafted in an `MTD-` copy of the firm's `0 - Reduction Rqst Efforts; <Last>`, the letters, and the open-items list the settlement distribution needs.
 
 It does not prepare the settlement distribution statement, cut checks or close the file (`ef-settlement-distribution`), and it does not value the case for mediation (`ef-mediation`).
 
@@ -31,14 +31,14 @@ Never assume a balance, a payoff, a plan type or that a lien was perfected. A nu
 
 ## Steps
 
-1. **Inventory every claim.** Build the Reduction Requests sheet (`templates/reduction-tracker.md`) with one row per provider, lienholder and subrogation interest, plus the child support, loan and funding blocks. Use `references/claim-types.md` to ask the right question of each type.
+1. **Inventory every claim.** Build the Reduction Requests sheet in `MTD-0 - Reduction Rqst Efforts; <Last>`, a copy of the firm's current file (the blank template for a new one) (`templates/reduction-tracker.md`), with one row per provider, lienholder and subrogation interest, plus the child support, loan and funding blocks. Use `references/claim-types.md` to ask the right question of each type.
 2. **Lien check in every county.** Search the county clerk records of each county of treatment for hospital and EMS lien notices, and each county tied to the client for child support liens and abstracts. Record where you searched, the date, and what you found (or "none found").
 3. **Request final balances and itemizations** from each provider (stop-treatment letter plus final accounting), each lienholder, each plan, and each funding company (written payoff good through the expected disbursement date). For Medicare and Medicaid, use `templates/government-payor-letters.md`.
 4. **Test each claim** against its rule in `references/claim-types.md`: perfection and limits of a hospital lien, plan type and Chapter 140 for a health plan, waiver of subrogation for workers' compensation, unrelated charges for Medicare and Medicaid. Write down every defect you find; it becomes the reasoning in the request.
 5. **Set the ask.** Providers: the firm's default is a 70% reduction (propose 30% of the amount owed). Where charges are exorbitant, run the CPT codes against a benchmark and make a reasoned request (see Playbook). Liens, government payors, child support and loans default to full payoff on the sheet; any reduction there is the attorney's call.
 6. **Draft the requests**: `templates/reduction-request-letter.md` for providers and lienholders, `templates/subrogation-letter.md` for a health plan under Chapter 140 or a workers' compensation carrier, `templates/government-payor-letters.md` for Medicare and Medicaid. Name each one the firm's way (Output).
 7. **Follow up until every row has an APPROVED amount or a final demand.** Log each counter. Save the signed acceptance to the payee's final accounting folder.
-8. **Hand off.** Update the Reduction Requests and Economic Damages sheets so the settlement spreadsheet and the Settlement Distribution Statement (SDS) can be built. List every claim still open; no disbursement on a claim that is open.
+8. **Hand off.** Update the Reduction Requests sheet's `MTD-` copy, and give the figures to `ef-economic-damages` for the Economic Damages `MTD-` copy, so the settlement spreadsheet and the Settlement Distribution Statement (SDS) can be built. List every claim still open; no disbursement on a claim that is open.
 
 ## Playbook
 
@@ -51,6 +51,7 @@ The full rules are in `references/playbook.md`; the per-claim rules are in `refe
 - **Government payors are paid in full on their final number.** Medicare and Medicaid amounts stay in trust until the final demand or final lien letter arrives; then pay promptly. Plan Medicare's windows before the case settles: resolve disputes, then download the time-stamped summary no more than 3 business days before the settlement date and settle inside that window; after settlement, submit the settlement information through the portal within 30 days (or the final amount is void), and reimburse within 60 days of receiving the payment (`references/claim-types.md`).
 - **The plan document decides ERISA.** Get the plan documents before conceding anything; a self-funded ERISA plan is outside Chapter 140.
 - **Disputed money stays in trust.** Pay the undisputed portion; hold the disputed portion until it is resolved (TDRPC 1.15).
+- **Never write in the firm's files.** Work in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - Reduction Rqst Efforts; <Last>`); if that copy exists, ask before replacing it. Never cite an `MTD-` file.
 
 ## Output
 

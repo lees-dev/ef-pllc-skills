@@ -35,13 +35,13 @@ Follow `references/sequence.md`, which spells out each step with its naming, fol
 
 1. **Tell the firm** (email or WhatsApp to the team: stop active work). Then **tell opposing counsel**: drafting instructions, the firm's W-9, and a request for the release in Word for redlines.
 2. **Tell everyone else and ask for final accounting**: providers (stop treatment, final bill, reduction request), vendors, experts, consultants, lienholders and funding companies (payoff), subrogation interests, and the referring attorney (final case expenses).
-3. **Run the county lien check** and the **case expenses review** (folder and spreadsheet agree; invoices named correctly).
-4. **Build the settlement spreadsheet** (`templates/settlement-spreadsheet.md`) from what is known; update it as reductions come back.
+3. **Run the county lien check** and the **case expenses review** (folder and spreadsheet agree; invoices named correctly; corrections go in `MTD-00 - Case Expenses & Invoices`).
+4. **Build the settlement spreadsheet** as an `MTD-` copy (`templates/settlement-spreadsheet.md`) from what is known; update it as reductions come back.
 5. **Review and redline the release** with `templates/release-review.md`; recirculate to opposing counsel.
 6. **Draft the client settlement packet** (`templates/client-settlement-packet.md`) once every claim has a final number or a held amount.
 7. **Execute the release**: send it to the client, help with signing and notarization (in office, digital notary, or a bank or post-office notary, scanned back), send it to the defense and calendar the deadline for the check.
 8. **Receive and deposit**: follow up on the check, scan it and the IOLTA deposit receipt to the settlement folder's main page.
-9. **Final accounting** (`templates/final-accounting.md`): folders per payee, draft, print, sign, scan and send each check (or ACH or wire with confirmations), save tracking, fill the Final Distribution Spreadsheet.
+9. **Final accounting** (`templates/final-accounting.md`): folders per payee, draft, print, sign, scan and send each check (or ACH or wire with confirmations), save tracking, fill the Final Distribution Spreadsheet in `MTD-0 - Final Accounting Spreadsheet; <Last>, <First>`.
 10. **Client distribution and signing** of the packet; video testimonial and waiver offered after the distribution.
 11. **Referring attorney**: check, thank-you letter (fees and case expenses), agent receipt letter if picked up (`templates/closing-letters.md`).
 
@@ -56,6 +56,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Several clients: consent to the aggregate.** Each client consents after disclosure of all the claims and each person's share (TDRPC 1.08(f)); one Global sheet and one sheet per client.
 - **Minors need a court.** A next friend may compromise only with court approval (TRCP 44); the court decides a guardian ad litem and where the money goes (TRCP 173; Property Code ch. 142).
 - **Check memos and names follow the SOP exactly**, so every check can be traced from the bank to the folder.
+- **Never write in the firm's files.** Work in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - Final Accounting Spreadsheet; <Last>, <First>`, `MTD-00 - Case Expenses & Invoices`); if that copy exists, ask before replacing it. Never cite an `MTD-` file.
 
 ## Output
 

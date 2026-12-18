@@ -33,8 +33,8 @@ Never assume a limit, an offer, a lien or the client's authority. Missing items 
 ## Steps
 
 1. **Calendar.** Enter the mediation and the reminders (60 and 30 days) the firm's DCO calculator uses, the submission deadline and the client prep meeting.
-2. **Update the numbers.** Bring the Economic Damages and Reduction Requests sheets current; ask for Medicare conditional payment and plan itemizations now if not yet done (`ef-liens-and-reductions`).
-3. **Build the mediation spreadsheet** (`templates/mediation-spreadsheet.md`): the economic damages, then the net to the client at several gross numbers (the demand, a likely middle, the walk-away floor), with the fee at the contract's rate.
+2. **Update the numbers.** Have `ef-economic-damages` and `ef-liens-and-reductions` bring the `MTD-` copies of the Economic Damages and Reduction Requests sheets current; ask for Medicare conditional payment and plan itemizations now if not yet done (`ef-liens-and-reductions`).
+3. **Build the mediation spreadsheet** in an `MTD-` copy beside the firm's file (`templates/mediation-spreadsheet.md`): the economic damages, then the net to the client at several gross numbers (the demand, a likely middle, the walk-away floor), with the fee at the contract's rate.
 4. **Draft the confidential mediation statement** (`templates/mediation-statement.md`) from the workbook and Med Chron, every fact cited, marked for what the mediator may share.
 5. **Prepare the presentation** if the attorney wants one (PowerPoint, per the General SOP): the rules, the story, the damage model, the anchors.
 6. **Send the client letter and hold the prep meeting** (`templates/client-mediation-letter.md`). Get the client's settlement authority in writing.
@@ -52,6 +52,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Know their arguments.** Answer each item on the Defense Arguments sheet, with the record that answers it.
 - **Confidential means confidential.** Communications in the mediation are confidential and not admissible (CPRC 154.073); the mediator shares only what we authorize (154.053). Mark every document.
 - **Sign before you leave.** A settlement is written and signed at the table, with every essential term (TRCP 11; CPRC 154.071).
+- **Never write in the firm's files.** Work in a copy beside the firm's mediation spreadsheet, named `MTD-` plus its exact file name; if that copy exists, ask before replacing it. The Economic Damages and Reduction Requests copies belong to their own skills. Never cite an `MTD-` file.
 
 ## Output
 

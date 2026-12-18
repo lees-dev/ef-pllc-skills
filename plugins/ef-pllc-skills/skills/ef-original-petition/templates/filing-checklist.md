@@ -27,7 +27,7 @@ Nothing below happens until the attorney approves the petition.
 - [ ] Return of service filed (Case Checklist)
 - [ ] Answer date calendared for each defendant: 10:00 a.m. on the Monday next after 20 days from service (TRCP 99(b))
 
-## Pleadings Index row (main case workbook, sheet "Pleadings Index")
+## Pleadings Index row (sheet "Pleadings Index" of the main workbook's `MTD-` copy, `MTD-0 - <Last>, <First>`)
 
 | Party | Pleading | Date | Notes |
 |---|---|---|---|

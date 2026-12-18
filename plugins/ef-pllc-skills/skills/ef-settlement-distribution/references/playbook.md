@@ -67,7 +67,7 @@ The firm's positions, written as rules. Built from the Settlement SOP (sequence,
 - **Signing and scanning:** sign, scan, split the scan into one file per check, save each to the payee's final accounting folder as `YY.MM.DD Check {{NUM}}. FA. {{PAYEE}}. {{CLIENT}} - {{AMOUNT}}` (client: `YY.MM.DD Check {{NUM}}. Client Disbursement. {{CLIENT}} - {{AMOUNT}}`).
 - **Envelope:** firm envelope; fold the whole check and stub with the payoff or approved reduction; the check shows in the window.
 - **Mail:** save the tracking number to the payee's folder. **ACH:** an executed ACH banking information letter, then the executed ACH transfer confirmation letter. **Wire:** save the wire details and confirmation to the payee's folder; confirm wire instructions by phone with a known contact before sending [UNVERIFIED: firm's call-back rule]. ACH routing numbers and wire (ABA) routing numbers differ; use the one for the method.
-- **Fill the Final Distribution Spreadsheet** (Entity | Type | Apprvd Date | $ Amount | $ Refund | Paid Date | Payment Method | Payment Details | Tracking | Notes) on the Global, Client and Ref Attorney sheets.
+- **Fill the Final Distribution Spreadsheet** in its `MTD-` copy (Entity | Type | Apprvd Date | $ Amount | $ Refund | Paid Date | Payment Method | Payment Details | Tracking | Notes) on the Global, Client and Ref Attorney sheets.
 
 ## 9. Referring attorney
 

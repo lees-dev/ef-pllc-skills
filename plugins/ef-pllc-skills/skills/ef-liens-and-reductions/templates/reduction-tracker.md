@@ -2,7 +2,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.1.0
 
 # Reduction Requests - {{CLIENT_LAST}}, {{CLIENT_FIRST}} ({{EF_CASE_NO}})
 
-Built on the firm's Reduction Requests workbook. Column order and labels are the firm's; keep them. Every number cites its source document (name and page) in Reduction Notes or the Source column.
+Drafted in `MTD-0 - Reduction Rqst Efforts; {{CLIENT_LAST}}`, a copy beside the firm's Reduction Requests workbook, never in it. Column order and labels are the firm's; keep them. Every number cites its source document (name and page) in Reduction Notes or the Source column.
 
 ## Proposed Medical Reduction Amounts
 

@@ -87,7 +87,7 @@ Reservation of rights: {{the firm's standard reservation, attorney to confirm wo
 
 ## Service (all forms)
 
-Dated, signed, with a Certificate of Service; serve by email on all counsel of record; save the service email to `Discovery/z - Plf's Rsp/0 - Proof of Service`; update the Discovery Index and Client Evidence Index.
+Dated, signed, with a Certificate of Service; serve by email on all counsel of record; save the service email to `Discovery/z - Plf's Rsp/0 - Proof of Service`; update the Discovery Index and Client Evidence Index in the main workbook's `MTD-` copy.
 
 ---
 

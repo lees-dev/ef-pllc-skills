@@ -38,7 +38,7 @@ Never assume a date. A deadline whose trigger you could not confirm goes under O
 6. **Supplement** for continuing treatment on or before the 60th day before trial (18.001(h)(1)), and re-serve the business-records affidavits at least 14 days before trial (TRE 902(10)(A)) for any record not already served.
 7. **Track the defense's side**: calendar the counteraffidavit deadline (120 days after the answer or the defense designation deadline, whichever is earlier) and the 30-day supplemental counteraffidavit deadline.
 8. **When a counteraffidavit arrives**, run the 18.001(f) review (`templates/counteraffidavit-response.md`) and give the attorney the choice: move to strike, designate an expert on the controverted charges, or both. Calendar the plaintiff's designation deadline if it has not passed. Designate the treating providers (and, where useful, a billing expert) on the reasonableness and necessity of their charges in every plaintiff's designation as a matter of course, because counteraffidavits to (d-1) affidavits and supplemental counteraffidavits under (h)(2) can arrive after the plaintiff's designation deadline has passed (CPRC 18.001(e-1), (h)(2)). For one that arrives late, calendar an immediate amended or supplemental designation and, where needed, a motion for leave (TRCP 193.5, 193.6, 195.6).
-9. **Update the matter's tracking columns**: Provider List `Aff. Filed`, Client Evidence Checklist `18.001 Filed Date`, Production Index `18.001Filed (Y/N)`.
+9. **Update the matter's tracking columns** in the `MTD-` copies of the firm's files: Provider List `Aff. Filed`, Client Evidence Checklist `18.001 Filed Date`, Production Index `18.001Filed (Y/N)`.
 
 ## Playbook
 
@@ -50,6 +50,7 @@ Full rules in `references/playbook.md`; deadlines in `references/deadlines.md`. 
 - **The billing affidavit must show paid or incurred.** The firm's form breaks the charges into paid by insurer, by Medicare/Medicaid, by or for the client, written off, and outstanding. Only paid or incurred amounts are recoverable (CPRC 41.0105).
 - **Counteraffidavits after In re Allstate (2021), In re Chefs' Produce (2023) and the Nelapatla decision (No. 23-0953, 2026).** A counteraffidavit is struck only for failing 18.001(f): untimely, not sworn, counteraffiant not qualified, or no reasonable notice of the basis. Reliability goes to a Robinson motion or cross-examination; a causation opinion inside it is not a ground to strike; a partial counteraffidavit leaves the uncontroverted charges in evidence. The firm's older motion (built on Turner v. Peril's "greater burden") must be rewritten to this framework.
 - **A compliant counteraffidavit means an expert.** The controverted charges then need expert testimony on reasonableness and necessity, so designate the treating providers on reasonableness and necessity in every designation as a matter of course; a counteraffidavit served after the plaintiff's deadline calls for an amended or supplemental designation and, where needed, leave (TRCP 193.5, 193.6, 195.6).
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 

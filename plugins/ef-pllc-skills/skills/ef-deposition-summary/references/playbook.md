@@ -36,7 +36,7 @@ The firm's own summaries follow one shape; keep it.
 8. `Pg : Line | Summary` table in transcript order.
 9. Open items for attorney review.
 
-The firm has said it would rather keep deposition summaries in Excel, with hyperlinks to the exhibits and to the page references. So the Pg : Line table has fixed columns (Pg : Line, Topic, Testimony, Exhibit, Link) and pastes straight into a sheet; fill Link with the path or anchor the matter file supports, or leave it blank.
+The firm has said it would rather keep deposition summaries in Excel, with hyperlinks to the exhibits and to the page references. So the Pg : Line table has fixed columns (Pg : Line, Topic, Testimony, Exhibit, Link) and pastes straight into a new sheet or an `MTD-` copy, never into a firm workbook; fill Link with the path or anchor the matter file supports, or leave it blank.
 
 ### Section rules by deponent type
 
@@ -120,5 +120,5 @@ Sheet title: `Plf's Deposition Designations - <Deponent>` (sheet 1) or `Def's De
 ## 12. File handling
 
 - Save as `YY.MM.DD Deposition Summary; <Deponent> (Depo <date>)` in the deposition's folder. Per `ef-house-style`, `YY.MM.DD` is the summary's own date; the deposition date goes in the detail. Keep the transcript, exhibits and summary together.
-- Update the Deposition Index and Witness Index the same day ("clean station").
+- Update the Deposition Index and Witness Index in the `MTD-` copy the same day ("clean station").
 - If the summary is shared outside the firm (an expert, co-counsel), check `ef-confidentiality-privilege` first; the summary is work product.

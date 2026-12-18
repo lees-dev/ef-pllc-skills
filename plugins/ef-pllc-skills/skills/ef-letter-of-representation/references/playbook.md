@@ -7,7 +7,7 @@ The firm's positions for the first letters in a case, derived from its own lette
 - The Case Checklist's Pre-Litigation block lists, after the power of attorney and the authorizations: send the welcome letter, send the thank-you letter to any referring attorney, then **send preservation of evidence letters, send notice letters to possible defendants, send notice letter to insurance**, secure the evidence, and order the police report. These letters go out in the first days.
 - Evidence that disappears goes first: the vehicles (before a carrier salvages them), event-data and engine modules, dash and driver-facing camera video, business security video near the scene, the truck's electronic logs and dispatch data, and the driver's phone records.
 - Every letter waits for the signed contract (or the signed consent to associate when the firm comes in with a referring attorney).
-- Record each letter's date in the Case Checklist (Status, Date, Initials, Notes) and in the matter's Correspondence folder.
+- Record each letter's date in the Case Checklist of the main workbook's `MTD-` copy (Status, Date, Initials, Notes) and in the matter's Correspondence folder.
 
 ## 2. Letter of representation to a liability carrier
 
@@ -75,7 +75,7 @@ When the insured holds evidence, add the preservation request (section 4) and ti
 - Ask early and in every LOR (section 2.6) and in the client-carrier notice (section 3).
 - No Texas statute was found that requires a liability carrier to disclose limits to a claimant before suit (a 2023 bill to create that duty was introduced; its fate was not confirmed). Do not tell a carrier it is legally required to disclose before suit.
 - After suit, each party's initial disclosures must include any indemnity and insuring agreements (TRCP 194.2(b)(7), 192.3(f)); calendar the disclosure date and follow up.
-- Record every policy and limit learned on the intake memo's insurance tower and the Insurance and Contractual Issues sheet (named insured, additional insureds, scheduled drivers and vehicles, other insurance, endorsements, reservation-of-rights letters, indemnity, tender of defense).
+- Record every policy and limit learned on the intake memo's insurance tower and the Insurance and Contractual Issues sheet, in an `MTD-` copy of its workbook (named insured, additional insureds, scheduled drivers and vehicles, other insurance, endorsements, reservation-of-rights letters, indemnity, tender of defense).
 
 ## 8. Words and blocks
 
