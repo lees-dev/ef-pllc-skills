@@ -48,7 +48,7 @@ The firm's positions, written as rules. Built from the Settlement SOP (sequence,
 ## 6. Execution and the check
 
 - Signing options (SOP): in person in the office with a notary; a digital notary; or the client signs before a notary at a bank or post office and sends a scan by text or email.
-- Send the executed release to the defense and calendar the deadline for receipt of the check (the agreement's deadline; if none, ask the attorney what to calendar).
+- Once the attorney approves sending it, a person sends the executed release to the defense and calendars the deadline for receipt of the check (the agreement's deadline; if none, ask the attorney what to calendar).
 - Scan the check and the IOLTA deposit receipt to the settlement folder's main page.
 
 ## 7. Trust account duties
@@ -64,7 +64,7 @@ The firm's positions, written as rules. Built from the Settlement SOP (sequence,
 - **Vendor check:** Description and Memo: `Full & Final Payment; Invoice {{NUM}} - {{CLIENT}}`. Enclose the invoice.
 - **Client disbursement check:** Category: Trust Liabilities. Description: `Settlement Disbursement - {{CLIENT}}`. Memo: `Settlement Disbursement - {{CLIENT}}`.
 - **Printing:** checks face down with the header away from you; print to page ("fit to printable area"); lowest check number on top so the numbers print in sequence.
-- **Signing and scanning:** sign, scan, split the scan into one file per check, save each to the payee's final accounting folder as `YY.MM.DD Check {{NUM}}. FA. {{PAYEE}}. {{CLIENT}} - {{AMOUNT}}` (client: `YY.MM.DD Check {{NUM}}. Client Disbursement. {{CLIENT}} - {{AMOUNT}}`).
+- **Signing and scanning:** once the attorney approves the accounting, the firm's authorized signer signs each check (Claude never signs); then scan, split the scan into one file per check, save each to the payee's final accounting folder as `YY.MM.DD Check {{NUM}}. FA. {{PAYEE}}. {{CLIENT}} - {{AMOUNT}}` (client: `YY.MM.DD Check {{NUM}}. Client Disbursement. {{CLIENT}} - {{AMOUNT}}`).
 - **Envelope:** firm envelope; fold the whole check and stub with the payoff or approved reduction; the check shows in the window.
 - **Mail:** save the tracking number to the payee's folder. **ACH:** an executed ACH banking information letter, then the executed ACH transfer confirmation letter. **Wire:** save the wire details and confirmation to the payee's folder; confirm wire instructions by phone with a known contact before sending [UNVERIFIED: firm's call-back rule]. ACH routing numbers and wire (ABA) routing numbers differ; use the one for the method.
 - **Fill the Final Distribution Spreadsheet** in its `MTD-` copy (Entity | Type | Apprvd Date | $ Amount | $ Refund | Paid Date | Payment Method | Payment Details | Tracking | Notes) on the Global, Client and Ref Attorney sheets.

@@ -2,13 +2,13 @@
 name: ef-dwq-subpoenas
 description: Use when a DWQ notice of intent, vendor waiver, subpoena or certificate/notice of delivery arrives in an EF PLLC matter, or the firm must issue a DWQ to a provider or a witness subpoena.
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   updated: "2026-12-18"
 ---
 
 # DWQs and Subpoenas
 
-> Changelog: 2026-12-18 v0.2.0 - Subpoena Index, Discovery Index and Chronology rows go in the main workbook's `MTD-` copy, and Med Chron entries go to ef-medical-chronology; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; the review memo, limit email, records request and witness subpoena templates give their `MTD-` file names; a received NOI or COD keeps the firm's name.
+> Changelog: 2026-12-18 v0.3.0 - The attorney signs the motion to quash and its certificates, never the proposed order: counsel approves the order for submission and its signature line stays blank for the judge; a person files and serves them only after the attorney approves them.
 
 ## What this does
 
@@ -38,7 +38,7 @@ Never assume a service date, a deposition date or an order number. Put anything 
 3. Calendar, the same day: objections to the direct questions and our cross-questions due 10 days after service (TRCP 200.3(b)), entered as the SOP's "deadline to quash" unless the attorney sets another; and the deposition date in the notice (at least 20 days after service, TRCP 200.1(a)), the outer limit for a motion for protection (TRCP 176.6(e), 192.6(a)). Add 3 days if served by mail (TRCP 21a); compute under TRCP 4.
 4. Review the request to limit or quash with `references/playbook.md` section 3 (target, time period, record types, privacy, duplication, discovery period, form). Write the review in `templates/defense-dwq.md`.
 5. **Limit**: once the attorney approves it, email defense counsel and the vendor (`templates/defense-dwq.md`, limit email): we object, the vendor holds until counsel confer or the court rules, here is the limit we will accept. Save the email in the DWQ folder and the main correspondence folder. If counsel agree, confirm the terms in writing and let the DWQ go forward as limited.
-6. **Quash**: draft the motion to quash and for protection, certificate of conference and proposed order (`templates/motion-to-quash.md`); once the attorney approves and signs it, file and serve it on all parties and the vendor before compliance; set it for hearing.
+6. **Quash**: draft the motion to quash and for protection, certificate of conference and proposed order (`templates/motion-to-quash.md`); once the attorney approves all three and signs the motion and its certificates, a person files and serves them on all parties and the vendor before compliance, and sets the motion for hearing. Counsel approves the proposed order for submission only; its signature line is the judge's and stays blank.
 7. Add the Subpoena Index row in the main workbook's `MTD-` copy (`templates/subpoena-index.md`).
 
 **B. Certificate or notice of delivery arrives (executed DWQ)**
@@ -76,7 +76,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 Fill the template for the task: `templates/defense-dwq.md` (review memo, limit email, records request), `templates/motion-to-quash.md`, `templates/firm-dwq.md`, `templates/witness-subpoena.md`, and always `templates/subpoena-index.md`. Each starts with:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.2.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.3.0`
 
 ## Verify before you hand it over
 
@@ -84,6 +84,7 @@ Fill the template for the task: `templates/defense-dwq.md` (review memo, limit e
 - The target, record type and order number match the NOI or COD exactly.
 - Every limit or quash ground ties to a page of the NOI and a rule or case in `references/authorities.md`, or is marked `[UNVERIFIED]`.
 - The motion carries a certificate of conference and a proposed order; nothing is filed or sent without the attorney's approval.
+- The proposed order's signature line is blank, for the judge; the attorney's signature is on the motion and its certificates, not the order.
 - The Subpoena Index row is complete.
 - Nothing from another matter, and no other party's records quoted beyond what the task needs.
 

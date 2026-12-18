@@ -21,7 +21,7 @@ Across the defendants' response sets the firm received, the recurring problems a
 2. Written Discovery Review sheet, every request, coded (`review-codes.md`), Hot rows marked.
 3. Deficiency letter, then a call. Record each attempt.
 4. Narrow by agreement; put agreements in writing (Rule 11; Rule 191.1 lets parties modify discovery procedures by Rule 11 agreement).
-5. Motion, PO, NOH/NOS; e-file; calendar.
+5. Motion, PO, NOH/NOS; the attorney approves all three and signs the motion and notice; a person e-files; calendar.
 6. Ruling; compliance date; review the new production; Rule 215.2 if the order is ignored.
 
 Required disclosures follow the same path, faster: they were due 30 days after the first answer or general appearance, or, for a party first served or joined after that, 30 days after it was served or joined (Rule 194.2(a)), allow no objection (Rule 194.5), and are not excused because the defendant has not finished investigating or says the client's disclosures are deficient (comment to the 2021 change to Rule 194). The firm's "Motion to Compel TRCP 194 Required Disclosures" (11 matters) follows this order: the rule's text; "The Court Should Compel Defendants to Comply with Mandatory Discovery Obligations"; the due date and the emails exchanged; the comment; the request for fees; "The Court should grant Plaintiff's motion."
@@ -103,7 +103,7 @@ Matilda's drafting path (LEE-6135) drafts the four sections background, argument
 
 ## 10. Filing (Pleadings SOP)
 
-1. E-file with the court (the motion, PO and NOH/NOS).
+1. Once the attorney approves the motion, PO and NOH/NOS, and signs the motion and the notice, a person e-files all three with the court. The PO goes in unsigned: its signature line is the judge's.
 2. Save the e-filing of the motion, the proposed order and the notice to `0 - E-File & E-Service`.
 3. Calendar what was filed: the setting, the response deadline, the compliance date.
 4. Calendar a follow-up.

@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.2.0
+DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.3.0
 
 # Med Chron cover note: {{LAST}}, {{FIRST}}
 

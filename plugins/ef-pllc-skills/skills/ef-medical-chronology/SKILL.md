@@ -2,13 +2,13 @@
 name: ef-medical-chronology
 description: Use when asked to build or update a client's Med Chron (medical chronology) from medical, billing and radiology records, e.g. "start the med chron" or "add the new PT records to the chronology".
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   updated: "2026-12-18"
 ---
 
 # Medical chronology (Med Chron)
 
-> Changelog: 2026-12-18 v0.2.0 - Drafts go in an `MTD-` copy beside the firm's Med Chron (an update keeps its exact name and layout); only charged dates on bills matched to the client by name and date of birth become dates of service, and every exclusion is listed; an `MTD-` file is never a source; every file it creates starts with `MTD-`, which only a person removes; an update finds the incident row and label cell by fill and header, not F23 or K1; verification checks the incident row by its fill, text and date, wherever pre-incident rows put it.
+> Changelog: 2026-12-18 v0.3.0 - The mechanism of injury matters because the defense will compare the client's testimony with it, not because the client must testify consistently with it; a difference goes to the attorney, and the client testifies to what they remember; symptom matching is the attorney's test of the records, not a rule for the client's testimony.
 
 ## What this does
 
@@ -68,7 +68,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 Fill `templates/med-chron.md` (the workbook, cell by cell, as `references/layout.md` fixes it) and `templates/cover-note.md` (what was reviewed, what is missing, the Issues found). The cover note's header reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.2.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.3.0`
 
 The workbook itself carries the same label in the title row's cell above the Notes column (K1 in the current template), which the attorney deletes on approval. If the copied layout has no free cell there, the label goes in the cover note only, and the note says so.
 

@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.2.0
+DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.3.0
 
 # Client Settlement Packet - {{CLIENT}}
 

@@ -2,13 +2,13 @@
 name: ef-discovery-requests
 description: Use when drafting the firm's written discovery to a defendant in a Texas injury case (interrogatories, requests for production, requests for admission), or logging the responses.
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   updated: "2026-12-18"
 ---
 
 # Written discovery to defendants
 
-> Changelog: 2026-12-18 v0.2.0 - Discovery Index and review rows go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; Written Discovery Review rows quote the served text word for word, as ef-motion-to-compel needs; In re CSX and Marino v. King carry `[UNVERIFIED]`, and Marino's bad-faith exception is stated.
+> Changelog: 2026-12-18 v0.3.0 - A Rule 193.3(b) request to identify withheld material is drafted for the attorney and served by a person only after the attorney approves it, like the original set; the Playbook states that nothing goes out until the attorney approves it, and that Claude never signs.
 
 ## What this does
 
@@ -39,8 +39,8 @@ Never assume a date, a name or a level. Put anything unconfirmed under Open item
 5. **Tailor every request** to this case: the vehicle and trailer, the date, the time windows in the bank, the defendant's role. Delete what does not fit (a non-commercial driver gets no hours-of-service or qualification-file requests).
 6. **Fix the known errors** in the firm's bank (`references/playbook.md`, section 7), including the removed federal rule the old set still cites.
 7. **Verify** (below) and list the Open items.
-8. **After attorney approval**: serve on all parties of record by e-service or email (TRCP 191.5, 21a); do not file (191.4); save the served set and proof of service to the Discovery folder; add the Discovery Index row; calendar the response date. Use `templates/tracking-and-review.md`.
-9. **When responses arrive**, build the Written Discovery Review block for that party and response (the served request, objections and response word for word in their columns, summaries only in Notes/Analysis), flag objections to compel or strike, deemed admissions and withheld material, and send the list to the attorney.
+8. **After the attorney approves and signs the set**, a person serves it on all parties of record by e-service or email (TRCP 191.5, 21a); do not file (191.4); save the served set and proof of service to the Discovery folder; add the Discovery Index row; calendar the response date. Use `templates/tracking-and-review.md`.
+9. **When responses arrive**, build the Written Discovery Review block for that party and response (the served request, objections and response word for word in their columns, summaries only in Notes/Analysis), flag objections to compel or strike, deemed admissions and withheld material, and send the list to the attorney. For withheld material, draft the written request to identify it (193.3(b)); a person serves it only after the attorney approves it.
 
 ## Playbook
 
@@ -56,12 +56,13 @@ The full rules are in `references/playbook.md`; the instruction and definition b
 - **Track every set.** Discovery Index row on service; response due 30 days after service (plus 3 days if served by mail); Written Discovery Review on receipt.
 - **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
+- **Nothing goes out until the attorney approves it.** You draft; a person sends, serves or files only after the attorney approves. You never sign: the attorney or the firm's authorized signer signs for the firm, and the client or custodian signs their own part.
 
 ## Output
 
 Fill `templates/discovery-set.md` for each defendant and `templates/tracking-and-review.md` for the log and review. The first line reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.2.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.3.0`
 
 ## Verify before you hand it over
 

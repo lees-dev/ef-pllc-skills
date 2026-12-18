@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-client-deposition-prep v0.2.0
+DRAFT - FOR ATTORNEY REVIEW - ef-client-deposition-prep v0.3.0
 ATTORNEY WORK PRODUCT - PREPARED IN ANTICIPATION OF LITIGATION
 
 # Deposition prep meeting: {{CLIENT_NAME}}
@@ -70,5 +70,5 @@ Arrival time and place or the video link (test call on {{TEST_CALL_DATE}}), ID, 
 Open items for attorney review
 - {{QUASH_OR_LIMIT_DECISION}}
 - {{SDT_DOCUMENTS_OUTSTANDING}}
-- {{CONTRADICTIONS_WITH_DISCOVERY_ANSWERS}}
+- {{DIFFERENCES_FROM_DISCOVERY_ANSWERS_AND_STATEMENTS: correct or supplement?}}
 - {{FACTS_WITHOUT_A_SOURCE}}

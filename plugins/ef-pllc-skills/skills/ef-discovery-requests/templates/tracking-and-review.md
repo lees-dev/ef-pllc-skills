@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.2.0
+DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.3.0
 Discovery tracking and review: {{CLIENT}} | prepared {{YY.MM.DD}}
 File name: `MTD-YY.MM.DD Memo; Discovery Tracking and Review - {{DEF}}`. The index and review rows go in the main workbook's `MTD-` copy.
 
@@ -42,7 +42,7 @@ Rules for the sheet:
 - One row per request, numbered as served (ROG, RFP, RFA). Request, Objections and Response/Production hold the served text word for word, never paraphrased; summaries and analysis go in Notes/Analysis. ef-motion-to-compel fills the same sheet the same way.
 - Every fact in Response/Production cites its source: response page or Bates number.
 - "Hot" is Y only with a reason (an admission of course and scope, a prior accident, a log violation, video that existed and is gone).
-- When material was withheld, serve the written request to identify it (answer due in 15 days, 193.3(b)) and calendar it.
+- When material was withheld, draft the written request to identify it (answer due in 15 days, 193.3(b)) for the attorney. A person serves it only after the attorney approves it; then calendar the answer date.
 - Copy hot items to the Production Index (`Photo | Description | Date (of document) | Type | Bates Beginning | Bates End | Notes/Analysis | Hot (Y/N) Reason | Redaction Log | Admissible (Y/N/Analysis) | 18.001Filed (Y/N)`) or the Defense Arguments sheet as fits.
 
 ## 3. Get to zero

@@ -1,6 +1,6 @@
 # Authorities
 
-Checked 2026-12-04. Texas statutes were read on the Legislature's statute server (tcss.legis.texas.gov), which serves the official site statutes.capitol.texas.gov; the URL given is the official site's address for the chapter. Federal regulations were read on eCFR. Re-check before relying on any of them in a filing or a dispute with a provider (ef-citation-check).
+Checked 2026-12-04, unless a row gives a later date. Texas statutes were read on the Legislature's statute server (tcss.legis.texas.gov), which serves the official site statutes.capitol.texas.gov; the URL given is the official site's address for the chapter. Federal regulations were read on eCFR. Re-check before relying on any of them in a filing or a dispute with a provider (ef-citation-check).
 
 ## Verified
 
@@ -13,6 +13,7 @@ Checked 2026-12-04. Texas statutes were read on the Legislature's statute server
 | Tex. Occ. Code § 159.006 | same | A physician must furnish the requested records within 15 business days after receiving the written consent. |
 | Tex. Occ. Code § 159.008 | same | Physicians may charge a reasonable copying fee set by Texas Medical Board rule. |
 | Tex. Health & Safety Code § 181.154 | https://statutes.capitol.texas.gov/Docs/HS/htm/HS.181.htm | A covered entity may not disclose protected health information electronically without a separate authorization for each disclosure, outside listed exceptions. |
+| Tex. Civ. Prac. & Rem. Code § 18.001(d), (d-1), (d-2) | https://statutes.capitol.texas.gov/Docs/CP/htm/CP.18.htm (checked 2026-12-18) | Serve the affidavit on each other party by the earlier of 90 days after the defendant files an answer or the offering party's expert designation deadline ((d)); for a provider first seen after the answer, by the designation deadline ((d-1)). When serving, file a notice of service with the clerk; except as the Texas Rules of Evidence provide, the affidavit need not be filed before trial ((d-2)). Deadlines, forms and counteraffidavits: ef-18001-affidavits. |
 | Tex. R. Civ. P. 194.2(b)(10), (11) | https://www.txcourts.gov/media/1462349/texas-rules-of-civil-procedure.pdf | In an injury suit, initial disclosures include the medical records and bills reasonably related to the injuries (or an authorization), and the records the other side obtained by our authorization. |
 | Tex. R. Civ. P. 193.5 | same | Supplement responses reasonably promptly; less than 30 days before trial is presumed not prompt. |
 | Tex. R. Civ. P. 200.1 | same | A deposition on written questions needs a notice of intent served on the witness and all parties at least 20 days before it is taken. |

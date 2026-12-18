@@ -5,7 +5,7 @@ How the firm orders and tracks medical, billing and radiology records, from its 
 ## When records are ordered (Case Checklist)
 
 - **Pre-litigation:** have the client complete the authorizations (HIPAA (EF), Consent to Investigate (EF), Employment Records (EF), Tax Authorization (EF), Social Security Authorization (EF), and the defendant's HIPAA where one is requested); break the case, including the Medical Provider List (MPL); send the welcome letter with the questionnaire and authorizations; order medical and billing records from the providers. The demand goes out only after reports and records are received.
-- **Litigation:** order medical and billing records every 30 days while the client is still treating; file the 18.001 affidavits on time (ef-18001-affidavits).
+- **Litigation:** order medical and billing records every 30 days while the client is still treating. Serving the 18.001 affidavits and filing the notice belong to ef-18001-affidavits, not this skill: once the attorney approves the affidavits and signs the notice of service, a person serves the affidavits and their records on every party on time, and files only the signed notice of service with the clerk (CPRC 18.001(d), (d-1), (d-2)). The affidavits and records are filed only when another rule or a court order requires it, and then with sensitive data redacted (TRCP 21c).
 - **Trial preparation:** confirm every provider's medical and billing records were ordered and received.
 
 ## The provider list

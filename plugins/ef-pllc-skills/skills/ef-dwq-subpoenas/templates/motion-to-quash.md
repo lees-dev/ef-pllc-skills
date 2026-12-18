@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.2.0
+DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.3.0
 
 File name: `MTD-{{YY.MM.DD}} Plf Mtn to Quash & Objections to Def DWQ; {{TARGET}}`
 
@@ -50,6 +50,8 @@ I certify that on {{DATE}} a true and correct copy of this instrument was served
 ---
 
 # ORDER ON PLAINTIFF'S MOTION TO QUASH
+
+<!-- The attorney approves the order for submission and does not sign it; the signature line below is the judge's and stays blank. -->
 
 Having considered Plaintiff's Motion to Quash and for Protection from Defendant's Deposition on Written Questions to {{TARGET}}, any responses, and the arguments of counsel, the Court finds that the motion should be GRANTED.
 
