@@ -25,7 +25,7 @@ Property Damange: `{{AMOUNT}}` ({{source}}). Wage Loss/Business Interruption: `{
 
 `Total Economic Damages` (C35) `=SUM(B17, C27, C30, C33)`
 
-Roll-up (only with an offer or settlement from the attorney): Gross Settlement `{{AMOUNT}}`; Fees (`{{RATE}}`%) `=E37*{{RATE}}`; Referring Attorney `{{0 or AMOUNT, see check 3}}`; Case Expenses `=E52`; Child Support `=E21`; Loan `=E24`; Medical Bills `=SUM(D15,G15, J15,M15)` (see check 2); Client Share `=E37-E38-E41-E45-E39-E43-E44`.
+Roll-up (only with an offer or settlement from the attorney): Gross Settlement `{{AMOUNT}}`; Fees (`{{RATE}}`%) `=E37*{{RATE}}`; Referring Attorney `{{0 or AMOUNT, see check 3}}`; Case Expenses `=E52`; Child Support `=E21`; Loan `=E24`; Medical Bills `=SUM(D15,G15, J15,M15)` (see check 2); Client Share `=E37-E38-E41-E45-E39-E43-E44`. Keep these formulas. When `Medical Bills` adds a non-zero Patient Paid or an unprotected bill, mark it and `Client Share` not to be relied on until attorney review, and give the corrected figures in the review note.
 
 ## Review note
 
@@ -43,6 +43,8 @@ Cell references below are working aids (template addresses; in an update, the ce
 | Adjusted or written off (not recoverable) | {{AMOUNT}} | Notes column |
 | Payers' reimbursement claims (not damages) | {{AMOUNT}} | Notes column, claim letters |
 | Proposed medical payments (G15 + J15 + M15) | {{AMOUNT}} | |
+| Corrected Medical Bills (with a settlement figure only) | {{AMOUNT}} | Proposed Amounts of the bills the settlement pays (protected by a lien or letter of protection, or guaranteed by the firm in writing) and the payers' claim-based amounts; never Patient Paid; an unprotected bill only on the client's direction: {{document}} |
+| Corrected Client Share (with a settlement figure only) | {{AMOUNT}}{{; the sheet's Client Share AMOUNT is not to be relied on until attorney review}} | Gross - Fees - Referring Attorney (only if paid on top of the fee) - Case Expenses - Child Support - Loan - Corrected Medical Bills |
 | Total Economic Damages | {{AMOUNT}}{{; not to be relied on until attorney review, when Paid/Incurred is}} | C35 |
 
 Per provider: sources used, and whether the row reconciles (Original Price = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + adjustments and write-offs). Paid/Incurred is the § 41.0105 ceiling, not a finding that the amounts are recoverable.
@@ -55,6 +57,7 @@ Future medical (not in the template): {{basis and source, or "no life care plan 
 
 - Sheet totals marked not to be relied on until attorney review, the payments they leave out, and the reconciled Paid/Incurred: {{list or none}}
 - Bill lines left out because their sign was unclear: {{list}}
+- Unprotected bills left out of Corrected Medical Bills as the client's responsibility, and any client direction to pay one: {{list}}
 - Providers without an itemized bill or billing affidavit: {{list}}
 - Rows that do not reconcile, and by how much: {{list}}
 - Payers or lienholders without a final figure (Medicare final demand, Medicaid, plan): {{list}}

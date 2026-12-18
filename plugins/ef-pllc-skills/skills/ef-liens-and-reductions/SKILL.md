@@ -8,7 +8,7 @@ metadata:
 
 # Liens and subrogation: reduction requests and payoffs
 
-> Changelog: 2026-12-18 v0.2.0 - The Reduction Requests sheet is drafted in `MTD-0 - Reduction Rqst Efforts; <Last>` and Economic Damages figures go to ef-economic-damages; expense figures cite the invoices; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; the Chapter 140 letter attaches the expense invoices; payoff rows carry the payer's claim.
+> Changelog: 2026-12-18 v0.2.0 - The Reduction Requests sheet is drafted in `MTD-0 - Reduction Rqst Efforts; <Last>` and Economic Damages figures go to ef-economic-damages; expense figures cite the invoices; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; the Chapter 140 letter attaches the expense invoices; payoff rows carry the payer's claim; a hospital or EMS lien stays on its provider's row, and a payer payment on an EOB is a possible claim to confirm, not a claim.
 
 ## What this does
 

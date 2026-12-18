@@ -8,7 +8,7 @@ metadata:
 
 # Economic Damages spreadsheet
 
-> Changelog: 2026-12-18 v0.2.0 - Drafts go in an `MTD-` copy beside the firm's sheet (an update keeps its exact name and layout, cells found by label); bill lines are read by their printed sign and only charges set Original Price and Treatment Dates; payer columns hold payments and a payer's reimbursement claim sits in Notes (template check 5); an `MTD-` file is never a source; every file it creates starts with `MTD-`, which only a person removes; where an older sheet cannot hold every documented payment, the review note gives the reconciled Paid/Incurred and marks the sheet totals not to be relied on until attorney review; check 5 reduces M by L.
+> Changelog: 2026-12-18 v0.2.0 - Drafts go in an `MTD-` copy beside the firm's sheet (an update keeps its exact name and layout, cells found by label); bill lines are read by their printed sign and only charges set Original Price and Treatment Dates; payer columns hold payments and a payer's reimbursement claim sits in Notes (template check 5); an `MTD-` file is never a source; every file it creates starts with `MTD-`, which only a person removes; where an older sheet cannot hold every documented payment, whenever the sheet's Paid/Incurred formula leaves out a documented payment, the review note gives the reconciled Paid/Incurred and marks the sheet totals not to be relied on until attorney review; check 5 reduces M by L; a settlement roll-up always gets a corrected Medical Bills and Client Share that leave out Patient Paid and unprotected bills.
 
 ## What this does
 
@@ -37,7 +37,7 @@ Gather these. If one is missing, ask; if the figure cannot be stated without it,
 5. **Set the proposed reductions.** Amount Owed: 70% reduction unless the attorney sets another (Playbook). Insurance/Lien and Medicare/Medicaid: no reduction until there is a basis (statute, plan terms, procurement costs or an approved reduction). A payer's reimbursement claim is not the same figure as what it paid: record the claim in Notes with its letter, and base the proposed payment on the claim (template check 5).
 6. **Fill the other economic losses**: child support and loans (from payoff letters), property damage, wage loss or business interruption, miscellaneous.
 7. **Check the totals** (`Paid/Incurred`, `Total Economic Damages`, each found by its label) by hand against the column sums. If the sheet's `Paid/Incurred` formula does not add every documented payment once (no column for it, or a total that leaves out a column holding it), compute the reconciled Paid/Incurred and mark the sheet totals (Playbook).
-8. **Roll up a settlement** only when the attorney gives a gross figure: fee at the contract rate, referring attorney share, case expenses, child support, loans, medical bills, client share.
+8. **Roll up a settlement** only when the attorney gives a gross figure: fee at the contract rate, referring attorney share, case expenses, child support, loans, medical bills, client share. Medical bills are only what the settlement will pay: never Patient Paid, and never an unprotected bill (one with no lien, letter of protection or written guarantee by the firm) unless the client directs the firm to pay it. The template's `Medical Bills` adds Patient Paid (template check 2); keep the formula, give the corrected Medical Bills and Client Share in the review note, and mark the sheet's `Medical Bills` and `Client Share` not to be relied on until the attorney reviews them whenever they differ.
 9. **Draft the disclosure paragraph** if asked (`templates/damages-disclosure.md`).
 10. **Hand over** with the review note (`templates/economic-damages.md`), including the template checks below.
 
@@ -75,6 +75,7 @@ The workbook carries the same label in row 1 above the Notes/EOB Varriance colum
 - A new sheet's layout matches `references/layout.md`; an updated one keeps the firm file's name, columns and layout.
 - Totals recomputed by hand match the sheet's SUM cells, found by their labels; no provider row sits outside a SUM range. Where the sheet's Paid/Incurred leaves out a documented payment, the review note gives the reconciled figure and marks both sheet totals not to be relied on until the attorney reviews them.
 - Reduction percentages match the Proposed Amount formulas (the template hard-codes 30%).
+- With a settlement figure, the review note's corrected Client Share deducts each obligation the settlement pays once: no Patient Paid, and no unprotected bill the client has not directed the firm to pay. Where the sheet's `Client Share` differs, it is marked not to be relied on.
 - The fee label and formula match the contract; the referring attorney's share is not deducted twice.
 - Child support, loans and liens come from current payoff letters, dated.
 - Nothing from another matter.
