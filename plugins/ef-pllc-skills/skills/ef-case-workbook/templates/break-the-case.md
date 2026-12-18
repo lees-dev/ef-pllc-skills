@@ -5,14 +5,16 @@ DRAFT - FOR ATTORNEY REVIEW - ef-case-workbook v0.2.0
 File name of this report: `MTD-YY.MM.DD Break the Case; {{LAST}}, {{FIRST}}`
 
 - Workbook: `MTD-0 - {{LAST}}, {{FIRST}}` (draft copy; new, from the blank template `0 - Client, Name`). The draft label is in this report only: the template has no notes cell for it.
-- Source file: {{referring attorney's file / sign-up documents}}, broken into {{N}} documents on {{YY.MM.DD}}
+- Source file: {{referring attorney's file / sign-up documents}}; proposed break into {{N}} documents; staff {{made or approved the broken, Bates-labelled documents on YY.MM.DD / have not yet}}
 - Prepared by: {{agent or staff initials}}  |  For: {{attorney}}
 
-## 1. Documents broken and named
+## 1. Proposed break and Bates map
 
-| # | Firm file name (`YY.MM.DD Type; Detail`) | Folder | Pages | Bates (if labelled) |
-|---|---|---|---|---|
-| 1 | {{YY.MM.DD Type; Detail}} | {{folder}} | {{n}} | {{Bates range or "not yet labelled"}} |
+A proposal for staff: they make or approve the broken, Bates-labelled firm documents. Any file split out here is an `MTD-` working copy and is never cited. Until staff have made the firm document, the rows below cite the combined original by its own page numbers (and Bates where printed).
+
+| # | Combined original (firm file name) | Pages in original | Proposed firm file name (`YY.MM.DD Type; Detail`) | Folder | Bates (printed, or proposed) | Staff break | `MTD-` working copy |
+|---|---|---|---|---|---|---|---|
+| 1 | {{combined original}} | {{pp. a-b}} | {{YY.MM.DD Type; Detail}} | {{folder}} | {{Bates range, "proposed", or "not yet labelled"}} | {{made or approved YY.MM.DD / pending}} | {{MTD- file name or none}} |
 
 ## 2. Witness Index
 
@@ -71,7 +73,7 @@ File name of this report: `MTD-YY.MM.DD Break the Case; {{LAST}}, {{FIRST}}`
 
 ## Open items for attorney review
 
-- Documents not yet Bates-labelled or not yet broken: {{list}}
+- Break and Bates-label <file> (each combined original staff have not yet broken and labelled; cited meanwhile by its own pages): {{list}}
 - Facts with no source (kept out of the workbook): {{list}}
 - Hot and Admissible proposals to confirm: {{list}}
 - Suggested Photo images and their sources: {{list}}

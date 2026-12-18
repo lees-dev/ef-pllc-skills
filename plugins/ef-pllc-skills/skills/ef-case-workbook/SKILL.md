@@ -8,7 +8,7 @@ metadata:
 
 # The main case workbook ("0 - Last, First")
 
-> Changelog: 2026-12-18 v0.2.0 - Rows go in an `MTD-` copy beside the firm's main workbook, never into it, because the firm's workbook is its answer key; an update copies the firm's file under its exact name and layout, a new one starts from the blank template; the draft label stays in the report; an `MTD-` file is never a source; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes, the report included; the report quotes the copied workbook's own header rows.
+> Changelog: 2026-12-18 v0.2.0 - Rows go in an `MTD-` copy beside the firm's main workbook, never into it, because the firm's workbook is its answer key; an update copies the firm's file under its exact name and layout, a new one starts from the blank template; the draft label stays in the report; an `MTD-` file is never a source; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes, the report included; the report quotes the copied workbook's own header rows; Claude proposes the break and Bates map of a combined PDF and splits only `MTD-` working copies, staff make or approve the broken, Bates-labelled firm documents, and until then the combined original is indexed and cited by its own pages with "break and Bates-label <file>" under Open items.
 
 ## What this does
 
@@ -33,7 +33,7 @@ Never assume a date, a Bates number, a party's role or whether someone was depos
 ## Steps
 
 1. **Open the right workbook, and work in its copy.** One matter. For an update, copy the firm's current workbook to `MTD-` plus its exact file name; for a new file, copy the blank template to `MTD-0 - <Last>, <First>`. Work there. If that copy already exists, ask before replacing it. Keep every tab, its order, its title and its header row exactly as the file has them; a new workbook has the template's 24, spelled as the template spells them, typos included (`Wriiten Discovery Review`, `Affliation`, `Defintion`, `Refernce`, `18.001Filed (Y/N)`): the firm's tools find sheets and columns by those exact words. Never rename, reorder or delete a tab or a column. Add rows; do not add columns.
-2. **Break the file first, then index it** (General SOP). Rename and folder the documents (`ef-house-style`); break combined PDFs and productions into individual Bates-labelled documents; then enter them in the workbook. Index from the broken, Bates-labelled documents, never from a combined PDF.
+2. **Break the file first, then index it** (General SOP). Propose the break: for each combined PDF or production, the individual documents in it, each with its page range in the combined original, its firm file name and folder (`ef-house-style`) and its Bates range (the Bates map). Any file you split out is an `MTD-` working copy, never a firm document; staff make or approve the broken, Bates-labelled firm documents. Index from those once they exist. Until then, index and cite the combined original by its own page numbers (and Bates where printed), never an `MTD-` split, and list "break and Bates-label <file>" under Open items.
 3. **Fill the sheets the firm actually uses, in this order** (counts are matters with five or more filled rows, of 165): Witness Index (76), Production Index (43), Chronology (24), Glossary (20). Then, as the case moves toward mediation and trial: Rules/Principles/Themes, tab 14 (5), Concepts (5), Defense Arguments (4), Motion in Limine (2). The checklists (Investigation, Case Checklist, Client Evidence Checklist) are in every workbook; mark them as tasks are done. `references/playbook.md` has each sheet: what goes in, from which documents, when, and its conventions.
 4. **Leave the sheets the firm has not used as they are**, unless the attorney asks. In all 165 matters the main workbook's Pleadings Index, Discovery Index, Deposition Index, Subpoena Index, Written Discovery Review, Client Evidence Index, Credibility Issues, Jury Charge, Language of Case and Anchors hold nothing beyond the template's rows (one stray row on one Anchors sheet aside). If the attorney wants one filled (a motion to compel, trial preparation), fill it with that sheet's columns and conventions.
 5. **Write each row in the sheet's column order** (`references/sheets.md`). Dates as real, sortable dates (with a time when the source gives one, so same-day events sort). Bates in `Bates Beginning` and `Bates End`. The document by its firm file name or Bates range, plus page.
@@ -70,6 +70,7 @@ Your rows are in the draft copy, `MTD-` plus the firm's file name (`MTD-0 - <Las
 ## Verify before you hand it over
 
 - Every row cites its source (firm file name and page, or Bates range), never an `MTD-` file. Nothing from another matter.
+- A combined original that staff have not yet broken and Bates-labelled is cited by its own page numbers (and Bates where printed), and "break and Bates-label <file>" is under Open items.
 - The firm's `0 - <Last>, <First>` is unchanged; the work is in the `MTD-` copy.
 - A new workbook's tab titles, header rows and column order match `references/sheets.md` exactly; an updated one keeps the firm file's own, and the report quotes each header row as the `MTD-` copy spells it. No tab or column renamed, moved or added.
 - The report's file name starts with `MTD-`.
@@ -81,4 +82,4 @@ Your rows are in the draft copy, `MTD-` plus the firm's file name (`MTD-0 - <Las
 
 ## Open items for attorney review
 
-End every output with this list: documents not yet Bates-labelled or not yet broken; facts with no source; Hot and Admissible calls to confirm; suggested Photo images; people whose role, deposition or disclosure status is unknown; sheets the firm usually leaves empty that this matter may need; and deadlines seen in the documents, to hand to `ef-deadlines-dco`.
+End every output with this list: "break and Bates-label <file>" for each combined original staff have not yet broken and Bates-labelled; facts with no source; Hot and Admissible calls to confirm; suggested Photo images; people whose role, deposition or disclosure status is unknown; sheets the firm usually leaves empty that this matter may need; and deadlines seen in the documents, to hand to `ef-deadlines-dco`.
