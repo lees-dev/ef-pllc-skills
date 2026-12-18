@@ -24,7 +24,7 @@ The chronology is built so the attorney can move through voluminous records, see
 
 ## Building the grid (the SOP's mise en place)
 
-1. **Review the billing records for the dates of service.** The billed DOS list is the skeleton of the grid. Copy each DOS into its cell.
+1. **Review the billing records for the dates of service.** Keep a date only when the record matches the client by name and date of birth and the bill shows a charge on that date. A same-name record with a different or missing date of birth, a date with only credit, payment or adjustment lines, and a line whose sign is unclear go to Open items instead. The DOS list that passes both checks is the skeleton of the grid. Copy each DOS into its cell.
 2. **OCR the record** and save the OCR copy.
 3. **Copy the relevant sections** of the record for that DOS.
 4. **Format, don't edit.** Fit the copied text to the cell: move text around, use line breaks, underline to call out sections (CC, HPI and the like). Never change the words. The object is fidelity to the original record entry, pulled out so the lawyer and the firm can move through it and annotate it.

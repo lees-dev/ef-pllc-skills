@@ -51,6 +51,7 @@ Future medical (not in the template): {{basis and source, or "no life care plan 
 
 ### Open items for attorney review
 
+- Bill lines left out because their sign was unclear: {{list}}
 - Providers without an itemized bill or billing affidavit: {{list}}
 - Rows that do not reconcile, and by how much: {{list}}
 - Payers or lienholders without a final figure (Medicare final demand, Medicaid, plan): {{list}}

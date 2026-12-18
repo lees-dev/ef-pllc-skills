@@ -36,7 +36,7 @@ Never assume a date, provider, diagnosis or medication. A row whose source you c
 The firm's "mise en place" order (Med Chron SOP), with the General SOP's format rules:
 
 1. **Set up the workbook** in a draft copy beside the firm's Med Chron; never write in the firm's file. For an update, copy the firm's current Med Chron to `MTD-` plus its exact file name, and keep its layout as it is. For a new chronology, copy the blank template (never a filled chronology from another matter) to `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}`. If the `MTD-` copy already exists, ask before replacing it. Fill the title, Date of Injury, DOB and (masked) SSN, and write the date and mechanism of injury in the incident row's Treatment cell (F23).
-2. **Dates of service from the billing records.** Read each provider's itemized statement and list every date of service (DOS). One grid row per DOS per provider. If the record gives the time of a visit or procedure, put it in the DOS cell (`mm-dd-yy h:mm AM/PM`) so same-day entries sort exactly.
+2. **Dates of service from the billing records.** Read each provider's itemized statement and list each date of service (DOS) that passes both checks (Playbook): the record matches the client by name and date of birth, and the bill shows a charge on that date. List every date or record that fails either check under Open items. One grid row per DOS per provider. If the record gives the time of a visit or procedure, put it in the DOS cell (`mm-dd-yy h:mm AM/PM`) so same-day entries sort exactly.
 3. **OCR and locate.** OCR each record (keep the OCR copy) and find the note for each DOS.
 4. **Copy with fidelity.** Copy the relevant sections of the note into `Treatment | Treatment Notes`: the visit type and treatment first, then the note text. Do not change a word. Only reformat (line breaks, spacing) so the entry sits in the cell, and underline the section labels (CC, HPI, ROS, Exam, Assessment, Impression, Plan) to call them out. End the cell with its source line (`templates/med-chron.md`).
 5. **Fill the row.** Healthcare Facility, Treating Provider(s), Referring Provider(s), DX (the visit's diagnoses as written, with ICD codes), Symptomology (the symptoms, pain ratings and limits the client reported that day, in the record's words), RX, CF (Compare) and Notes. Photo only when there is an image of that visit or injury.
@@ -52,7 +52,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 - **Exact layout.** Never add, remove, rename, merge or reorder a column or header row. The template's own spellings stay as they are. Updating an older workbook, keep its older layout.
 - **Fidelity.** The Treatment column holds the record's words, not a summary. Reformat only. The point is to move through the record fast without losing what it says.
-- **Billing sets the DOS list.** Every billed date of service gets a row. A billed DOS with no note is a missing record; a note with no bill is flagged. Both go to Open items.
+- **Billing sets the DOS list.** Every charged date of service on the client's own bills gets a row. A billed DOS with no note is a missing record; a note with no bill is flagged. Both go to Open items.
 - **Charges set dates of service, credits do not.** A line printed with a minus before or after the amount (`-150.00`, `150.00-`), in parentheses or marked `CR`, or labelled as a payment, adjustment or write-off, is not a charge. A date that has only such lines is not a date of service. If you cannot tell whether a line is a charge, list it under Open items.
 - **The client's records only.** Match every record to the client by name and date of birth. A record for someone with the same name and a different or missing date of birth stays out of the grid until the attorney confirms it; list it under Open items.
 - **Never write in the firm's files.** Work in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - Med Chron; <Last>, <First>`); if that copy exists, ask before replacing it. Never cite an `MTD-` file.
@@ -74,7 +74,8 @@ The workbook itself carries the same label in the title row's cell above the Not
 ## Verify before you hand it over
 
 - A new Med Chron's layout matches `references/layout.md`: sheet name, title row, header labels in rows 2 to 17, grid header in row 21 with the 11 columns in order, incident row 23, fonts, fills and widths. An updated one keeps the firm file's name, columns and layout; only rows were added.
-- Every billed DOS has a row; every row has a DOS, a facility and a source line (document and page or Bates number).
+- Every charged DOS on a bill matched to the client by name and date of birth has a row; every row has a DOS, a facility and a source line (document and page or Bates number).
+- Every record kept out for a different or missing date of birth, and every date with only credit, payment or adjustment lines, is listed in Open items. A same-name record is in the grid only with the attorney's confirmation, recorded in the cover note with its date.
 - No row comes from a credit, payment or adjustment line alone, and no source line names an `MTD-` file.
 - The firm's own Med Chron is unchanged; the work is in the `MTD-` copy.
 - Dates ascend; same-day rows are ordered by time when known.
@@ -85,4 +86,4 @@ The workbook itself carries the same label in the title row's cell above the Not
 
 ## Open items for attorney review
 
-End every Med Chron cover note with this list: records missing for billed dates, notes with no bill, providers not yet complete (with the date the records run through), facts the records state differently (dates of injury, mechanism, history), Issues that need a decision, rows without a page or Bates cite, and whether the chronology may go to an expert.
+End every Med Chron cover note with this list: records kept out of the grid (same name with a different or missing date of birth; dates with only credit, payment or adjustment lines; lines whose sign is unclear), records missing for billed dates, notes with no bill, providers not yet complete (with the date the records run through), facts the records state differently (dates of injury, mechanism, history), Issues that need a decision, rows without a page or Bates cite, and whether the chronology may go to an expert.

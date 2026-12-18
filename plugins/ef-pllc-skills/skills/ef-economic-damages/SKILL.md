@@ -31,7 +31,7 @@ Gather these. If one is missing, ask; if the figure cannot be stated without it,
 ## Steps
 
 1. **Work in a draft copy** beside the firm's sheet; never write in the firm's file. For an update, copy the firm's current sheet to `MTD-` plus its exact file name and keep its layout, labels and formulas as they are. For a new one, copy the blank template (never another client's sheet) to `MTD-0 - Economic Damages Spreadsheet. {{CLIENT}}`, set the title `Economic Damages - {{LAST}}, {{FIRST}}`, and keep every column, label and formula where the template puts it (`references/layout.md`). If the `MTD-` copy already exists, ask before replacing it.
-2. **One row per provider** (HCP), with Treatment Dates as first and last date of service. Add rows inside the provider block so every total's range still covers them.
+2. **One row per provider** (HCP), with Treatment Dates as the first and last date of service that carries a charge; a date with only credit, payment or adjustment lines does not count. Add rows inside the provider block so every total's range still covers them.
 3. **Fill the money columns from the provider's own figures**: Original Price (total charged), Patient Paid (paid by the client or on the client's behalf), Amount Owed (outstanding balance the provider may still collect after adjustments), Insurance/Lien (paid by a health insurer or plan), Medicare/Medicaid (paid by either). Each figure cites its document and page.
 4. **Reconcile.** Original Price must equal Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + amounts written off. Any difference, and every write-off, goes in Notes/EOB Varriance with its source.
 5. **Set the proposed reductions.** Amount Owed: 70% reduction unless the attorney sets another (Playbook). Insurance/Lien and Medicare/Medicaid: no reduction until there is a basis (statute, plan terms, procurement costs or an approved reduction).
@@ -66,7 +66,7 @@ The workbook carries the same label in row 1 above the Notes/EOB Varriance colum
 ## Verify before you hand it over
 
 - Every provider row cites its sources; every non-zero cell traces to a document and page, never to an `MTD-` file.
-- Original Price adds charges only: no credit, payment or adjustment line is counted as a charge.
+- Original Price adds charges only, and Treatment Dates run from the first to the last charged date: no credit, payment or adjustment line is counted as a charge or sets a date.
 - The firm's own sheet is unchanged; the work is in the `MTD-` copy.
 - For each row: Original Price = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + write-offs (difference explained in Notes/EOB Varriance).
 - A new sheet's layout matches `references/layout.md`; an updated one keeps the firm file's name, columns and layout.
@@ -78,4 +78,4 @@ The workbook carries the same label in row 1 above the Notes/EOB Varriance colum
 
 ## Open items for attorney review
 
-End every review note with: providers without an itemized bill or affidavit, unreconciled differences, liens and payers without a final figure, reductions not yet approved, the fee rate and referral share to confirm, the template checks that applied, wage and property figures still estimates or undocumented, and citations still `[UNVERIFIED]`.
+End every review note with: bill lines left out because their sign was unclear, providers without an itemized bill or affidavit, unreconciled differences, liens and payers without a final figure, reductions not yet approved, the fee rate and referral share to confirm, the template checks that applied, wage and property figures still estimates or undocumented, and citations still `[UNVERIFIED]`.

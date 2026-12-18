@@ -32,6 +32,8 @@ Gap threshold used: `{{30 days unless the attorney set another}}`.
 
 ## Open items for attorney review
 
+- Kept out of the grid: same-name records with a different or missing date of birth: {{list}}; dates with only credit, payment or adjustment lines, or an unclear sign: {{list}}
+- Same-name records the attorney confirmed, and when: {{list or none}}
 - Billed dates of service with no record yet: {{list}}
 - Records with no matching bill: {{list}}
 - Providers not complete, and the date their records run through: {{list}}
