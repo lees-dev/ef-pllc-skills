@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.2.0
 
 Letters to Medicare's recovery contractor and to Texas Medicaid. Confirm current addresses and portal steps before sending ([UNVERIFIED] in `references/authorities.md`). Enclose the power of attorney and the client's signed authorization each time.
 
@@ -6,7 +6,7 @@ Letters to Medicare's recovery contractor and to Texas Medicaid. Confirm current
 
 ## 1. Request for payment summary and total lien (Medicare or Medicaid)
 
-File name: `YY.MM.DD Ltr to {{AGENCY}}; {{CLIENT}} - Payment Summary Request`
+File name: `MTD-YY.MM.DD Ltr to {{AGENCY}}; {{CLIENT}} - Payment Summary Request`
 
 {{FIRM_LETTERHEAD}}
 
@@ -35,7 +35,7 @@ Enclosures: Power of Attorney; {{Medicare Authorization / Medicaid consent to re
 
 ## 2. Dispute of unrelated claims
 
-File name: `YY.MM.DD Ltr to {{AGENCY}}; {{CLIENT}} - Dispute of Claims`
+File name: `MTD-YY.MM.DD Ltr to {{AGENCY}}; {{CLIENT}} - Dispute of Claims`
 
 Re: Dispute of Claims | {{CLIENT_NAME}} | {{ID}} | Date of Incident: {{DOI}} | Case ID: {{CASE_ID}}
 
@@ -51,7 +51,7 @@ After removing these charges, please issue an updated summary. (Medicare: one di
 
 ## 3. Settlement information and request for final demand
 
-File name: `YY.MM.DD Ltr to {{AGENCY}}; {{CLIENT}} - Settlement Information`
+File name: `MTD-YY.MM.DD Ltr to {{AGENCY}}; {{CLIENT}} - Settlement Information`
 
 Medicare deadlines (42 U.S.C. 1395y(b)(2)(B)(vii)(III); 42 CFR 411.39(c)(1)(vii)-(viii)): if the final conditional payment amount is being taken from the portal, it must be planned before the settlement: with every dispute already resolved, download or request the time-stamped summary no more than 3 business days before the settlement date, and settle inside that window. After settlement, submit this settlement information through the portal within 30 days of securing the settlement, or the portal's final conditional payment amount is void. Expected settlement date {{SETTLEMENT_DATE}}; summary downloaded {{DATE}} ({{N}} business days before); 30-day date {{DATE}}.
 

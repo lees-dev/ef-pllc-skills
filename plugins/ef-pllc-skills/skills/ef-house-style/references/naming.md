@@ -42,6 +42,12 @@ The firm's own workbooks lead with `0 - ` (or `--`) so they sort first in the fo
 - `00 - Case Expenses & Invoices`
 - `0 - Pretrial Outline; <Plaintiff> v. <Defendant>`, `0 - Trial Outline; <Plaintiff> v. <Defendant>`
 
+A draft that Matilda or Claude makes of one of these workbooks is a new file beside it, named `MTD-` followed by the firm's file name exactly (`MTD-0 - Med Chron; <Last>, <First>`), even when that name departs from the patterns above; a new workbook's draft uses the pattern. It never replaces the firm's file, and it is never cited as a source.
+
+## Claude's drafts
+
+Every file Claude creates in the firm's folders starts with `MTD-`, followed by the name it would otherwise have under this page: `MTD-YY.MM.DD Plf's Original Petition`, `MTD-YY.MM.DD Ltr to Client; Mediation`, `MTD-0 - <Last>, <First>`. That covers a workbook copy, an updated document (`MTD-` plus the firm's exact file name) and every new draft: petition, demand, discovery set, letter, memo. A person removes the prefix when they approve, file or send the file; Claude never removes it. Matilda reads every file in the firm's folders as evidence unless its name starts with `MTD-`, so an unprefixed draft would later be read as the firm's own work.
+
 ## Abbreviations inside names
 
 `w` (with), `w.o` (without), `re` (regarding), `apprvd` (approved), `FS` (file stamp: never written into a name, because only file-stamped pleadings are kept in the main Pleadings folder), `v.` (version, in drafts).

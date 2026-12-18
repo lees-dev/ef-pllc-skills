@@ -1,8 +1,8 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.2.0
 
 # Plaintiff's DWQ to {{PROVIDER}} - {{M / B / R / P}} records
 
-One DWQ per provider per record type. File name of our notice: `{{YY.MM.DD}} NOI. {{PROVIDER}} ({{M / B / R}}). (Order {{ORDER_NO}})`.
+One DWQ per provider per record type. File name of our notice: `MTD-{{YY.MM.DD}} NOI. {{PROVIDER}} ({{M / B / R}}). (Order {{ORDER_NO}})`.
 
 ## Checklist before it goes to the vendor
 
@@ -46,8 +46,8 @@ One DWQ per provider per record type. File name of our notice: `{{YY.MM.DD}} NOI
 
 ## After delivery
 
-- Save the COD or NOD as `{{YY.MM.DD}} COD. {{PROVIDER}} ({{M / B / R}}). (Order {{ORDER_NO}})`; update the Subpoena Index.
-- Index in the Med Chron and Chronology; send to experts who need it.
+- Save the received COD or NOD as `{{YY.MM.DD}} COD. {{PROVIDER}} ({{M / B / R}}). (Order {{ORDER_NO}})`; update the Subpoena Index.
+- Index in the Chronology of the main workbook's `MTD-` copy; hand the records to `ef-medical-chronology` for the Med Chron's `MTD-` copy; send to experts who need it.
 - Produce to any party who asks, at its expense (TRCP 205.3(e)); supplement disclosures (TRCP 193.5).
 
 ## Open items for attorney review

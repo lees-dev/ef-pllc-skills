@@ -14,7 +14,7 @@ An 18.001 affidavit is sufficient evidence of reasonableness and necessity unles
 
 ## How the firm gets them signed
 
-- **With the first records request.** Every records request goes out with the HIPAA authorization and three unsigned affidavits (medical, billing, radiology) for the custodian to sign as the records are produced (ef-records-request). Requests are named `YY.MM.DD Records Request w Affidavit (M, B, R); {{PROVIDER}}`.
+- **With the first records request.** Every records request goes out with the HIPAA authorization and three unsigned affidavits (medical, billing, radiology) for the custodian to sign as the records are produced (ef-records-request). A request is named `YY.MM.DD Records Request w Affidavit (M, B, R); {{PROVIDER}}`, with `MTD-` in front while it is Claude's draft.
 - **Received records say whether an affidavit came with them.** The firm names received records `DOS {{FIRST}}-{{LAST}} M. {{PROVIDER}}. Aff ({{YY.MM.DD signed}}) ({{N}} pg)` and, for bills, `... B. {{PROVIDER}}. Aff ({{YY.MM.DD}}) ({{N}} pg). ${{AMOUNT}}`. Without one: `... No Aff.` Every `No Aff.` is an open task: re-send the form.
 - **Signed affidavits are saved** as `YY.MM.DD Medical Records Affidavit; {{PROVIDER}}`, `YY.MM.DD Billing Records Affidavit; {{PROVIDER}}`, `YY.MM.DD Radiology Records Affidavit; {{PROVIDER}}` in `M, B, & R Records`.
 - **A new or updated bill means a new billing affidavit.** Continuing treatment after the first affidavit needs a supplemental one before the 60-day supplement deadline.
@@ -25,7 +25,7 @@ An 18.001 affidavit is sufficient evidence of reasonableness and necessity unles
 2. Oath: taken before an officer authorized to administer oaths: notary signature, printed name, commission expiry and seal (18.001(c)(1)). An unsworn declaration under CPRC 132.001 must carry the statutory jurat; whether to rely on one for 18.001 is the attorney's call.
 3. Itemized statement of the services and charges attached and referred to (18.001(c)(3)); the page count filled in and matching what is attached.
 4. Patient name, dates of service covered, and provider name match the bill.
-5. Billing breakdown completed (the firm's form): (a) total charged; (b) paid by private insurer; (c) paid by Medicare/Medicaid; (d) paid by the client or on the client's behalf; (e) written off; (f) presently outstanding that the provider is entitled to collect; (g) total paid plus outstanding. (g) must equal (b)+(c)+(d)+(f), and (a) must equal (g)+(e).
+5. Billing breakdown completed (the firm's form): (a) total charged; (b) paid by private insurer; (c) paid by Medicare/Medicaid; (d) paid by the client or on the client's behalf, not counting the payments in (b) and (c); (e) written off; (f) presently outstanding that the provider is entitled to collect; (g) total paid plus outstanding. (g) must equal (b)+(c)+(d)+(f), and (a) must equal (g)+(e).
 6. The reasonableness and necessity sentence is intact and not altered.
 7. Any charge on the attached bill that is not recoverable (written off, adjusted) is not presented as a charge; references to non-recoverable charges are not admissible (18.002(b-2)). Redact or explain before service.
 8. Radiology: the number of images or media stated, and the trustworthiness sentence present.
@@ -37,7 +37,7 @@ A failed check means a fresh form to the custodian, not a correction by the firm
 - Serve each affidavit with its records on every party (e-service through the filing manager when the party's email is on file, TRCP 21a), by the deadline in `deadlines.md`.
 - File a notice of service with the clerk when serving (18.001(d-2)). The firm's notice lists, for each provider: the provider, the affiant's name and employer, each affidavit's type (Billing, Medical, Radiology), the billing amount, the date signed and the dates of service. It ends by advising the court and parties that the affidavits are offered for admission at trial under CPRC 18.001 and 18.002 and TRE 803(6) and 902(10).
 - The firm's older notices are titled "Notice of Filing" and say the affidavits are "filed with the Court". Since the 2013 and 2019 amendments neither the statute nor TRE 902(10) requires filing the affidavits; filing them puts medical records and sensitive data in the public file (TRCP 21c). File only the notice unless the attorney decides otherwise.
-- Record service: Provider List `Aff. Filed`, Client Evidence Checklist `18.001 Filed Date`, Production Index `18.001Filed (Y/N)`.
+- Record service, in the `MTD-` copies of the firm's files: Provider List `Aff. Filed`, Client Evidence Checklist `18.001 Filed Date`, Production Index `18.001Filed (Y/N)`.
 
 ## Counteraffidavits: the current framework
 

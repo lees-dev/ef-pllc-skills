@@ -2,13 +2,13 @@
 name: ef-rules-and-themes
 description: Use when building a case's rules of the road (safety rules and principles), themes, anchors or case language for a demand, depositions or trial in a Texas personal-injury matter.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Rules, Principles and Themes
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the main case workbook's Rules, Principles & Themes, Anchors, Language of Case, Concepts, Theory & Law, Defense Arguments and Credibility Issues sheets, and the liability sections that recur in 461 demand documents across 65 matters.
+> Changelog: 2026-12-18 v0.2.0 - Sheets are drafted in the main workbook's `MTD-` copy, never the firm's file; the harms cite the records; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; the rules templates give their stand-alone `MTD-` file names.
 
 ## What this does
 
@@ -55,14 +55,16 @@ Full method in `references/playbook.md`. Never miss these:
 - **Harm and public give the rule its force.** Paint the backdrop in discovery and at trial so the jury knows why the rule exists and whom it protects. At trial, tie that backdrop to the standard of care in the charge, and stay inside the limine rulings.
 - **Simple, repeated, reinforced.** One name for each thing, used by everyone on the team, in every document, from the demand to closing.
 - **Anchors come from the evidence of this plaintiff's harm.** A number from outside the case is an attorney decision, checked against the damages-argument case in `references/authorities.md`.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 
 Fill `templates/rules-of-the-road.md` (the annotated rules list and the Rules, Principles & Themes sheet), `templates/case-language-and-anchors.md` (Language of Case, Anchors, Concepts, Theory & Law, Defense Arguments, Credibility Issues) and `templates/rules-deployment.md`. The header reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-rules-and-themes v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-rules-and-themes v0.2.0`
 
-These live in the main case workbook ("0 - Client, Name"); a stand-alone copy is named the firm's way (`ef-house-style`), for example `YY.MM.DD Rules of the Road; <Defendant>`.
+These go in the main workbook's `MTD-` copy (`MTD-0 - <Last>, <First>`), never the firm's own; a stand-alone copy is named the firm's way (`ef-house-style`), for example `MTD-YY.MM.DD Rules of the Road; <Defendant>`.
 
 ## Verify before you hand it over
 

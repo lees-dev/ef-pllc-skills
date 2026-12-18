@@ -11,24 +11,25 @@ Map each provider's figures to the template from the provider's own documents. T
 | a. total amount charged | Original Price (C) |
 | b. total paid by private insurer | Insurance/Lien (H) |
 | c. total paid by Medicare/Medicaid | Medicare/Medicaid (K) |
-| d. total paid by the client or on the client's behalf | Patient Paid (D) |
+| d. total paid by the client or on the client's behalf, other than the payments in b and c | Patient Paid (D) |
 | e. total written off or charged off | not recoverable; record in Notes/EOB Varriance |
 | f. total presently outstanding that the provider may collect | Amount Owed (E) |
 | g. total paid plus total outstanding | check figure: D + E + H + K |
 
-Without an affidavit, use the itemized statement and ledger, the insurer's EOBs and the payer's lien letter. A figure with no document stays 0 and goes to Open items.
+Without an affidavit, use the itemized statement and ledger and the insurer's EOBs. Each payment counts once, as a positive amount, in the column of whoever paid it, even when the ledger prints it as a credit. Adjustments and write-offs go in Notes/EOB Varriance. The payer's lien or subrogation letter states its reimbursement claim, which is not a payment: record it in Notes (template check 5). A figure with no document stays 0 and goes to Open items.
 
 ## Paid or incurred
 
 - Recovery of past medical expenses is limited to what was actually paid or incurred by or on behalf of the client (CPRC § 41.0105; Haygood v. De Escabedo). Only recoverable expenses are admissible at trial; a bill that shows non-recoverable charges must be redacted or explained (CPRC § 18.002(b-2)).
 - The template's `Paid/Incurred` (B17) is the past-medical figure for the damage model, disclosures and demands. Original Price (C15) is never presented as the client's medical damages.
+- § 41.0105 caps recovery at what was paid or incurred; it does not make an amount recoverable because it appears on the sheet. Whether each expense is recoverable is the attorney's call. Settlement reductions and payers' reimbursement claims never change Paid/Incurred.
 - An uninsured client or an LOP provider: the full amount owed is "incurred", but the defense may discover the provider's negotiated rates and costs to attack reasonableness (In re North Cypress; In re K & L Auto Crushers). Note LOP providers in Notes so the attorney can weigh that risk.
 
 ## Reductions (settlement only)
 
 - The proposed amounts (G, J, M) are what the firm will ask payees to accept at settlement. They never change Paid/Incurred.
 - **Amount Owed:** the firm's opening request is a 70% reduction (Settlement SOP: "70% reduction request is typical"). Across the firm's sheets the Reduction cell is 0.7 in 1,225 rows; other values used are 0.5 (102), 0.6 (80), 0.8 (54) and 0.4 (34). For providers that charge exorbitant amounts, run the CPT codes for the procedures and make a request from them (ef-liens-and-reductions).
-- **Insurance/Lien:** the template proposes full payment (`*1`) until there is a basis to reduce. Texas limits most health-plan subrogation recoveries when the client has a lawyer (CPRC ch. 140: the lesser of half the gross recovery less fees and costs, or the benefits paid less fees and costs). A self-funded ERISA plan may claim it is not bound by Texas law `[UNVERIFIED]`: get the plan documents.
+- **Insurance/Lien:** the column holds what the plan paid; the plan's reimbursement claim is recorded in Notes, and the proposed payment (J) follows the claim, not the column (template check 5). The template proposes full payment (`*1`) until there is a basis to reduce. Texas limits most health-plan subrogation recoveries when the client has a lawyer (CPRC ch. 140: the lesser of half the gross recovery less fees and costs, or the benefits paid less fees and costs). A self-funded ERISA plan may claim it is not bound by Texas law `[UNVERIFIED]`: get the plan documents.
 - **Medicare/Medicaid:** full payment until the final demand. Medicare reduces its recovery for the costs of procuring the settlement (42 CFR § 411.37). Medicaid's recovery is limited to what it paid (Tex. Hum. Res. Code § 32.033(e)). Never close a file on a conditional-payment figure.
 - **Hospital and EMS liens** (Tex. Prop. Code ch. 55) secure the provider's own balance, which is already in Amount Owed. Record the lien (filed or not, amount, date) in Notes; do not add it again in Insurance/Lien. A hospital lien is capped by statute (Prop. Code § 55.004).
 - **Child support:** arrears attach as a lien to a personal-injury settlement or award (Fam. Code § 157.317). The template's default is a 20% reduction request (`*0.8`); a figure goes in only from the child-support agency's or obligee's payoff.
@@ -57,7 +58,7 @@ Rules:
 - Use it only for an actual offer or settlement the attorney gives you. The Settlement SOP's settlement spreadsheet takes: settlement amount, referring attorney fees (set percentage), case expenses, referring attorney case expenses, anticipated reduced medical expenses, loans and funding, child support, Medicare or other subrogation interests.
 - Fee: the rate in the client's signed fee contract. The template's label and formula say 33%; the firm's sheets also use 40% and 45%. Change both together.
 - Referring attorney: the share in the fee-sharing agreement. A referral fee is normally divided out of the attorney's fee, not charged to the client on top `[UNVERIFIED: Tex. Disciplinary R. Prof'l Conduct 1.04(f)]`; see template check 3.
-- Case expenses: from the case expense spreadsheet (`00 - Case Expenses & Invoices`) and the referring attorney's final expense statement.
+- Case expenses: from the invoices and the referring attorney's final expense statement; the case expense spreadsheet (`00 - Case Expenses & Invoices`) indexes them but is not the source.
 - The roll-up is a planning figure. The client's settlement distribution statement is built by ef-settlement-distribution from approved figures only.
 
 ## Disclosures: amount and method of economic damages

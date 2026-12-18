@@ -1,8 +1,8 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.2.0
 
 # Reduction Requests - {{CLIENT_LAST}}, {{CLIENT_FIRST}} ({{EF_CASE_NO}})
 
-Built on the firm's Reduction Requests workbook. Column order and labels are the firm's; keep them. Every number cites its source document (name and page) in Reduction Notes or the Source column.
+Drafted in `MTD-0 - Reduction Rqst Efforts; {{CLIENT_LAST}}`, a copy beside the firm's Reduction Requests workbook, never in it. Column order and labels are the firm's; keep them. Every number cites its source document (name and page) in Reduction Notes or the Source column.
 
 ## Proposed Medical Reduction Amounts
 
@@ -55,7 +55,7 @@ Total Economic Damages = Paid/Incurred + Property Damage + Wage Loss + Miscellan
 | Attorneys' Fees ({{FEE_PCT}}% per fee contract) | = Gross x {{FEE_PCT}} | {{FEE CONTRACT}} |
 | Referring Attorney ({{REF_PCT}} or N/A per FSA) | {{AMOUNT}} | {{FSA}} |
 | Balance After Attorneys Fees | = Gross - Fees | |
-| Case Expenses | {{AMOUNT}} | case expense spreadsheet |
+| Case Expenses | {{AMOUNT}} | expense invoices (indexed in the case expense spreadsheet) |
 | Balance after Case Expenses | = Balance after fees - Case Expenses | |
 | Child Support | = Proposed Amount (child support block) | |
 | Loan | = Proposed Amount (loan block) | |

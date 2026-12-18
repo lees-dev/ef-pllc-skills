@@ -1,6 +1,6 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-deposition-summary v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-deposition-summary v0.2.0
 
-File name: `{{YY.MM.DD}} Deposition Summary; {{DEPONENT_LAST}}, {{DEPONENT_FIRST}} (Depo {{DEPO_DATE}})` (`YY.MM.DD` = the summary's date)
+File name: `MTD-{{YY.MM.DD}} Deposition Summary; {{DEPONENT_LAST}}, {{DEPONENT_FIRST}} (Depo {{DEPO_DATE}})` (the date is the summary's own)
 
 DOI: {{DATE_OF_INCIDENT}}
 
@@ -89,7 +89,7 @@ Facts only; no assessment.
 
 ## Pg : Line Summary
 
-Workbook-ready; paste into a sheet. Link = path or anchor to the exhibit or transcript page where the matter file supports it.
+Workbook-ready; paste into a new sheet or an `MTD-` copy, never into a firm workbook. Link = path or anchor to the exhibit or transcript page where the matter file supports it.
 
 | Pg : Line | Topic | Testimony | Exhibit | Link |
 |---|---|---|---|---|

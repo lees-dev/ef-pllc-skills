@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.2.0
 
 Closing letters: (A) to opposing counsel on settlement, (B) thank-you to the referring attorney, (C) agent receipt letter, (D) client testimonial acknowledgment and release outline.
 
@@ -6,7 +6,7 @@ Closing letters: (A) to opposing counsel on settlement, (B) thank-you to the ref
 
 ## A. To opposing counsel: drafting instructions, W-9, release
 
-File name: email, `YY.MM.DD HHMM EF to {{OC}} ({{PARTY}}) - Settlement; Drafting Instructions, W-9, Release`
+File name: email, `MTD-YY.MM.DD HHMM EF to {{OC}} ({{PARTY}}) - Settlement; Drafting Instructions, W-9, Release`
 
 Re: {{STYLE_AND_CAUSE_NO}}
 
@@ -20,7 +20,7 @@ This confirms that the parties settled the above case for {{AMOUNT}} on {{DATE}}
 
 ## B. Thank-you to the referring attorney
 
-File name: `YY.MM.DD Letter; Thank you Letter ({{REF_ATTN}})` (the Settlement SOP glossary's document name; confirm the full name with `ef-house-style`)
+File name: `MTD-YY.MM.DD Letter; Thank you Letter ({{REF_ATTN}})` (the Settlement SOP glossary's document name; confirm the full name with `ef-house-style`)
 
 {{FIRM_LETTERHEAD}}
 
@@ -52,7 +52,7 @@ Enclosures: Check No. {{CHECK_NO}}; Settlement Distribution Statement with case 
 
 ## C. Agent receipt letter
 
-File name: `YY.MM.DD Letter; Agent Receipt Letter ({{PAYEE}})` (glossary name: Agent Receipt Letter, Referring Attorney & Case Expenses)
+File name: `MTD-YY.MM.DD Letter; Agent Receipt Letter ({{PAYEE}})` (glossary name: Agent Receipt Letter, Referring Attorney & Case Expenses)
 
 Re: Receipt of Check(s) {{or: Receipt of Referring Attorney Fee & Case Expenses Check}}
 {{STYLE_AND_CAUSE_NO}}
@@ -71,6 +71,8 @@ Printed Name                         Signature                            Date
 ---
 
 ## D. Client testimonial acknowledgment and release (outline)
+
+File name: `MTD-YY.MM.DD Letter; Testimonial Acknowledgment ({{CLIENT}})`
 
 Offered after the final distribution; the client may decline (record the waiver). The attorney approves the final wording.
 

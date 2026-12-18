@@ -1,8 +1,8 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.2.0
 
 CONFIDENTIAL MEDIATION COMMUNICATION - CPRC 154.073 - FOR THE MEDIATOR ONLY
 
-File name: `YY.MM.DD Ltr to Mediator; Confidential Mediation Statement`
+File name: `MTD-YY.MM.DD Ltr to Mediator; Confidential Mediation Statement`
 
 {{FIRM_LETTERHEAD}}
 
@@ -37,20 +37,20 @@ The rules the defendant broke: {{RULES from the Rules / Principles & Themes shee
 
 ## 4. Injuries and treatment
 
-{{SUMMARY FROM THE MED CHRON: diagnoses, procedures, current status, future care recommended; each cited to record and page.}}
+{{SUMMARY, found through the Med Chron: diagnoses, procedures, current status, future care recommended; each cited to the provider's record and page, never to the Med Chron.}}
 
 ## 5. Damages
 
 | Element | Amount | Basis (source) |
 |---|---|---|
-| Past medical (paid or incurred, CPRC 41.0105) | {{AMOUNT}} | Economic Damages sheet; billing records |
+| Past medical (paid or incurred, CPRC 41.0105) | {{AMOUNT}} | {{each provider's itemized bill and EOBs, by document and page or Bates}} (the Economic Damages sheet only totals them) |
 | Future medical | {{AMOUNT}} | {{life care plan / treating physician, page}} |
 | Past lost wages | {{AMOUNT}} | {{records}} |
 | Lost earning capacity | {{AMOUNT}} | {{economist / records}} |
 | Property damage | {{AMOUNT}} | {{estimate}} |
 | Physical pain, mental anguish, impairment, disfigurement (past and future) | {{AMOUNT or range}} | anchors below |
 
-Anchors for the non-economic damages: {{EACH ANCHOR from the case's Anchors sheet, with its evidence and cite}}.
+Anchors for the non-economic damages: {{EACH ANCHOR from the case's Anchors sheet, cited to its original evidence, not the sheet}}.
 
 ## 6. What the defense will say, and the answer
 

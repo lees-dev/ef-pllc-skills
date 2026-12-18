@@ -1,6 +1,8 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.2.0
 
 # Trial Outline - {{PLAINTIFF}} v. {{DEFENDANT}}
+
+File: `MTD-0 - Trial Outline; {{PLAINTIFF}} v. {{DEFENDANT}}` for a new one; an update is `MTD-` plus the firm's exact file name.
 
 Matter: {{MATTER_ID}} | Court: {{COURT}} | Trial: {{TRIAL_DATE}} | Estimated days: {{DAYS}}
 

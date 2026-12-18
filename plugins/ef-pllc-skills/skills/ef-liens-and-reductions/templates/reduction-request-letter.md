@@ -1,6 +1,6 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.2.0
 
-File name: `YY.MM.DD OFFER. RR. {{PROVIDER}}. {{CLIENT}} [{{BILLED}}] - {{OFFER}}`
+File name: `MTD-YY.MM.DD OFFER. RR. {{PROVIDER}}. {{CLIENT}} [{{BILLED}}] - {{OFFER}}`
 
 ---
 
@@ -55,7 +55,7 @@ Printed name and title: ________________________
 
 ---
 
-Variant for a counteroffer: same letter, Re line "Reduction Request", the provider's counter stated, the firm's new figure as the Offer, file name `YY.MM.DD COUNTER. RR. ...`.
+Variant for a counteroffer: same letter, Re line "Reduction Request", the provider's counter stated, the firm's new figure as the Offer, file name `MTD-YY.MM.DD COUNTER. RR. ...`.
 
 Variant before settlement (pre-settlement reduction request): replace the first paragraph with a short statement that the firm is trying to resolve the claim without litigation, that litigation would delay any payment and make the outcome uncertain, and that a reduction now lets the client resolve the case and pay every provider. Keep the same acceptance block and add a response date ({{N}} days).
 

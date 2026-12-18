@@ -1,6 +1,6 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.2.0
 
-File name: `YY.MM.DD Plf's Proposed Jury Charge`
+File name: `MTD-YY.MM.DD Plf's Proposed Jury Charge`
 
 CAUSE NO. {{CAUSE_NO}}
 
@@ -40,7 +40,7 @@ a. {{DEFENDANT}} ______
 b. {{PLAINTIFF}} ______ (only if Def pleaded and offered evidence of Plf's negligence)
 c. {{RESPONSIBLE_THIRD_PARTY / SETTLING_PERSON}} ______ (only if designated under CPRC chapter 33)
 
-Evidence (from the Jury Charge sheet): {{WITNESSES / EXHIBITS}}
+Evidence (listed on the Jury Charge sheet; cite each by exhibit number, Bates or page:line): {{WITNESSES / EXHIBITS}}
 
 ### Question No. 2 (proportionate responsibility)
 

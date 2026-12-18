@@ -1,8 +1,8 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-records-request v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-records-request v0.2.0
 
 # Records request letter (with affidavits)
 
-File name: `YY.MM.DD Records Request w Affidavit (M, B, R); {{PROVIDER}}`. Letterhead, delivery line and signature block per ef-house-style. One letter per billing provider.
+File name: `MTD-YY.MM.DD Records Request w Affidavit (M, B, R); {{PROVIDER}}`. Letterhead, delivery line and signature block per ef-house-style. One letter per billing provider.
 
 ```
 {{DATE}}

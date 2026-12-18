@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.2.0
 
 Two parts: (A) the letter to the client, (B) the agenda for the prep meeting. Remove the draft header only from the final, signed letter.
 
@@ -6,7 +6,7 @@ Two parts: (A) the letter to the client, (B) the agenda for the prep meeting. Re
 
 ## A. Letter to the client
 
-File name: `YY.MM.DD Ltr to Client; Mediation`
+File name: `MTD-YY.MM.DD Ltr to Client; Mediation`
 
 {{FIRM_LETTERHEAD}}
 
@@ -41,7 +41,7 @@ We will meet with you on {{PREP_DATE}} at {{PREP_TIME}} to prepare. If you have 
 
 ## B. Prep meeting agenda (attorney and client)
 
-Internal work product; keeps the draft header.
+Internal work product; keeps the draft header. File name: `MTD-YY.MM.DD Memo; Mediation Prep Agenda - {{CLIENT_NAME}}`.
 
 1. **How the day works**: the mediator's role (helps, cannot decide or force a settlement); confidentiality; joint session (if any) and private caucuses; how offers move; what a mediator's proposal is.
 2. **The case in brief**: our strengths and the defense arguments the mediator will raise, each with its source.

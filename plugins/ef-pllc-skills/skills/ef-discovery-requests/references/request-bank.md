@@ -244,7 +244,7 @@ Car cases use the short form (firm sections: A. Authorizations; B. Insurance Cov
 - You violated applicable local, state or federal laws or regulations, proximately causing the incident.
 - Your failure to adequately train, and to adequately supervise, Defendant Driver, and your negligent entrustment of the Vehicle, proximately caused the incident (one request each).
 
-A deemed admission of these will not stand as proof absent flagrant bad faith or callous disregard (Marino v. King). They do no harm when answered; never rely on them unanswered.
+A deemed admission of these will not stand as proof absent flagrant bad faith or callous disregard (Marino v. King [UNVERIFIED]). They do no harm when answered; never rely on them unanswered.
 
 ### 3D. Premises (attorney to review before first use)
 

@@ -1,8 +1,8 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-records-request v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-records-request v0.2.0
 
 # Medical Provider List and Status Chart
 
-The firm's chart (its workbook sheet "Provider List & Status", in 157 matters). Keep the columns and their bracketed prompts exactly; fill one row per billing provider. Dates `YY.MM.DD`.
+The firm's chart (its workbook sheet "Provider List & Status", in 157 matters), drafted in a copy beside the firm's file, never in it: `MTD-` plus the firm's exact file name (if the matter has no chart yet, `MTD-YY.MM.DD Provider List & Status; {{LAST}}, {{FIRST}}`). Keep the columns and their bracketed prompts exactly; fill one row per billing provider. Dates `YY.MM.DD`.
 
 **Title row:** `Medical Provider List and Status Chart`  Client: `{{LAST}}, {{FIRST}}`  Case No. `{{CASE_NO}}`  DOI: `{{DOI}}`  SS#: `XXX-XX-{{LAST4}}`  DOB: `{{DOB}}`
 
@@ -12,7 +12,7 @@ The firm's chart (its workbook sheet "Provider List & Status", in 157 matters). 
 
 ## Status report (to the attorney)
 
-File name: `YY.MM.DD Memo; Records Status - {{LAST}}` (Attorney Notes & Memos)
+File name: `MTD-YY.MM.DD Memo; Records Status - {{LAST}}` (Attorney Notes & Memos)
 
 - **Providers:** `{{N}}` on the list; `{{N}}` complete (medical and billing received with signed affidavits); `{{N}}` outstanding.
 - **Client still treating with:** {{providers}}; next re-order due `{{DATE}}` (30-day cycle).

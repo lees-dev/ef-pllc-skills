@@ -1,10 +1,10 @@
 # The Med Chron workbook layout
 
-Read from the firm's blank Med Chron template and checked against Matilda's MedChron export, which reproduces it (`spine/api/medchron.py`, `ai/render/medchron-layout.json`). Reproduce every point here. When in doubt, copy the blank template rather than rebuilding it.
+Read from the firm's blank Med Chron template and checked against Matilda's MedChron export, which reproduces it (`spine/api/medchron.py`, `ai/render/medchron-layout.json`). A new Med Chron reproduces every point here; when in doubt, copy the blank template rather than rebuilding it. An update keeps the layout of the firm's file ("Older layouts" below).
 
 ## Workbook
 
-- File name: `0 - Med Chron; {{LAST}}, {{FIRST}}` (see ef-house-style). It sits with the records in `M, B, & R Records`, or at the matter's top level.
+- File name: `0 - Med Chron; {{LAST}}, {{FIRST}}` (see ef-house-style). A draft is `MTD-` plus the firm's exact file name, beside it, even when that name departs from the pattern; a new one is `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}`. It sits with the records in `M, B, & R Records`, or at the matter's top level.
 - One sheet, named `Medical Chronology`.
 - Fonts: Times New Roman throughout (title 18 pt underlined; everything else 11 pt).
 - Dates: number format `mm-dd-yy`. Add the time (`h:mm AM/PM`) when the record gives it.
@@ -55,7 +55,7 @@ Row 21 is the grid header: Times New Roman 11, bold, centred, wrapped, on a soli
 
 `Treatment | Treatment Notes` is one column with that literal header, a pipe between the two words. It is not two columns. The cell holds Treatment first, then Treatment Notes.
 
-Row 23 is the incident row: its whole width A to K has the salmon fill (RGB `FF7C80`), the "red box" of the colour code, and cell F23 reads `Date of Injury:` and `Mechanism of Injury:` with the values from rows 2 and 5. Visit rows follow from row 24, oldest first; pre-incident rows go above row 23 (insert rows so the incident row keeps its fill).
+Row 23 is the incident row: its whole width A to K has the salmon fill (RGB `FF7C80`), the "red box" of the colour code, and cell F23 reads `Date of Injury:` and `Mechanism of Injury:` with the values from rows 2 and 5. Visit rows follow from row 24, oldest first; pre-incident rows go above row 23 (insert rows so the incident row keeps its fill). Row 23 and F23 are the blank template's addresses. In a filled or updated workbook, find the incident row by its fill and its `Date of Injury:` text, and each column by its header.
 
 Body cells: Times New Roman 11, wrapped text, thin borders, no fill unless an annotation adds one.
 

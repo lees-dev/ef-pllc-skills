@@ -1,6 +1,6 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-case-intake v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-case-intake v0.2.0
 
-<!-- Two documents for a referred case. The consent is signed BEFORE the association (Rule 1.04(f)(2)). File names: YY.MM.DD CTA; {{REFERRING_ATTORNEY}} and YY.MM.DD Ltr; {{REFERRING_ATTORNEY}} (Thank You & Fee Arrangement). A Spanish consent exists in the firm's Forms. Delete comments before review. -->
+<!-- Two documents for a referred case. The consent is signed BEFORE the association (Rule 1.04(f)(2)). File names: MTD-YY.MM.DD CTA; {{REFERRING_ATTORNEY}} and MTD-YY.MM.DD Ltr; {{REFERRING_ATTORNEY}} (Thank You & Fee Arrangement). A Spanish consent exists in the firm's Forms. Delete comments before review. -->
 
 ## Document 1: Consent to associate counsel (structure of the firm's form)
 
@@ -82,5 +82,5 @@ Enclosure: Consent to Associate Counsel
 
 - [ ] Split and basis agreed with the referring attorney (and any fee sharing agreement between the firms matches)
 - [ ] Consent signed before the association; date: {{ }}
-- [ ] Referring attorney's file and expense list requested; record the split and expenses for the Final Accounting workbook's referring-attorney sheet
+- [ ] Referring attorney's file and expense list requested; record the split and expenses in the intake memo, for the Final Accounting workbook's referring-attorney sheet (`ef-settlement-distribution`)
 - [ ] Update schedule promised to the referring attorney

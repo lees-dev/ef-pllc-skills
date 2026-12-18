@@ -113,7 +113,7 @@ Expert testimony must be relevant and reliable, and the trial court is the gatek
 
 When the defense designates (calendar `Def Expert`):
 
-- Save it as `YY.MM.DD Def DEW (<Def short name>)`; add each expert to the Witness Index (with `Disclosed?` and role), and the defense's themes to the Defense Arguments sheet.
+- Save it as `YY.MM.DD Def DEW (<Def short name>)`; add each expert to the Witness Index (with `Disclosed?` and role), and the defense's themes to the Defense Arguments sheet, in the main workbook's `MTD-` copy.
 - Check each retained defense expert for items 1 to 4(E) (current rules); missing items are raised by letter first, then a motion.
 - Counteraffidavits: were they served by the CPRC 18.001(e) date, by a qualified person, with reasonable notice of the basis? If any of those fails, calendar the motion to strike (`ef-18001-affidavits`). A causation opinion in an otherwise compliant counteraffidavit is not a ground to strike (Chefs' Produce); note it for an objection to its admissibility at trial.
 - Decide depositions (TRCP 195.3(b)) and rebuttal experts; note the extra deposition hours when the other side designates more than two experts (six hours each beyond two, TRCP 190.3(b)(2)).

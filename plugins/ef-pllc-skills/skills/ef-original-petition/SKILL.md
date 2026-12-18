@@ -2,13 +2,13 @@
 name: ef-original-petition
 description: Use when drafting, reviewing or amending Plaintiff's Original Petition in a Texas personal-injury suit (car, truck, premises, product, workplace), including adding a defendant.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Plaintiff's Original Petition
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from 260 firm petition drafts across 88 matters (131 drafts across 68 matters dated 2024-2026 set the current form), 51 amended-petition drafts across 13 matters, the Pleadings SOP, the Case Checklist and Pleadings Index sheets of the main case workbook, and the DCO date calculator.
+> Changelog: 2026-12-18 v0.2.0 - Pleadings Index and Case Checklist entries go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; the filing checklist gives its `MTD-` file name.
 
 ## What this does
 
@@ -38,7 +38,7 @@ Gather these from the matter file. If one is missing, ask. If a fact the petitio
 5. **Write the Facts** short and plain, from the crash report and client intake only: what happened, where, who, and "Plaintiff did nothing to cause or contribute to the crash." Insert the crash report field diagram and property-damage photos with their source cited underneath.
 6. **Correct the known form errors** listed in `references/playbook.md` (venue subsection, "clams", "trail", "future relief", "further of", subject-verb agreement, pronouns).
 7. **Verify** (below), then list the Open items.
-8. **After attorney approval**, follow `templates/filing-checklist.md`: e-file, save the envelope to `0 - E-File & E-Service`, request citations, calendar, save only the file-stamped copy to the main Pleadings folder, add the Pleadings Index row, and tick the Case Checklist.
+8. **After attorney approval**, follow `templates/filing-checklist.md`: e-file, save the envelope to `0 - E-File & E-Service`, request citations, calendar, save only the file-stamped copy to the main Pleadings folder, add the Pleadings Index row and tick the Case Checklist in the main workbook's `MTD-` copy.
 9. **Amending or adding a defendant**: use `templates/amended-petition.md` and the rules in `references/playbook.md` (amended petitions).
 
 ## Playbook
@@ -65,13 +65,16 @@ Which modules (from `references/causes-of-action.md`) by case type:
 | Product / workplace | L Products / M Nonsubscriber, built with the attorney |
 | Death or spouse claims | N Wrongful death, survival, consortium |
 
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
+
 ## Output
 
 Fill `templates/original-petition.md` (or `templates/amended-petition.md`), then `templates/filing-checklist.md`. The first line reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-original-petition v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-original-petition v0.2.0`
 
-Name the draft the firm's way: `YY.MM.DD Plf's Original Petition` (two or more plaintiffs: `Plfs' Original Petition`; amended: `Plf's 1st Amd Petition`, `2nd Amd`, `3rd Amd`). See `ef-house-style`.
+Name the draft the firm's way: `MTD-YY.MM.DD Plf's Original Petition` (two or more plaintiffs: `Plfs' Original Petition`; amended: `Plf's 1st Amd Petition`, `2nd Amd`, `3rd Amd`, always after `MTD-YY.MM.DD`). See `ef-house-style`.
 
 ## Verify before you hand it over
 

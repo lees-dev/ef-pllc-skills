@@ -1,8 +1,10 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.2.0
 
-<!-- Staging and Bates log for one production set. The rows below become Client Evidence Index rows in the main case workbook; the set gets a Production Index section row. Fill from the documents themselves: never describe a document you have not opened. -->
+<!-- Staging and Bates log for one production set. The rows below become Client Evidence Index rows in the main workbook's `MTD-` copy (`MTD-0 - <Last>, <First>`), never the firm's own; the set gets a Production Index section row. Fill from the documents themselves: never describe a document you have not opened. -->
 
 # Production set: {{YY.MM.DD}} Plf's {{Initial | Supp}} Prod [{{FIRST_NUMBER}}-{{LAST_NUMBER}}]
+
+File name of this log: `MTD-YY.MM.DD Memo; Production Log - Plf's {{Initial | Supp}} Prod [{{FIRST_NUMBER}}-{{LAST_NUMBER}}]`
 
 - Matter: {{MATTER_SHORT}} | Produced to: {{DEFENDANTS}} | With: {{RESPONSE_OR_DISCLOSURE_TITLE}}
 - Bates prefix: {{INITIALS}} (client's initials), six digits, a space before the number: `{{INITIALS}} 000001`

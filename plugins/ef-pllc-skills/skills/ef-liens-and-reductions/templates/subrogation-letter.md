@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.2.0
 
 Two letters: (A) a health plan under CPRC Chapter 140, (B) a workers' compensation carrier that waived subrogation. Confirm the plan type or the waiver from documents before choosing one. A self-funded ERISA plan is not a Chapter 140 plan; use (A) only as a negotiation letter for it and remove the statutory demand.
 
@@ -6,7 +6,7 @@ Two letters: (A) a health plan under CPRC Chapter 140, (B) a workers' compensati
 
 ## A. Health plan: Chapter 140 calculation
 
-File name: `YY.MM.DD Ltr to {{PLAN}} (Subro); {{CLIENT}} - Chapter 140 Calculation`
+File name: `MTD-YY.MM.DD Ltr to {{PLAN}} (Subro); {{CLIENT}} - Chapter 140 Calculation`
 
 {{FIRM_LETTERHEAD}}
 
@@ -22,7 +22,7 @@ Dear {{CONTACT_NAME}}:
 
 Thank you for the subrogation itemization dated {{ITEMIZATION_DATE}}. This letter tells you that our client's claim has resolved and gives you the documents and the calculation of the reduced subrogation interest that may be repaid from the settlement.
 
-Our client's gross recovery is {{GROSS}}. {{IF_LIMITS: The responsible parties' liability coverage was {{LIMITS}}, and there is no other coverage or responsible party, so {{GROSS}} is the total gross recovery.}} Attached as Exhibit A is {{the release / the settlement agreement}}. Attached as Exhibit B is the firm's case expense sheet; total expenses and costs are {{EXPENSES}}. Attached as Exhibit C is Chapter 140 of the Texas Civil Practice and Remedies Code.
+Our client's gross recovery is {{GROSS}}. {{IF_LIMITS: The responsible parties' liability coverage was {{LIMITS}}, and there is no other coverage or responsible party, so {{GROSS}} is the total gross recovery.}} Attached as Exhibit A is {{the release / the settlement agreement}}. Attached as Exhibit B are the invoices for the case expenses and costs, which total {{EXPENSES}}. Attached as Exhibit C is Chapter 140 of the Texas Civil Practice and Remedies Code.
 
 <!-- Before filling the fee lines, establish the fee basis under section 140.007 and record it in Open items: (a) a fee agreed between the firm and the plan, if the plan's interest is not actively represented by an attorney; (b) absent an agreement, a reasonable fee the court awards, not to exceed one-third of the plan's recovery; or (c) if the plan's own attorney actively participated in obtaining the recovery, a fee the court awards and apportions between the attorneys. One-third is a ceiling, not an automatic fee. If no agreement or award exists yet, the one-third figure is the firm's proposal and the letter says so. -->
 
@@ -41,13 +41,13 @@ The firm is ready to pay {{LESSER}} once you have reviewed the exhibits and chec
 
 {{SIGNATURE_BLOCK}}
 
-Enclosures: Exhibit A ({{RELEASE / AGREEMENT}}); Exhibit B (case expense sheet); Exhibit C (CPRC Chapter 140)
+Enclosures: Exhibit A ({{RELEASE / AGREEMENT}}); Exhibit B (case expense invoices); Exhibit C (CPRC Chapter 140)
 
 ---
 
 ## B. Workers' compensation carrier: waiver of subrogation
 
-File name: `YY.MM.DD Ltr to {{CARRIER}} (Subro); {{CLIENT}} - Waiver of Subrogation`
+File name: `MTD-YY.MM.DD Ltr to {{CARRIER}} (Subro); {{CLIENT}} - Waiver of Subrogation`
 
 {{FIRM_LETTERHEAD}}
 
@@ -78,6 +78,6 @@ Enclosures: declarations page and endorsement; contract excerpts
 
 Open items for attorney review:
 - Plan type proof (insured, self-funded, ERISA) or the endorsement and contract that create the waiver.
-- The fee and expense figures used, from the fee contract and the case expense spreadsheet.
+- The fee and expense figures used, from the fee contract and the expense invoices (not the case expense spreadsheet alone).
 - Whether the employer's responsibility share (Labor Code 417.001(b)) or an advance against future benefits (417.002) affects the WC numbers if the waiver fails.
 - Citations still [UNVERIFIED]; run `ef-citation-check` before sending.

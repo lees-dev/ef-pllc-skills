@@ -1,6 +1,6 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.2.0
 
-# Subpoena Index rows (main case workbook, sheet "Subpoena Index")
+# Subpoena Index rows (sheet "Subpoena Index" of the main workbook's `MTD-` copy, `MTD-0 - <Last>, <First>`)
 
 Column order is the workbook's. One row per subpoena or DWQ; in a multi-plaintiff case, one row per plaintiff concerned.
 

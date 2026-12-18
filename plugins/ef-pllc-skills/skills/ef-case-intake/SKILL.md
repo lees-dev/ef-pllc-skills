@@ -1,14 +1,14 @@
 ---
 name: ef-case-intake
-description: Use when a new personal-injury case comes in: intake questions, conflict check, sign-up papers, referring-attorney paperwork, limitations date, insurance tower, first tasks and case evaluation.
+description: "Use when a new personal-injury case comes in: intake questions, conflict check, sign-up papers, referring-attorney paperwork, limitations date, insurance tower, first tasks and case evaluation."
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # New case intake and evaluation
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's Client Questionnaire (in 151 matters), its letter agreement with power of attorney (signed copies in 28 matters), 107 consents to associate across 41 matters, its conflict waiver (8 matters) and welcome letter (12-14 matters), the Insurance and Contractual Issues sheet (159 matters), the main case workbook (Investigation, Case Checklist), the DCO calculator, and the General and Settlement SOPs.
+> Changelog: 2026-12-18 v0.2.0 - The new main workbook is drafted as `MTD-0 - <Last>, <First>` from the blank template and investigation tasks are marked there; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; the intake memo and sign-up checklist templates give their `MTD-` file names.
 
 ## What this does
 
@@ -38,8 +38,8 @@ Stop and ask the attorney at once when: the limitations date (or a governmental 
 5. **Write the evaluation** (`templates/intake-evaluation-memo.md`): liability, damages, coverage, risks, recommendation and open questions. The attorney decides.
 6. **On the attorney's yes, assemble the sign-up package** (`templates/sign-up-package.md`): the firm's letter agreement and power of attorney, the authorizations, and the conflict waiver when needed. Check the contract against Rule 1.04(d) before it goes to the client.
 7. **Referred case**: prepare the consent to associate (or consent to refer) for the client's signature before the association, and the thank-you letter with the fee arrangement to the referring attorney (`templates/referral-paperwork.md`). Ask the referring attorney for the file and their expenses to date.
-8. **Open the case**: the welcome letter with the questionnaire and authorizations, the case-management entry, the main workbook `0 - <Last>, <First>`, the Medical Provider List, and "break the case" (playbook section 7).
-9. **Start the investigation**: copy the Investigation sheet's tasks that apply into the workbook with Requested and Completed dates, and hand the evidence letters to `ef-letter-of-representation` the same day.
+8. **Open the case**: the welcome letter with the questionnaire and authorizations, the case-management entry, the main workbook as a draft `MTD-0 - <Last>, <First>` from the blank template (`ef-case-workbook`), the Medical Provider List (`ef-records-request`), and "break the case" (playbook section 7).
+9. **Start the investigation**: mark the Investigation sheet's tasks that apply, with Requested and Completed dates, in the `MTD-` copy, and hand the evidence letters to `ef-letter-of-representation` the same day.
 10. **Calendar** the limitations deadline and its reminders, and any notice deadline (`ef-deadlines-dco`).
 
 ## Playbook
@@ -54,14 +54,16 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Know the whole tower.** The money available, how to send demands, and how one layer can be played against another (General SOP).
 - **Ask how the client found the firm.** The questionnaire asks who referred the client; a contract procured by barratry is voidable.
 - **Nothing from other matters.** Experience may shape the questions; facts, figures and documents from another client never enter this file.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 
 Fill `templates/intake-evaluation-memo.md` first; then the package (`templates/sign-up-package.md`) and, for a referred case, `templates/referral-paperwork.md`. Each draft's first line is:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-case-intake v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-case-intake v0.2.0`
 
-File names, the firm's way (`ef-house-style`): `YY.MM.DD Client Intake Questionnaire`, `YY.MM.DD CTA; <Referring Attorney>`, `YY.MM.DD Letter to Client; Welcome Letter`, and the workbook `0 - <Last>, <First>`.
+File names, the firm's way (`ef-house-style`), each starting `MTD-` while it is your draft: `MTD-YY.MM.DD Client Intake Questionnaire`, `MTD-YY.MM.DD CTA; <Referring Attorney>`, `MTD-YY.MM.DD Letter to Client; Welcome Letter`, and the workbook's draft `MTD-0 - <Last>, <First>` (staff save the approved workbook as `0 - <Last>, <First>`).
 
 ## Verify before you hand it over
 

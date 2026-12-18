@@ -1,6 +1,6 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-motion-to-compel v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-motion-to-compel v0.2.0
 
-<!-- This is the main case workbook's Written Discovery Review tab ("Discovery Analysis: Strike and Compel"). Paste rows into the workbook; keep the column headers exactly. Quote the request, objections and response as served; never paraphrase the defendant's words in those columns. Codes come from references/review-codes.md. -->
+<!-- This is the main case workbook's Written Discovery Review tab ("Discovery Analysis: Strike and Compel"). Paste rows into the workbook's `MTD-` copy (`MTD-0 - <Last>, <First>`), never the firm's own; keep the column headers exactly. Quote the request, objections and response as served; never paraphrase the defendant's words in those columns. Check rows already on the sheet against the served documents first, and rebuild any that paraphrase. Codes come from references/review-codes.md. -->
 
 # Discovery Analysis: Strike and Compel
 

@@ -2,13 +2,13 @@
 name: ef-trial-outline
 description: Use when a case is set for trial and the firm needs its Pretrial or Trial Outline, motion in limine, TRCP 194.4 witness or exhibit list, deposition designations, order of proof or jury charge.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Pretrial and Trial Outlines
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's blank Pretrial Outline (9 sheets) and the structure of its Trial Outline (13 sheets), the main case workbook's Case Checklist, Motion in Limine and Jury Charge sheets, and the recurring text of 113 limine, 102 jury charge, 243 witness-list and 117 exhibit-list documents across 35, 34, 54 and 36 matters, plus a read of 1,500 of the 1,543 received limine PDFs (36 of 37 matters).
+> Changelog: 2026-12-18 v0.2.0 - Pretrial and Trial Outlines are drafted in `MTD-` copies and main-workbook sheets in its `MTD-` copy; charge evidence is cited by exhibit, Bates or page:line; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; damages proof is the records, never the Med Chron or a workbook; the outline templates give their `MTD-` workbook names.
 
 ## What this does
 
@@ -24,7 +24,7 @@ Gather these from the matter file. If one is missing, ask; if a deadline or ruli
 - Live pleadings: Plf's live petition and Def's live answer, including affirmative defenses (they decide what the charge must submit and what Def bears the burden on).
 - The main case workbook ("0 - Client, Name"): Witness Index, Production Index, Evidence Index, Deposition Index, Theory & Law, Jury Charge, Rules, Principles & Themes, Language of Case, Defense Arguments, Credibility Issues.
 - Discovery: both sides' disclosures and supplements, expert designations (DEW), discovery responses, deposition transcripts with exhibits.
-- Damages proof: Med Chron, CPRC 18.001 affidavits served and any counteraffidavits, Economic Damages workbook, life care plan.
+- Damages proof: the medical and billing records, CPRC 18.001 affidavits served and any counteraffidavits, EOBs, the life care plan, each cited by exhibit, Bates or page. The Med Chron and the Economic Damages workbook help find and total them; they are never the proof.
 - Def's motion in limine, witness list, exhibit list and designations, once served.
 - The assigned court's standing order in limine, if it has one (the court's own published copy).
 
@@ -34,7 +34,7 @@ Never assume a date, amount, ruling, witness's availability or what a witness wi
 
 1. **Calendar the pretrial deadlines** from the DCO and trial preparation order, and the rule deadlines in `references/playbook.md` (TRCP 194.4 at least 30 days before trial unless the court orders otherwise; TRE 902(10) service at least 14 days before trial; TRCP 193.7 notice; CPRC 18.001 dates). Count with TRCP 4. Write each into the Pretrial log (Date | Note | Update).
 2. **Work the Case Checklist's Trial Preparation block** (`references/playbook.md`, section 1): records complete, discovery and DEW supplemented, pleadings reviewed, pretrial documents listed with due dates.
-3. **Build the charge first.** Fill the Jury Charge sheet (Charge & Special Instruction | Note (CF) | Evidence | Evidence in Case | Case Law): every question, definition and instruction Plf needs, and the evidence that supports each. Draft Plf's Proposed Jury Charge from `templates/proposed-jury-charge.md`.
+3. **Build the charge first.** Fill the Jury Charge sheet of the main workbook's `MTD-` copy (Charge & Special Instruction | Note (CF) | Evidence | Evidence in Case | Case Law): every question, definition and instruction Plf needs, and the evidence that supports each. Draft Plf's Proposed Jury Charge from `templates/proposed-jury-charge.md`.
 4. **Witness lists.** Fill P's Witness List from the Witness Index, disclosures and DEW, then the filed list from `templates/witness-list.md`, separating witnesses Plf expects to present from those it may call if the need arises (TRCP 194.4(a)(1)). Fill D's Witness List from Def's filings with the objection and impeachment analysis.
 5. **Exhibit lists.** Number Plf's exhibits by group with reserved number blocks, Bates ranges and an admissibility analysis for each (`templates/exhibit-list.md`). Fill D's Exhibit List with Plf's objections.
 6. **Deposition designations.** For each deponent who will not testify live, fill P's Deposition Designations (Section | Page : Line | Cut | Note | Objection | Counter-Cut | Cross Reference); then answer Def's designations with objections and counter-cuts.
@@ -55,16 +55,18 @@ The full rules are in `references/playbook.md` and the limine topics in `referen
 - **A limine ruling preserves nothing.** Object again at trial (TRE 103(a)); offer excluded evidence by an offer of proof before the charge is read (TRE 103(c)).
 - **Opening states what Plf expects to prove and the relief sought** (TRCP 265(a)); it is not argument. Closing opens with the whole case; rebuttal only answers Def (TRCP 269(b)).
 - **Charge requests are separate from charge objections** and are tendered in writing in substantially correct wording (TRCP 273, 274, 278).
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Work in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - Pretrial Outline; <Plaintiff> v. <Defendant>`, `MTD-0 - Trial Outline; <Plaintiff> v. <Defendant>`); if that copy exists, ask before replacing it. Never cite an `MTD-` file.
 
 ## Output
 
 Fill, as the task needs:
 
-- `templates/pretrial-outline.md` (the 9-sheet Pretrial Outline)
-- `templates/trial-outline.md` (the Trial Outline and the trial notebook tab list)
+- `templates/pretrial-outline.md` (the 9-sheet Pretrial Outline, in `MTD-0 - Pretrial Outline; <Plaintiff> v. <Defendant>`)
+- `templates/trial-outline.md` (the Trial Outline, in `MTD-0 - Trial Outline; <Plaintiff> v. <Defendant>`, and the trial notebook tab list)
 - `templates/motion-in-limine.md`, `templates/witness-list.md`, `templates/exhibit-list.md`, `templates/proposed-jury-charge.md`
 
-Every output starts with the header `DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.1.0`. Name files the firm's way (`ef-house-style`), for example `YY.MM.DD Plf's Motion in Limine`, `YY.MM.DD Plf's TRCP 194.4 Witness List`, `YY.MM.DD Plf's TRCP 194.4 Exhibit List`, `YY.MM.DD Plf's Deposition Designations; <Deponent>`, `YY.MM.DD Plf's Proposed Jury Charge`.
+Every output starts with the header `DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.2.0`. Name files the firm's way (`ef-house-style`), for example `MTD-YY.MM.DD Plf's Motion in Limine`, `MTD-YY.MM.DD Plf's TRCP 194.4 Witness List`, `MTD-YY.MM.DD Plf's TRCP 194.4 Exhibit List`, `MTD-YY.MM.DD Plf's Deposition Designations; <Deponent>`, `MTD-YY.MM.DD Plf's Proposed Jury Charge`.
 
 ## Verify before you hand it over
 

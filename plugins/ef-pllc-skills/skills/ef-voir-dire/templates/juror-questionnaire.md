@@ -1,6 +1,6 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-voir-dire v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-voir-dire v0.2.0
 
-File name: `YY.MM.DD Plf's Proposed Supplemental Juror Questionnaire`
+File name: `MTD-YY.MM.DD Plf's Proposed Supplemental Juror Questionnaire`
 
 To be used only if the court orders it or the parties agree and the court approves. Keep it short enough to finish before voir dire; cut sections the case does not need.
 

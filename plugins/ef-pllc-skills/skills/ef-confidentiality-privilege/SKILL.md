@@ -2,13 +2,13 @@
 name: ef-confidentiality-privilege
 description: Use when client information may leave a matter or the firm (produce, file, share, send to a vendor, tool or model), or when asked about privilege, work product, redaction or a privilege log.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Confidentiality and privilege check
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's rules for agents working on client data, its Production Index redaction-log column, its discovery staging (NTP / Attn Review / Do Not Produce), TRCP 21c, 192.5 and 193.3, and TRE 408, 503 and 511.
+> Changelog: 2026-12-18 v0.2.0 - Redactions are logged in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; the privilege log and release check templates give their `MTD-` file names.
 
 ## What this does
 
@@ -30,7 +30,7 @@ If you cannot tell which matter a document belongs to, or whether a protective o
 1. **List each item** that would move, with its source and Bates number if it has one.
 2. **Classify each item** (`references/playbook.md`): client communication (privileged); attorney work product (core or other); a document covered by a protective order; a document with sensitive data; settlement communications; or ordinary evidence.
 3. **Decide each item:** send as is, send redacted, withhold and log, or do not send. Use the rules below. Anything uncertain goes to the attorney as an open item, never out the door.
-4. **Redact** sensitive data before any filing (TRCP 21c). Redact privileged passages where only part of a document is privileged. Record every redaction in the redaction log (the Production Index has a Redaction Log column).
+4. **Redact** sensitive data before any filing (TRCP 21c). Redact privileged passages where only part of a document is privileged. Record every redaction in the redaction log (the Redaction Log column of the Production Index, in the main workbook's `MTD-` copy).
 5. **Log what is withheld.** Write the withholding statement for the discovery response (TRCP 193.3(a)). If a request to identify withheld material arrives, prepare the privilege log within the rule's 15 days (`templates/privilege-log.md`).
 6. **Stage for production** the firm's way: items go to "Attn Review" for the attorney, and approved items to "NTP" (need to produce). Never produce from Attn Review. Bates-label everything that goes out.
 7. **Record the release.** Fill `templates/release-check.md` and attach it to the draft for attorney approval.
@@ -49,6 +49,8 @@ The full rules are in `references/playbook.md`. These are the ones never to miss
 - **Sensitive data is redacted before filing** (TRCP 21c): ID and account numbers, birth dates, home addresses, and the names of anyone who was a minor when suit was filed. Keep the unredacted copy.
 - **Settlement communications** are marked confidential and made under TRE 408.
 - **Waiver is easy and partial waiver spreads** (TRE 511). Disclosing a significant part of a privileged communication can waive it. Send nothing "just for context".
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 
@@ -56,7 +58,7 @@ The full rules are in `references/playbook.md`. These are the ones never to miss
 2. Where needed, the withholding statement and `templates/privilege-log.md`.
 3. A redaction log entry for each redaction.
 
-Header: `DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.1.0`.
+Header: `DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.2.0`.
 
 ## Verify before you hand it over
 

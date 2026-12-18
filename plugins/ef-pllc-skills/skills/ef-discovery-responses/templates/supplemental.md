@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.2.0
 
 <!-- The Disc'y SOP routine: (1) identify what is new (M, B, R records with affidavits; studies and articles; client documents, photos, video; witnesses; expert materials); (2) stage each item in Attn Rev or NTP; (3) draft the supplemental document; (4) serve by email on all counsel of record; (5) save the service email to the discovery proof-of-service folder.
 Pick the form: A for a supplemental response to a defendant's ROG/RFP/RFA set; B for supplemental required disclosures; C for a supplemental expert disclosure (supplemental DEW). -->
@@ -13,6 +13,8 @@ Timing: reasonably promptly after the need arises; a supplement served less than
 
 ## Form A: supplemental response to a written discovery set
 
+File name: `MTD-YY.MM.DD - Plf's {{ORDINAL}} Supp Rsp Def {{ORDINAL}} {{ROG|RFP|RFA}}; {{DEF_SHORT}}`
+
 Title: `Plaintiff's {{ORDINAL}} Supplemental Responses to Defendant {{DEFENDANT}}'s {{ORDINAL}} {{SET}}` (same form as the original, templates/plaintiff-responses.md).
 
 Under each request that changes, keep the original response and add:
@@ -22,6 +24,8 @@ Under each request that changes, keep the original response and add:
 Requests that do not change may be omitted or marked "No change." Interrogatory answers are re-verified only if the originals required verification (Rule 193.5(b)).
 
 ## Form B: supplemental required disclosures
+
+File name: `MTD-YY.MM.DD - Plf's {{ORDINAL}} Supp Disclosures`
 
 # Plaintiff's {{ORDINAL}} Supplemental Disclosures
 
@@ -64,6 +68,8 @@ No objections or General Reservations appear in disclosures (Rule 194.5).
 
 ## Form C: supplemental expert disclosure (supplemental DEW)
 
+File name: `MTD-YY.MM.DD Plf {{ORDINAL}} Supp DEW`
+
 # Plaintiff's {{ORDINAL}} Supplemental Expert Disclosure
 
 Pursuant to Texas Rules of Civil Procedure 194.3 and 195.5, and the Court's Docket Control Order, Plaintiff serves this {{ordinal}} supplemental expert disclosure.
@@ -87,7 +93,7 @@ Reservation of rights: {{the firm's standard reservation, attorney to confirm wo
 
 ## Service (all forms)
 
-Dated, signed, with a Certificate of Service; serve by email on all counsel of record; save the service email to `Discovery/z - Plf's Rsp/0 - Proof of Service`; update the Discovery Index and Client Evidence Index.
+Dated, signed, with a Certificate of Service; serve by email on all counsel of record; save the service email to `Discovery/z - Plf's Rsp/0 - Proof of Service`; update the Discovery Index and Client Evidence Index in the main workbook's `MTD-` copy.
 
 ---
 

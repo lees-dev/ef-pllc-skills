@@ -1,11 +1,12 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.2.0
 Discovery tracking and review: {{CLIENT}} | prepared {{YY.MM.DD}}
+File name: `MTD-YY.MM.DD Memo; Discovery Tracking and Review - {{DEF}}`. The index and review rows go in the main workbook's `MTD-` copy.
 
 ## 1. On service
 
 Save the served set to the Discovery folder as `{{YY.MM.DD}} Plf's 1st ROG, RFP, and RFA to {{DEF}}`, and the email or e-service confirmation to the discovery proof-of-service folder (Disc'y SOP).
 
-**Discovery Index row** (main case workbook, sheet "Discovery Index"):
+**Discovery Index row** (sheet "Discovery Index" of the main workbook's `MTD-` copy, `MTD-0 - <Last>, <First>`):
 
 | Party | Discovery | Date | Notes |
 |---|---|---|---|
@@ -33,12 +34,12 @@ If admission responses were late, write "DEEMED (TRCP 198.2(c))" in Notes and te
 
 | Number | Request | Objections | Response/Production | Compel/Strike Objection | Notes/Analysis | Hot (Y/N) Reason |
 |---|---|---|---|---|---|---|
-| ROG 1 | {{short form of the request}} | {{each objection, in the defense's terms}} | {{answer in brief; or Bates range produced}} | {{Strike: no specific basis or extent stated (193.2(a)) / Compel: incomplete or evasive (193.1) / 193.3(b) request / Deemed (198.2(c)) / None}} | {{what it means for the case; follow-up; conference date}} | {{Y - reason / N}} |
+| ROG 1 | {{request as served}} | {{objections as served, or "None"}} | {{answer as served; Bates range of anything produced; "none"}} | {{Strike: no specific basis or extent stated (193.2(a)) / Compel: incomplete or evasive (193.1) / 193.3(b) request / Deemed (198.2(c)) / None}} | {{what it means for the case; follow-up; conference date}} | {{Y - reason / N}} |
 | RFP 1 | | | | | | |
 | RFA 1 | | | | | | |
 
 Rules for the sheet:
-- One row per request, numbered as served (ROG, RFP, RFA). Quote nothing at length; summarize.
+- One row per request, numbered as served (ROG, RFP, RFA). Request, Objections and Response/Production hold the served text word for word, never paraphrased; summaries and analysis go in Notes/Analysis. ef-motion-to-compel fills the same sheet the same way.
 - Every fact in Response/Production cites its source: response page or Bates number.
 - "Hot" is Y only with a reason (an admission of course and scope, a prior accident, a log violation, video that existed and is gone).
 - When material was withheld, serve the written request to identify it (answer due in 15 days, 193.3(b)) and calendar it.
@@ -51,7 +52,7 @@ Each row ends in one of: answered and complete; produced and indexed; resolved a
 ## Open items for attorney review
 
 - Rows marked Strike or Compel, for the conference letter and any motion (hearing under TRCP 193.4; motion under 215.1)
-- Deemed admissions and whether to rely on them (merits admissions will not stand: Marino v. King)
+- Deemed admissions and whether to rely on them (a merits-preclusive deemed admission cannot stand absent flagrant bad faith or callous disregard for the rules: Marino v. King [UNVERIFIED])
 - Withheld material and the 193.3(b) request date
 - Missing verification on interrogatory answers (197.2(d))
 - Dates to calendar: conference, 193.3(b) response (15 days), supplementation follow-ups, end of discovery period

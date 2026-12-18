@@ -1,8 +1,8 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-rules-and-themes v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-rules-and-themes v0.2.0
 
 # Case Language, Concepts, Anchors, Theory & Law - {{PLAINTIFF}} v. {{DEFENDANT}}
 
-Main case workbook sheets, in the workbook's order: Concepts, Defense Arguments, Anchors, Language of Case, Theory & Law, Credibility Issues.
+Sheets of the main workbook's `MTD-` copy (`MTD-0 - <Last>, <First>`), in the workbook's order: Concepts, Defense Arguments, Anchors, Language of Case, Theory & Law, Credibility Issues.
 
 ## Concepts
 

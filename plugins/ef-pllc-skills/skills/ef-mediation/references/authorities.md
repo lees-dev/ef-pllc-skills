@@ -4,7 +4,7 @@ Status as of 2026-12-04. "Verified" means the current text was read at the offic
 
 ## Texas statutes
 
-Official source: https://statutes.capitol.texas.gov/ (chapter text at https://tcss.legis.texas.gov/resources/CP/htm/CP.154.htm and CP.41.htm).
+Official source: https://statutes.capitol.texas.gov/ (chapter text at https://tcss.legis.texas.gov/resources/CP/htm/CP.154.htm, CP.41.htm and CP.140.htm).
 
 | Authority | Status | Rule it stands for |
 |---|---|---|
@@ -15,6 +15,8 @@ Official source: https://statutes.capitol.texas.gov/ (chapter text at https://tc
 | Tex. Civ. Prac. & Rem. Code 154.071 | Verified, same URL, checked 2026-12-04 | A written settlement agreement reached in ADR is enforceable like any written contract; the court may incorporate it in its decree. |
 | Tex. Civ. Prac. & Rem. Code 154.073 | Verified, same URL, checked 2026-12-04 | ADR communications are confidential, not subject to disclosure, and not usable as evidence against a participant; records are confidential; material admissible or discoverable independently stays so. |
 | Tex. Civ. Prac. & Rem. Code 41.0105 | Verified, https://tcss.legis.texas.gov/resources/CP/htm/CP.41.htm, checked 2026-12-04 | Recovery of medical expenses is limited to the amount actually paid or incurred. |
+| Tex. Civ. Prac. & Rem. Code 140.002 | Verified, https://tcss.legis.texas.gov/resources/CP/htm/CP.140.htm, checked 2026-12-04 | Chapter 140 covers insured and self-funded health plans; excludes workers' compensation, Medicare, Medicaid, Medicaid managed care, CHIP and self-funded ERISA plans. |
+| Tex. Civ. Prac. & Rem. Code 140.005 | Verified, same URL, checked 2026-12-04 | With an attorney: payors recover the lesser of one-half the gross recovery or total benefits paid, each less fees and procurement costs under 140.007; made-whole doctrine does not apply. |
 
 ## Texas rules
 

@@ -70,7 +70,7 @@ Calendar entries follow the firm's DCO calculator style: `<Client> - [Deadline] 
 - Certificate of conference: counsel conferred (usually by email) and could not agree; state opposing counsel's position.
 - Proposed order: having considered the motion, responses and argument, the court grants the motion and quashes the DWQ, or limits it to stated terms.
 - File it, serve it on all parties and send it to the vendor before the compliance date (TRCP 176.6(e)); set it for hearing and calendar the hearing.
-- Name: `YY.MM.DD Plf Mtn to Quash & Objections to Def DWQ; <Target>`.
+- Name: `MTD-YY.MM.DD Plf Mtn to Quash & Objections to Def DWQ; <Target>` while it is Claude's draft.
 
 ## 7. After a DWQ is executed
 
@@ -78,7 +78,7 @@ Calendar entries follow the firm's DCO calculator style: `<Client> - [Deadline] 
 2. Update the Subpoena Index (`Received by OC`).
 3. Send the TRCP 203 & 205 request: the party that obtained the production must make it available for inspection and furnish copies on request at the requester's expense (TRCP 205.3(e)); a party receiving a deposition transcript must make it available for inspection and copying (TRCP 203.3(c)). It is not urgent the same day, but it is always done before any deposition, expert designation or expert report. Save the email to the main correspondence folder.
 4. When produced: save the production in the target's production folder as produced; record `Produced by OC` in the Subpoena Index.
-5. Review and index: Chronology (dated events), Discovery Index (party, discovery, date, notes), Med Chron (medical, billing and radiology entries).
+5. Review and index, in `MTD-` copies only: Chronology (dated events) and Discovery Index (party, discovery, date, notes) in the main workbook's copy; Med Chron entries through `ef-medical-chronology`.
 6. Compare with our own records: missing dates of service, providers new to us (order their records; a new provider's CPRC 18.001 affidavit has its own deadline, see `ef-expert-designation`), prior conditions the attorney must know about.
 7. Send to experts and treating doctors who need it and record it in their materials-reviewed list for the next designation supplement.
 8. Supplement our disclosures and discovery responses if the records reveal new people or documents (TRCP 193.5).
@@ -108,7 +108,7 @@ Calendar entries follow the firm's DCO calculator style: `<Client> - [Deadline] 
 
 - **Folder tiers**: (1) issuing party (Plf or Def <name>); (2) entity subpoenaed (the target), holding the NOI, the NOD or COD and everything about that subpoena; (3) a correspondence folder for the vendor and anyone else on that subpoena; (4) a production folder when records come in.
 - **Names** (the "6 number date" first): `YY.MM.DD NOI. <Target> (<record type>). (Order <no.>)`; `YY.MM.DD COD. <Target> (<record type>). (Order <no.>)`; `YY.MM.DD NOD. <Target> (<record type>). (Order <no.>)`. Example: `YY.MM.DD COD. <Carrier> (Ins). (Order <no.>)`.
-- **Emails** (limit emails, TRCP 203 & 205 requests) follow `ef-house-style`: `YY.MM.DD HHMM EF to <Recipient> (<Party>) - <subject>`, e.g. `... - Def DWQ <Target>; TRCP 203 & 205 Request`, saved in the target's correspondence folder and the main correspondence folder.
+- **Emails** (limit emails, TRCP 203 & 205 requests) follow `ef-house-style`: `YY.MM.DD HHMM EF to <Recipient> (<Party>) - <subject>`, e.g. `... - Def DWQ <Target>; TRCP 203 & 205 Request`, saved in the target's correspondence folder and the main correspondence folder; Claude's draft has `MTD-` in front, which the person who sends it removes.
 - `YY.MM.DD` is the document's own date (served, filed or sent), not the day it was saved.
 - **Multi-plaintiff cases**: track each subpoena for the individual plaintiff it concerns, in the folder and in the Subpoena Index.
 - **Subpoena Index** columns, in order: `Party | Subpoena | Date | Waiver | Received by OC | Produced by OC | Notes`. Party = issuing party (and the plaintiff concerned in a multi-plaintiff case); Subpoena = DWQ, SDT or trial subpoena, target, record type, order number; Date = date served; Waiver = "Not waived" unless the attorney approved; Received by OC = date of the COD or NOD; Produced by OC = date the records reached us (or "203/205 requested <date>"); Notes = limit or quash status, agreed terms, indexing done, experts sent.

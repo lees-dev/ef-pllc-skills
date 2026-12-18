@@ -1,6 +1,8 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-deadlines-dco v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-deadlines-dco v0.2.0
 
 # Deadline schedule: {{LAST}}, {{FIRST}}
+
+File name: `MTD-YY.MM.DD Deadlines; {{LAST}}, {{FIRST}}` (the Outlook entries are in the same file)
 
 - Court: {{court}}  |  Discovery level: {{1 / 2 / 3}} ({{source}})
 - Order used: {{DCO title}}, signed {{DATE}} ({{firm file name}}); superseded orders: {{list or none}}
@@ -51,7 +53,7 @@ Every date below is a proposal. **Attorney to confirm each against the court's o
 | Responsible third party motion (Def) | {{DATE}} | CPRC 33.004(a) | trial | trial minus 60 | |
 | {{other: MSJ response, DWQ objections, quash}} | {{DATE}} | {{rule}} | {{trigger}} | {{computation}} | |
 
-## 4. Case Checklist rows (for ef-case-workbook)
+## 4. Case Checklist rows (for the main workbook's `MTD-` copy, `MTD-0 - <Last>, <First>`; ef-case-workbook)
 
 | Case Checklist row | Status | Date | Initials | Notes |
 |---|---|---|---|---|

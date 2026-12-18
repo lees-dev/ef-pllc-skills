@@ -21,7 +21,7 @@ How the firm orders and tracks medical, billing and radiology records, from its 
 - **Enclosures:** the signed HIPAA authorization and the unsigned medical, billing and radiology affidavits for signature by the person preparing the records ("Enclosures: HIPAA, Medical, Billing, and Radiology Affidavits"). Leave out the radiology affidavit only for a provider that takes no images.
 - **Fees:** the firm's letter quotes the electronic-records fee rule enacted by House Bill 4029 (2009), now Health & Safety Code 241.154(b)(3): for records kept and delivered electronically on request, a retrieval or processing fee capped by statute (adjusted for inflation) plus delivery cost. The firm asks for electronic delivery only if the electronic fee does not exceed the paper fee. Section 241.154 binds hospitals; physicians charge under Texas Medical Board rule (Occupations Code 159.008). Never prepay an invoice above the statutory amounts without the attorney's approval; ask for an itemized invoice.
 - **What to ask for:** complete records (not an abstract), the itemized billing statement with CPT codes, payments, adjustments and current balance, and for imaging the reports and the images (CD, flash drive or share link). For a hospital, ask for the ER, admission, nursing, orders, medication administration and discharge records. For a pharmacy, the prescription history.
-- **Naming:** `YY.MM.DD Records Request w Affidavit (M, B, R); {{PROVIDER}}`. Use `(M, B)` or `(B)` when only those were requested. The firm's 964 named requests use this form; variants spell out `(Medical, Billing, Radiology)`.
+- **Naming:** `YY.MM.DD Records Request w Affidavit (M, B, R); {{PROVIDER}}`, with `MTD-` in front while it is Claude's draft. Use `(M, B)` or `(B)` when only those were requested. The firm's 964 named requests use this form; variants spell out `(Medical, Billing, Radiology)`.
 
 ## Follow-up and re-ordering
 
@@ -62,4 +62,4 @@ How the firm orders and tracks medical, billing and radiology records, from its 
 1. Save the notice of intent (NOI); calendar the time to object or quash (a DWQ notice must be served at least 20 days before the deposition, TRCP 200.1(a); a records subpoena to a nonparty needs 10 days' prior notice, TRCP 205.2).
 2. Review the scope; if too broad, write to defense counsel and the vendor to limit it, or move to quash. Save the emails in the DWQ folder and the main Correspondence folder.
 3. When the certificate of delivery (COD) is filed, ask the defense for the records (TRCP 203/205 request) before any deposition, expert designation or expert report.
-4. Index what comes back: Med Chron, discovery index, chronology. Compare it with what the provider sent us; any difference is a gap or an issue.
+4. Index what comes back, in `MTD-` copies only: Med Chron (`ef-medical-chronology`), discovery index, chronology. Compare it with what the provider sent us; any difference is a gap or an issue.

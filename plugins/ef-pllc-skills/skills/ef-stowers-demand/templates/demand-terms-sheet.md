@@ -1,8 +1,8 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-stowers-demand v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-stowers-demand v0.2.0
 
 # Stowers demand terms sheet
 
-<!-- Internal work product. Keep in the matter's Demand folder beside the draft. Every limit, lien and figure cites its source. Blank means "ask"; never fill a blank by assumption. -->
+<!-- Internal work product. File name: `MTD-YY.MM.DD Memo; Stowers Terms Sheet - {{CLIENT_LAST}}`, kept in the matter's Demand folder beside the draft. Every limit, lien and figure cites its source. Blank means "ask"; never fill a blank by assumption. -->
 
 Matter: {{CLIENT_LAST}}, {{CLIENT_FIRST}}        Prepared: {{DATE}}        By: {{NAME}}
 
@@ -56,7 +56,7 @@ Lien term in the demand: firm standard indemnity and settlement-agreement langua
 
 | Item | Figure | Source (Bates) | Checked by |
 |---|---|---|---|
-| Past medical, paid and incurred | | Med Chron / billing | |
+| Past medical, paid and incurred | | billing records, affidavits, EOBs (Bates) | |
 | Future care (life care plan, nominal) | | | |
 | Duration of care (life table edition) | | | |
 | Lost earnings / earning capacity | | | |

@@ -1,14 +1,14 @@
 ---
 name: ef-voir-dire
-description: Use when preparing jury selection for a Texas personal-injury trial: the voir dire outline, panel questions, scaled questions, juror questionnaire, or challenge-for-cause lock-ins.
+description: "Use when preparing jury selection for a Texas personal-injury trial: the voir dire outline, panel questions, scaled questions, juror questionnaire, or challenge-for-cause lock-ins."
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Voir Dire Outline
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the method in the firm's Trial Outline voir dire sheets (structure and generic method only), the main case workbook's Voir Dire sheet, and the recurring headings and questionnaire structure in 320 jury-selection documents across 28 matters.
+> Changelog: 2026-12-18 v0.2.0 - Voir Dire rows go in `MTD-` copies of the main workbook and Trial Outline; defense arguments cite their original source; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; the outline template names the `MTD-` copies its parts go in.
 
 ## What this does
 
@@ -54,14 +54,16 @@ Full method in `references/playbook.md`; questions in `references/question-bank.
 - **Lock in a bias before anyone can rehabilitate it.** Commit the juror to the bias, then to "more than more likely than not", then to "nothing anyone says will change that", then make the challenge.
 - **No commitment to a verdict on the case's facts.** Ask about attitudes and kinds of evidence, not "if the evidence shows X, would you find Y?".
 - **Insurance follows the case type and the limine order.** Never suggest a defendant is insured in a third-party case.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`, `MTD-0 - Trial Outline; <Plaintiff> v. <Defendant>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 
-Fill `templates/voir-dire-outline.md` (main workbook Voir Dire sheet rows, the Trial Outline voir dire sheet, and the cause-challenge log), and `templates/juror-questionnaire.md` when the court allows one. The header reads:
+Fill `templates/voir-dire-outline.md` (Voir Dire sheet rows and the Trial Outline voir dire sheet, each for the firm file's `MTD-` copy, and the cause-challenge log), and `templates/juror-questionnaire.md` when the court allows one. The header reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-voir-dire v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-voir-dire v0.2.0`
 
-Name files the firm's way (`ef-house-style`), for example `YY.MM.DD Plf's Voir Dire Outline` and `YY.MM.DD Plf's Proposed Supplemental Juror Questionnaire`.
+Name files the firm's way (`ef-house-style`), for example `MTD-YY.MM.DD Plf's Voir Dire Outline` and `MTD-YY.MM.DD Plf's Proposed Supplemental Juror Questionnaire`.
 
 ## Verify before you hand it over
 

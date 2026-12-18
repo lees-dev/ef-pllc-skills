@@ -1,14 +1,14 @@
 ---
 name: ef-mediation
-description: Use when preparing a case for mediation: net-to-client scenarios, the confidential mediation statement, client prep, tracking the moves, or drafting the mediated settlement or Rule 11 agreement.
+description: "Use when preparing a case for mediation: net-to-client scenarios, the confidential mediation statement, client prep, tracking the moves, or drafting the mediated settlement or Rule 11 agreement."
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Mediation preparation and agreement
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's mediation spreadsheets (189 across 170 matters), its mediation letters and notes (86 firm drafts across 37 matters), the Economic Damages template, the DCO calculator, the main case workbook's Anchors and Defense Arguments sheets, and CPRC ch. 154.
+> Changelog: 2026-12-18 v0.2.0 - The mediation spreadsheet is drafted in an `MTD-` copy and the damages and reduction sheets are updated by their own skills; the statement cites the records, never the Med Chron or a workbook; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; only the parties and their attorneys sign the agreement; payer payments in the scenarios come from documented reimbursement claims; Paid/Incurred is the 41.0105 ceiling; the scenarios deduct only bills the settlement will pay, never Patient Paid or an unprotected bill, and use the reconciled Paid/Incurred whenever the damages note marks the sheet's not to be relied on; Chapter 140 is recorded as verified in its authorities; the mediation spreadsheet is its own `MTD-` file, never the Economic Damages copy that `ef-economic-damages` owns, and carries that copy's reconciled figures and warnings.
 
 ## What this does
 
@@ -33,13 +33,13 @@ Never assume a limit, an offer, a lien or the client's authority. Missing items 
 ## Steps
 
 1. **Calendar.** Enter the mediation and the reminders (60 and 30 days) the firm's DCO calculator uses, the submission deadline and the client prep meeting.
-2. **Update the numbers.** Bring the Economic Damages and Reduction Requests sheets current; ask for Medicare conditional payment and plan itemizations now if not yet done (`ef-liens-and-reductions`).
-3. **Build the mediation spreadsheet** (`templates/mediation-spreadsheet.md`): the economic damages, then the net to the client at several gross numbers (the demand, a likely middle, the walk-away floor), with the fee at the contract's rate.
-4. **Draft the confidential mediation statement** (`templates/mediation-statement.md`) from the workbook and Med Chron, every fact cited, marked for what the mediator may share.
+2. **Update the numbers.** Have `ef-economic-damages` and `ef-liens-and-reductions` bring the `MTD-` copies of the Economic Damages and Reduction Requests sheets current; ask for Medicare conditional payment and plan itemizations now if not yet done (`ef-liens-and-reductions`).
+3. **Build the mediation spreadsheet** in its own `MTD-` file (`templates/mediation-spreadsheet.md`), never in the Economic Damages copy, which `ef-economic-damages` owns: `MTD-` plus the exact name of the firm's separate mediation spreadsheet if it has one (one that is not the Economic Damages workbook), otherwise `MTD-YY.MM.DD Mediation Spreadsheet; <Last>, <First>`. Take the economic damages from the Economic Damages copy step 2 brought current, with its review note's reconciled figures and not-to-be-relied-on marks, then the net to the client at several gross numbers (the demand, a likely middle, the walk-away floor), with the fee at the contract's rate.
+4. **Draft the confidential mediation statement** (`templates/mediation-statement.md`) using the workbook and Med Chron to find the facts, each fact cited to its original record (document and page, Bates or page:line), never to a workbook or the Med Chron, marked for what the mediator may share.
 5. **Prepare the presentation** if the attorney wants one (PowerPoint, per the General SOP): the rules, the story, the damage model, the anchors.
-6. **Send the client letter and hold the prep meeting** (`templates/client-mediation-letter.md`). Get the client's settlement authority in writing.
+6. **Once the attorney approves the client letter, send it and hold the prep meeting** (`templates/client-mediation-letter.md`). Get the client's settlement authority in writing.
 7. **On the day**, keep the tracker (`templates/mediation-notes.md`): every move in the Plaintiffs | Mid-Point | Defendants table, the defense arguments as relayed, any mediator's proposal and its deadline.
-8. **If it settles**, fill and sign the agreement before leaving (`templates/mediated-settlement-agreement.md`), then hand off to `ef-settlement-distribution`. **If not**, record the impasse, any mediator's proposal, and the follow-up plan (updated demand, Stowers timing, depositions).
+8. **If it settles**, fill in the agreement for the attorney's review (`templates/mediated-settlement-agreement.md`); the parties and their attorneys sign it before leaving, never you; then hand off to `ef-settlement-distribution`. **If not**, record the impasse, any mediator's proposal, and the follow-up plan (updated demand, Stowers timing, depositions).
 
 ## Playbook
 
@@ -51,20 +51,23 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **The damage model.** Documents, losses, witnesses, story (General SOP): every number in the statement traces to a record, and the non-economic number is tied to anchors from the evidence.
 - **Know their arguments.** Answer each item on the Defense Arguments sheet, with the record that answers it.
 - **Confidential means confidential.** Communications in the mediation are confidential and not admissible (CPRC 154.073); the mediator shares only what we authorize (154.053). Mark every document.
-- **Sign before you leave.** A settlement is written and signed at the table, with every essential term (TRCP 11; CPRC 154.071).
+- **Sign before you leave.** A settlement is written and signed at the table by the parties and their attorneys, with every essential term (TRCP 11; CPRC 154.071).
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Work in a copy beside the firm's separate mediation spreadsheet, named `MTD-` plus its exact file name, or with none, in `MTD-YY.MM.DD Mediation Spreadsheet; <Last>, <First>`; if that file exists, ask before replacing it. Never write in the Economic Damages or Reduction Requests copies: they belong to their own skills. Never cite an `MTD-` file.
+- **Nothing goes out until the attorney approves it.** You draft; a person sends, serves or files only after the attorney approves. You never sign: the attorney or the firm's authorized signer signs for the firm, and the client or custodian signs their own part.
 
 ## Output
 
 Fill the templates the step calls for. Every draft is headed:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.2.0`
 
-The mediation statement also carries `CONFIDENTIAL MEDIATION COMMUNICATION - CPRC 154.073 - FOR THE MEDIATOR ONLY` unless the attorney marks parts shareable. Name files the firm's way (`ef-house-style`), for example `YY.MM.DD Ltr to Mediator; Confidential Mediation Statement` and `YY.MM.DD Ltr to Client; Mediation`.
+The mediation statement also carries `CONFIDENTIAL MEDIATION COMMUNICATION - CPRC 154.073 - FOR THE MEDIATOR ONLY` unless the attorney marks parts shareable. Name files the firm's way (`ef-house-style`), for example `MTD-YY.MM.DD Ltr to Mediator; Confidential Mediation Statement` and `MTD-YY.MM.DD Ltr to Client; Mediation`.
 
 ## Verify before you hand it over
 
 - The date, time, place or link, and the deadlines match the order or the mediator's notice exactly.
-- Every fact in the statement cites its source (document and page, Bates number, or deposition page:line). Every number ties to the Economic Damages or mediation spreadsheet.
+- Every fact in the statement cites its source (document and page, Bates number, or deposition page:line). Every number cites its bill, EOB, payoff letter, invoice or exhibit by document and page or Bates; the Economic Damages and mediation spreadsheets are calculation aids, never the source.
 - The net-to-client arithmetic is recomputed at each scenario, with the fee rate and expense order from the contract.
 - Nothing in a client letter or a shareable section states a fact or number the attorney has not approved; nothing from another matter, and no other case's verdict or settlement named.
 - Every authority is verified in `references/authorities.md` or marked `[UNVERIFIED]`.

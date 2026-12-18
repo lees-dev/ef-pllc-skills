@@ -2,17 +2,17 @@
 name: ef-discovery-requests
 description: Use when drafting the firm's written discovery to a defendant in a Texas injury case (interrogatories, requests for production, requests for admission), or logging the responses.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Written discovery to defendants
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's own discovery sets (643 Word drafts across 80 matters; 132 interrogatory, 146 production and 118 admission sections measured across 60-63 matters), the Disc'y and General SOPs, the Case Checklist, Discovery Index and Written Discovery Review sheets of the main case workbook, and the DCO date calculator.
+> Changelog: 2026-12-18 v0.2.0 - Discovery Index and review rows go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; Written Discovery Review rows quote the served text word for word, as ef-motion-to-compel needs; In re CSX and Marino v. King carry `[UNVERIFIED]`, and Marino's bad-faith exception is stated.
 
 ## What this does
 
-Drafts EF PLLC's first set of written discovery to each defendant: one combined document titled "Plaintiff's First Set of Interrogatories, Requests for Production, and Requests for Admission to Defendant ___", with the firm's instructions, ESI protocol, definitions, Rule 193.7 notice, and the standard requests for that defendant type (driver, employer or motor carrier, premises owner or occupier, rideshare driver). Then it logs service in the Discovery Index and, when responses arrive, builds the Written Discovery Review ("Discovery Analysis: Strike and Compel") sheet.
+Drafts EF PLLC's first set of written discovery to each defendant: one combined document titled "Plaintiff's First Set of Interrogatories, Requests for Production, and Requests for Admission to Defendant ___", with the firm's instructions, ESI protocol, definitions, Rule 193.7 notice, and the standard requests for that defendant type (driver, employer or motor carrier, premises owner or occupier, rideshare driver). Then it logs service in the Discovery Index of the main workbook's `MTD-` copy and, when responses arrive, builds the Written Discovery Review ("Discovery Analysis: Strike and Compel") sheet.
 
 It does not draft the plaintiff's own disclosures or responses, deposition notices, subpoenas or motions to compel. Petitions are `ef-original-petition`; names and folders follow `ef-house-style`.
 
@@ -40,26 +40,28 @@ Never assume a date, a name or a level. Put anything unconfirmed under Open item
 6. **Fix the known errors** in the firm's bank (`references/playbook.md`, section 7), including the removed federal rule the old set still cites.
 7. **Verify** (below) and list the Open items.
 8. **After attorney approval**: serve on all parties of record by e-service or email (TRCP 191.5, 21a); do not file (191.4); save the served set and proof of service to the Discovery folder; add the Discovery Index row; calendar the response date. Use `templates/tracking-and-review.md`.
-9. **When responses arrive**, build the Written Discovery Review block for that party and response, flag objections to compel or strike, deemed admissions and withheld material, and send the list to the attorney.
+9. **When responses arrive**, build the Written Discovery Review block for that party and response (the served request, objections and response word for word in their columns, summaries only in Notes/Analysis), flag objections to compel or strike, deemed admissions and withheld material, and send the list to the attorney.
 
 ## Playbook
 
 The full rules are in `references/playbook.md`; the instruction and definition blocks in `references/instructions-definitions.md`. Never miss these:
 
-- **One combined set per defendant.** TRCP 192.2(b) lets the forms be combined; the firm always does. File name: `YY.MM.DD Plf's 1st ROG, RFP, and RFA to <Def>`.
+- **One combined set per defendant.** TRCP 192.2(b) lets the forms be combined; the firm always does. Draft file name: `MTD-YY.MM.DD Plf's 1st ROG, RFP, and RFA to <Def>`.
 - **Keep the firm's instruction that asks counsel to call instead of objecting** ("If you have any objections such as vague, overbroad, etc., please do not object. Instead, call me ...", in sets from 59 matters). It sets up the conference record a motion to compel needs.
 - **Specify the ESI form.** TRCP 196.4 requires the request to name the form; the firm's native-format protocol does that. Keep it in every set.
-- **Ten-year default period** for document requests unless a request says otherwise; narrower windows for logs and data (bank). Overbroad periods invite objections (In re CSX Corp.).
+- **Ten-year default period** for document requests unless a request says otherwise; narrower windows for logs and data (bank). Overbroad periods invite objections (In re CSX Corp. [UNVERIFIED]: the citation is confirmed, the point is not).
 - **Interrogatories under oath.** Attach the verification page (197.2(d)); an unsworn declaration under CPRC 132.001 also works.
-- **Requests for admission fix facts, not the verdict.** Venue, jurisdiction, correct name, employment, course and scope, equipment present, statements taken, insurance. The firm's "admit you were negligent" requests are served too, but a deemed admission on the merits will not survive (Marino v. King); never build the case on them.
+- **Requests for admission fix facts, not the verdict.** Venue, jurisdiction, correct name, employment, course and scope, equipment present, statements taken, insurance. The firm's "admit you were negligent" requests are served too, but a merits-preclusive deemed admission cannot stand absent flagrant bad faith or callous disregard for the rules (Marino v. King [UNVERIFIED]: the citation is confirmed, the point is not); never build the case on them.
 - **No discovery of testifying experts by request.** Rule 195.1 limits that to disclosures, reports and depositions. Ask only about consulting experts whose work a testifying expert reviewed (192.3(e)).
 - **Track every set.** Discovery Index row on service; response due 30 days after service (plus 3 days if served by mail); Written Discovery Review on receipt.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
 
 ## Output
 
 Fill `templates/discovery-set.md` for each defendant and `templates/tracking-and-review.md` for the log and review. The first line reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.2.0`
 
 ## Verify before you hand it over
 
@@ -69,6 +71,7 @@ Fill `templates/discovery-set.md` for each defendant and `templates/tracking-and
 - No request seeks testifying-expert discovery outside Rule 195; no request cites a removed rule (49 C.F.R. § 391.27).
 - Each statute, rule and case is listed as verified in `references/authorities.md` or marked `[UNVERIFIED]`. No invented citation, pin cite or quotation.
 - Response date computed from the service date and method (TRCP 4, 21a).
+- Written Discovery Review rows quote the served request, objections and response word for word; nothing is paraphrased outside Notes/Analysis.
 - Nothing from another matter: no other client's names, vehicles, facts or request wording tied to another case.
 
 ## Open items for attorney review

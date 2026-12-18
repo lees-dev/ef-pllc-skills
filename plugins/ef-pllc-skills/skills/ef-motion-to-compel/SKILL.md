@@ -1,14 +1,14 @@
 ---
 name: ef-motion-to-compel
-description: Use when a defendant's discovery responses or disclosures are late, evasive or full of objections: review sheet, deficiency letter, motion to compel and strike objections, proposed order, NOH/NOS.
+description: "Use when a defendant's discovery responses or disclosures are late, evasive or full of objections: review sheet, deficiency letter, motion to compel and strike objections, proposed order, NOH/NOS."
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Motion to Compel and to Strike Objections
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from 125 of the firm's motion-to-compel drafts across 21 matters, its deficiency letters, proposed orders and notices, the Written Discovery Review sheet and the Pleadings SOP.
+> Changelog: 2026-12-18 v0.2.0 - Discovery Index, review sheet and Pleadings Index rows go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; review-sheet rows already present are checked against the served documents and rebuilt if they paraphrase.
 
 ## What this does
 
@@ -28,15 +28,15 @@ Never assume a date, a conference that did not happen, or that a document exists
 
 ## Steps
 
-1. **Log and calendar.** Enter the response in the Discovery Index (`Party | Discovery | Date | Notes`). If no response came by the due date, note that objections are waived (Rule 193.2(e)) and unanswered RFAs are deemed admitted (Rule 198.2(c)): those are used, not compelled. A deemed admission of a non-merits fact may be used; one that would decide the merits supports summary judgment or trial only with evidence of flagrant bad faith or callous disregard for the rules (Marino v. King, `[UNVERIFIED]`); the attorney decides.
-2. **Build the review sheet** (`templates/written-discovery-review.md`): one row per request under the section row `[Party] [Written Response] [Date of Response]`, every column filled, each row coded from `references/review-codes.md`, and Hot (Y/N) with a reason for the requests that matter to liability or damages.
+1. **Log and calendar.** Enter the response in the Discovery Index of the `MTD-` copy of the main workbook (`Party | Discovery | Date | Notes`). If no response came by the due date, note that objections are waived (Rule 193.2(e)) and unanswered RFAs are deemed admitted (Rule 198.2(c)): those are used, not compelled. A deemed admission of a non-merits fact may be used; one that would decide the merits supports summary judgment or trial only with evidence of flagrant bad faith or callous disregard for the rules (Marino v. King, `[UNVERIFIED]`); the attorney decides.
+2. **Build the review sheet** in that `MTD-` copy (`templates/written-discovery-review.md`): one row per request under the section row `[Party] [Written Response] [Date of Response]`, every column filled, each row coded from `references/review-codes.md`, and Hot (Y/N) with a reason for the requests that matter to liability or damages.
 3. **Rank.** Lead with the Hot rows and the clean wins (no answer, waived objections, privilege objected to instead of withheld, missing disclosures, documents shown to exist). Drop rows the firm would lose at a Rule 193.4 hearing.
-4. **Send the deficiency letter** (`templates/deficiency-letter.md`): grouped Rogs, RFP, RFA, request by request, each with the defect, the rule and the cure, a date to respond, and an offer of a call. Then call. Record every attempt.
+4. **Once the attorney approves and signs it, send the deficiency letter** (`templates/deficiency-letter.md`): grouped Rogs, RFP, RFA, request by request, each with the defect, the rule and the cure, a date to respond, and an offer of a call. Then the attorney, or the person the attorney names, calls. Record every attempt.
 5. **Narrow.** Update the sheet with what the defendant agreed, amended or produced; confirm agreements in writing (Rule 11) and keep only what is still in dispute.
 6. **Draft the motion** (`templates/motion-to-compel.md`): opening summary, Evidence (exhibit list), Facts, Discovery Issues (request by request), The Court Should Grant Plaintiff's Motion to Compel (the law), Conclusion with specific relief, signature, Certificate of Conference, Certificate of Service.
 7. **Draft the PO** (`templates/proposed-order.md`) as a separate instrument (Local Rule 3.3.1) that orders exactly what the motion asks, with day counts and the fee amount left for the attorney.
 8. **Choose hearing or submission** with the attorney and draft the NOH or NOS (`templates/notice.md`). Fees under Rule 215.1(d) need an opportunity for hearing; contested privilege needs evidence (Rule 193.4(a)).
-9. **File per the Pleadings SOP.** E-file; save the e-filing of the motion, PO and NOH/NOS to `0 - E-File & E-Service`; calendar the setting and the response date; calendar a follow-up; save the file-stamped (FS) copy to the main Pleadings folder; update the Pleadings Index.
+9. **After the attorney approves and signs the motion, PO and notice, file per the Pleadings SOP.** E-file; save the e-filing of the motion, PO and NOH/NOS to `0 - E-File & E-Service`; calendar the setting and the response date; calendar a follow-up; save the file-stamped (FS) copy to the main Pleadings folder; update the Pleadings Index in the `MTD-` copy.
 10. **After the ruling.** Calendar the compliance date in the order (or 30 days after an overruled objection, Rule 193.4(b)); review the new production against the sheet; non-compliance goes to the attorney for Rule 215.2(b).
 
 ## Playbook
@@ -51,14 +51,17 @@ The full list is in `references/playbook.md`. Never miss these:
 - **Disclosures are compelled without objection.** No objection or work-product assertion is allowed to a required disclosure (Rule 194.5); the firm's "Motion to Compel TRCP 194 Required Disclosures" is its most repeated compel motion.
 - **RFAs are not compelled.** Move to determine the sufficiency of the answers (Rule 215.4(a)).
 - **Redact filed exhibits.** Responses and records attached to a motion are filed; redact sensitive data (Rule 21c), including minors' names, birth dates and home addresses.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
+- **Nothing goes out until the attorney approves it.** You draft; a person sends, serves or files only after the attorney approves. You never sign: the attorney or the firm's authorized signer signs for the firm, and the client or custodian signs their own part.
 
 ## Output
 
 Fill `templates/written-discovery-review.md`, `templates/deficiency-letter.md`, `templates/motion-to-compel.md`, `templates/proposed-order.md` and `templates/notice.md`. Every draft is headed:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-motion-to-compel v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-motion-to-compel v0.2.0`
 
-File names (see ef-house-style): `YY.MM.DD Plf's MTC {{Subject}}`, `YY.MM.DD [Proposed] Order re Plf's MTC {{Subject}}`, `YY.MM.DD - NOH; Plf's MTC {{Subject}}` or `YY.MM.DD - NOS; Plf's MTC {{Subject}}`. A defendant-proposed order is saved with `[Def Proposed]` after the date.
+File names (see ef-house-style): `MTD-YY.MM.DD Plf's MTC {{Subject}}`, `MTD-YY.MM.DD [Proposed] Order re Plf's MTC {{Subject}}`, `MTD-YY.MM.DD - NOH; Plf's MTC {{Subject}}` or `MTD-YY.MM.DD - NOS; Plf's MTC {{Subject}}`. Staff save a defendant-proposed order with `[Def Proposed]` after the date.
 
 ## Verify before you hand it over
 

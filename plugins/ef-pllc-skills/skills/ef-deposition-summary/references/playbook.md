@@ -36,7 +36,7 @@ The firm's own summaries follow one shape; keep it.
 8. `Pg : Line | Summary` table in transcript order.
 9. Open items for attorney review.
 
-The firm has said it would rather keep deposition summaries in Excel, with hyperlinks to the exhibits and to the page references. So the Pg : Line table has fixed columns (Pg : Line, Topic, Testimony, Exhibit, Link) and pastes straight into a sheet; fill Link with the path or anchor the matter file supports, or leave it blank.
+The firm has said it would rather keep deposition summaries in Excel, with hyperlinks to the exhibits and to the page references. So the Pg : Line table has fixed columns (Pg : Line, Topic, Testimony, Exhibit, Link) and pastes straight into a new sheet or an `MTD-` copy, never into a firm workbook; fill Link with the path or anchor the matter file supports, or leave it blank.
 
 ### Section rules by deponent type
 
@@ -94,15 +94,15 @@ Columns, in order: `Party Noticing | Deponent | Date | Affiliation | Notes`.
 - Party Noticing: `Plf`, `Def (<short name>)` or `X-NOD` when cross-noticed.
 - Date: date the deposition was taken (from the transcript, not the notice).
 - Affiliation: the party or entity the deponent is tied to and role (e.g. `Def employee - driver`, `Treating - orthopedics`, `Plf retained - life care planner`).
-- Notes: mode; volumes and pages; read-and-sign status and errata due date; summary file name; the two or three most important cited points; follow-ups.
+- Notes: mode; volumes and pages; read-and-sign status and errata due date; the transcript's file name; the two or three most important points, each cited by page:line; follow-ups; and, last and labelled as a locator, not a source, the draft summary's current `MTD-` name. Never assume the summary has been approved or renamed.
 
 ### Witness Index (main workbook, sheet "Witness Index")
 
 Columns: `Photo | Name | Affiliation | Role | References | Deposed | Disclosed? | Subpoena Range? (Tex -150 miles) (Fed - 100 miles) | Notes`; the Notes column carries the sub-heading `Potential Admissions`.
 
-- Set `Deposed` to `Y - <date>` and add the summary file to `References`.
+- Set `Deposed` to `Y - <date>`, and add to `References` the transcript (file name and page:line) and any exhibit the witness discussed (Bates, or exhibit number and page). The summary never goes in `References`: it is an `MTD-` draft, not a source.
 - Under Potential Admissions, one short line per admission with its cite. Do not change `Disclosed?` or `Subpoena Range?` here; those come from disclosures and `ef-dwq-subpoenas`.
-- Add any new person named in the testimony as a new row with `References` = the cite where they are named.
+- Add any new person named in the testimony as a new row with `References` = the transcript and the page:line where they are named.
 
 ### Deposition designation candidates (Pretrial Outline, sheet 1 or 9)
 
@@ -119,6 +119,6 @@ Sheet title: `Plf's Deposition Designations - <Deponent>` (sheet 1) or `Def's De
 
 ## 12. File handling
 
-- Save as `YY.MM.DD Deposition Summary; <Deponent> (Depo <date>)` in the deposition's folder. Per `ef-house-style`, `YY.MM.DD` is the summary's own date; the deposition date goes in the detail. Keep the transcript, exhibits and summary together.
-- Update the Deposition Index and Witness Index the same day ("clean station").
+- Save as `MTD-YY.MM.DD Deposition Summary; <Deponent> (Depo <date>)` in the deposition's folder; a person removes `MTD-` when the attorney approves it. Per `ef-house-style`, the date is the summary's own; the deposition date goes in the detail. Keep the transcript, exhibits and summary together.
+- Update the Deposition Index and Witness Index in the `MTD-` copy the same day ("clean station"), citing the transcript and exhibits; the summary appears only as the labelled locator in the Deposition Index Notes.
 - If the summary is shared outside the firm (an expert, co-counsel), check `ef-confidentiality-privilege` first; the summary is work product.

@@ -1,10 +1,10 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-18001-affidavits v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-18001-affidavits v0.2.0
 
 # Counteraffidavit review and response
 
 ## Part 1. Review memo (internal, work product)
 
-File name: `YY.MM.DD Memo; Review of Def Counteraffidavit ({{COUNTERAFFIANT}}) - {{LAST}}`
+File name: `MTD-YY.MM.DD Memo; Review of Def Counteraffidavit ({{COUNTERAFFIANT}}) - {{LAST}}`
 
 | Question | Answer | Source |
 |---|---|---|
@@ -24,7 +24,7 @@ If partial: prepare the redacted itemized statement (controverted items removed,
 
 ## Part 2. Motion to strike (outline, the firm's structure, current law)
 
-File name: `YY.MM.DD Plf Mtn to Strike Def Counteraffidavit; {{COUNTERAFFIANT}}`
+File name: `MTD-YY.MM.DD Plf Mtn to Strike Def Counteraffidavit; {{COUNTERAFFIANT}}`
 
 ```
 PLAINTIFF'S MOTION TO STRIKE COUNTER-AFFIDAVIT OF {{COUNTERAFFIANT}}

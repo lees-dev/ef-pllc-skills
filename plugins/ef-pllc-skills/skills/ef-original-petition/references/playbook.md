@@ -106,7 +106,7 @@ The firm amends often: 51 amended-petition drafts across 13 matters (25 first, 1
 2. Save the e-filing (envelope and confirmation) to `0 - E-File & E-Service`; with a motion, also the proposed order and the notice of hearing.
 3. Calendar what was filed, as appropriate; calendar follow-up.
 4. Save the **file-stamped** copy to the main Pleadings folder. "FS" is never written into the name, because file-stamped copies are the only ones kept there.
-5. Add a row to the main case workbook's **Pleadings Index** sheet: `Party | Pleading | Date | Notes`.
+5. Add a row to the **Pleadings Index** sheet of the main workbook's `MTD-` copy (`MTD-0 - <Last>, <First>`): `Party | Pleading | Date | Notes`.
 6. Request citations and arrange service; when service is done, file the return (Case Checklist: "Service on Defendant Accomplished?", "Return of Service Filed?").
 7. Calendar the answer date (10:00 a.m. on the Monday after 20 days from service, TRCP 99(b)) and, once an answer arrives, the initial disclosures due 30 days after the first answer or general appearance (194.2(a)). When the answer arrives, enter opposing counsel on the docket sheet, fax sheet, court letter and style (Case Checklist).
 8. Calendar names follow the DCO calculator: `<Client> - [Deadline] <Event>` and `<Client> - [Reminder; N Days] <Event>`.

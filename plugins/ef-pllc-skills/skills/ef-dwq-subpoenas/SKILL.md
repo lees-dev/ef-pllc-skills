@@ -2,13 +2,13 @@
 name: ef-dwq-subpoenas
 description: Use when a DWQ notice of intent, vendor waiver, subpoena or certificate/notice of delivery arrives in an EF PLLC matter, or the firm must issue a DWQ to a provider or a witness subpoena.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # DWQs and Subpoenas
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's DWQ SOP, the main case workbook (Subpoena Index, Witness Index), 138 firm drafts across 25 matters (63 on quashing), 1,887 notices, DWQs and delivery certificates across 65 matters, and the TRCP and CPRC texts.
+> Changelog: 2026-12-18 v0.2.0 - Subpoena Index, Discovery Index and Chronology rows go in the main workbook's `MTD-` copy, and Med Chron entries go to ef-medical-chronology; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; the review memo, limit email, records request and witness subpoena templates give their `MTD-` file names; a received NOI or COD keeps the firm's name.
 
 ## What this does
 
@@ -33,25 +33,25 @@ Never assume a service date, a deposition date or an order number. Put anything 
 
 **A. Defense NOI or vendor waiver request arrives**
 
-1. Save it to the DWQ folder: issuing party, then entity subpoenaed (the target), then the NOI. Name it `YY.MM.DD NOI. <Target> (<record type>). (Order <no.>)`.
+1. Save it to the DWQ folder: issuing party, then entity subpoenaed (the target), then the NOI. Name the received NOI `YY.MM.DD NOI. <Target> (<record type>). (Order <no.>)`.
 2. Do not sign the waiver of notice and do not order copies on the vendor's form. The firm almost never waives; a waiver request is treated as notice that the defense intends to subpoena the target.
 3. Calendar, the same day: objections to the direct questions and our cross-questions due 10 days after service (TRCP 200.3(b)), entered as the SOP's "deadline to quash" unless the attorney sets another; and the deposition date in the notice (at least 20 days after service, TRCP 200.1(a)), the outer limit for a motion for protection (TRCP 176.6(e), 192.6(a)). Add 3 days if served by mail (TRCP 21a); compute under TRCP 4.
 4. Review the request to limit or quash with `references/playbook.md` section 3 (target, time period, record types, privacy, duplication, discovery period, form). Write the review in `templates/defense-dwq.md`.
-5. **Limit**: email defense counsel and the vendor (`templates/defense-dwq.md`, limit email): we object, the vendor holds until counsel confer or the court rules, here is the limit we will accept. Save the email in the DWQ folder and the main correspondence folder. If counsel agree, confirm the terms in writing and let the DWQ go forward as limited.
-6. **Quash**: draft the motion to quash and for protection, certificate of conference and proposed order (`templates/motion-to-quash.md`); file and serve it on all parties and the vendor before compliance; set it for hearing.
-7. Add the Subpoena Index row (`templates/subpoena-index.md`).
+5. **Limit**: once the attorney approves it, email defense counsel and the vendor (`templates/defense-dwq.md`, limit email): we object, the vendor holds until counsel confer or the court rules, here is the limit we will accept. Save the email in the DWQ folder and the main correspondence folder. If counsel agree, confirm the terms in writing and let the DWQ go forward as limited.
+6. **Quash**: draft the motion to quash and for protection, certificate of conference and proposed order (`templates/motion-to-quash.md`); once the attorney approves and signs it, file and serve it on all parties and the vendor before compliance; set it for hearing.
+7. Add the Subpoena Index row in the main workbook's `MTD-` copy (`templates/subpoena-index.md`).
 
 **B. Certificate or notice of delivery arrives (executed DWQ)**
 
-1. Download it from the e-file notification (or other transmission) and save it in the target's folder as `YY.MM.DD COD. <Target> (<record type>). (Order <no.>)`, or `NOD` when the vendor titles it a notice of delivery.
-2. Update the Subpoena Index: date the issuing party received the records.
-3. Request the records from the issuing party under TRCP 203 and 205 by email (`templates/defense-dwq.md`, records request) and save the email to the main correspondence folder. It need not go out the same day, but it always goes out before any deposition, expert designation or expert report.
-4. When the records come: save them as produced, review them, and index them in the Chronology, the Discovery Index and the Med Chron. Compare them with our records: gaps, providers we did not know, and records our experts have not seen. Send them to every expert and treating doctor who needs them (`ef-expert-designation`), and supplement our disclosures if they reveal a new provider or witness (TRCP 193.5).
+1. Download it from the e-file notification (or other transmission) and save the received certificate in the target's folder as `YY.MM.DD COD. <Target> (<record type>). (Order <no.>)`, or `NOD` when the vendor titles it a notice of delivery.
+2. Update the Subpoena Index in the `MTD-` copy: date the issuing party received the records.
+3. Once the attorney approves it, request the records from the issuing party under TRCP 203 and 205 by email (`templates/defense-dwq.md`, records request) and save the email to the main correspondence folder. It need not go out the same day, but it always goes out before any deposition, expert designation or expert report.
+4. When the records come: save them as produced, review them, and index them in the Chronology and the Discovery Index of the main workbook's `MTD-` copy; hand the medical, billing and radiology records to `ef-medical-chronology` for the Med Chron's `MTD-` copy. Compare them with our records: gaps, providers we did not know, and records our experts have not seen. With the attorney's approval, send them to every expert and treating doctor who needs them (`ef-expert-designation`), and supplement our disclosures if they reveal a new provider or witness (TRCP 193.5).
 
 **C. The firm issues a DWQ to a provider**
 
 1. One DWQ per provider per record type (M, B or R), each with its own vendor order number. Draft the direct questions from `templates/firm-dwq.md` (custodian foundation; billing amounts paid and incurred).
-2. Serve the NOI with the questions on the witness and all parties at least 20 days before the deposition, inside the discovery period, and deliver notice and questions to the deposition officer (TRCP 200.1(a)). Calendar the 10-day window for the defense's objections and cross-questions.
+2. Once the attorney approves and signs it, serve the NOI with the questions on the witness and all parties at least 20 days before the deposition, inside the discovery period, and deliver notice and questions to the deposition officer (TRCP 200.1(a)). Calendar the 10-day window for the defense's objections and cross-questions.
 3. On delivery: save, index, produce to the other parties on request (TRCP 205.3(e)), and decide with the attorney whether the records also need a CPRC 18.001 affidavit or a TRE 902(10) business-records affidavit.
 
 **D. The firm issues a witness or trial subpoena**
@@ -68,12 +68,15 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Every executed DWQ gets a TRCP 203/205 request** before the next deposition, expert designation or expert report. The goal is no gaps: everyone, experts included, works from complete information.
 - **Every subpoena is a row in the Subpoena Index**, per plaintiff in a multi-plaintiff case.
 - **The firm's names and folders** (issuing party, then target, then correspondence and production) are not optional.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
+- **Nothing goes out until the attorney approves it.** You draft; a person sends, serves or files only after the attorney approves. You never sign: the attorney or the firm's authorized signer signs for the firm, and the client or custodian signs their own part.
 
 ## Output
 
 Fill the template for the task: `templates/defense-dwq.md` (review memo, limit email, records request), `templates/motion-to-quash.md`, `templates/firm-dwq.md`, `templates/witness-subpoena.md`, and always `templates/subpoena-index.md`. Each starts with:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.2.0`
 
 ## Verify before you hand it over
 

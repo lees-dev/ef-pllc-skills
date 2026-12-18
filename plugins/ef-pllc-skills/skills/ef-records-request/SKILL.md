@@ -1,14 +1,14 @@
 ---
 name: ef-records-request
-description: Use when ordering or tracking a client's medical, billing or radiology records (M, B, R Recs): records requests, HIPAA authorizations, the provider list and status chart, follow-ups and re-orders.
+description: "Use when ordering or tracking a client's medical, billing or radiology records (M, B, R Recs): records requests, HIPAA authorizations, the provider list and status chart, follow-ups and re-orders."
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Records requests (M, B, R Recs)
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's records-request letters and authorizations (810 documents across 90 matters), its request and received-records file names (964 requests in 64 matters; 4,410 received records in 100 matters), the Medical Provider List and Status chart (197 sheets in 157 matters), the Case Checklist and Client Evidence Checklist, the DWQ SOP, and HIPAA and Texas records law verified 2026-12-04.
+> Changelog: 2026-12-18 v0.2.0 - The provider list is drafted in an `MTD-` copy beside the firm's chart; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; the authorization and provider-chart templates give their `MTD-` file names.
 
 ## What this does
 
@@ -28,15 +28,15 @@ Gather these. If one is missing, ask; do not send a request without the signed a
 
 ## Steps
 
-1. **Build or update the provider list** (`templates/provider-list-status.md`): one row per provider, with its contact block and status of treatment.
+1. **Build or update the provider list** in an `MTD-` copy beside the firm's chart: copy the firm's current file for an update, the blank template for a new one (`templates/provider-list-status.md`): one row per provider, with its contact block and status of treatment.
 2. **Prepare each request package** (`templates/records-request-letter.md`): the letter to the custodian of records, the signed HIPAA authorization, and the three unsigned custodian affidavits (medical, billing, radiology) from ef-18001-affidavits. Ask for the records electronically, but only if the electronic fee does not exceed the paper fee.
-3. **Send it** by the provider's stated channel (fax, email, portal or mail) and keep the transmission proof. Name the request `YY.MM.DD Records Request w Affidavit (M, B, R); {{PROVIDER}}` and save it in `M, B, & R Records`; save the cover correspondence in the main Correspondence folder too.
+3. **Once the attorney approves the package, send it** by the provider's stated channel (fax, email, portal or mail) and keep the transmission proof. The request's draft is `MTD-YY.MM.DD Records Request w Affidavit (M, B, R); {{PROVIDER}}`; the person who sends it removes the prefix and saves it in `M, B, & R Records`; save the cover correspondence in the main Correspondence folder too.
 4. **Log it** on the chart: Date Ordered, and in Comments About Order / What was Ordered the record types, date range and channel.
 5. **Follow up** when the statutory response time has run (15 days for a hospital after request and payment; 15 business days for a physician), then by phone and in writing; log each contact in Comments.
 6. **Receive and name** each production: `DOS {{FIRST}}-{{LAST}} M. {{PROVIDER}}. Aff ({{YY.MM.DD}}) ({{N}} pg)`, `... B. {{PROVIDER}}. Aff (...) (... pg). ${{AMOUNT}}`, `... R. {{PROVIDER}}. ...`; `No Aff.` when no affidavit came back. Log Date Billing / Medical Records Rx'd and Admis. or Inadmis.
 7. **Check for gaps** (Playbook) and order what is missing, including new providers named in the records.
 8. **Re-order every 30 days while the client is still treating** (Case Checklist), and once more when treatment ends, asking for records "from the last date received to present".
-9. **Produce and distribute**: Bates-label and produce to the defense (TRCP 194.2(b)(10), supplement under 193.5), send to the experts, and log Produced in Disc. and Produced to Expert. Hand affidavit status to ef-18001-affidavits.
+9. **Once the attorney approves, produce and distribute**: Bates-label and produce to the defense (TRCP 194.2(b)(10), supplement under 193.5), send to the experts, and log Produced in Disc. and Produced to Expert. Hand affidavit status to ef-18001-affidavits.
 10. **Report** status and gaps to the attorney (`templates/provider-list-status.md`, status report).
 
 ## Playbook
@@ -49,12 +49,15 @@ Full rules in `references/playbook.md`. Never miss these:
 - **The chart is the truth.** Every request, follow-up, receipt, production and affidavit is logged on the provider's row the day it happens. If it is not on the chart, it did not happen.
 - **Authorizations are checked before use.** The HIPAA must have all the federal core elements and statements (45 CFR 164.508(c)), be signed and dated by the right person, and be unexpired. Psychotherapy notes need their own authorization.
 - **Watch the defense's subpoenas.** A defense DWQ or subpoena to our client's provider is reviewed at once for scope (limit or quash), and once delivered, the firm asks for a copy (TRCP 203/205 request) before depositions and expert reports, then indexes it.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Work in a copy beside the firm's Provider List & Status file, named `MTD-` plus its exact file name; if that copy exists, ask before replacing it. Never cite an `MTD-` file.
+- **Nothing goes out until the attorney approves it.** You draft; a person sends, serves or files only after the attorney approves. You never sign: the attorney or the firm's authorized signer signs for the firm, and the client or custodian signs their own part.
 
 ## Output
 
 Fill `templates/records-request-letter.md` (one per provider), `templates/hipaa-authorization.md` (when a new authorization is needed) and `templates/provider-list-status.md` (the chart and the status report). Each draft is headed:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-records-request v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-records-request v0.2.0`
 
 The chart is a workbook sheet titled `Medical Provider List and Status Chart`; keep its columns exactly as the template lists them.
 

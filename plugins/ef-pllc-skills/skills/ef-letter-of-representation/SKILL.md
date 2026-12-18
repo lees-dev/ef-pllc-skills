@@ -1,14 +1,14 @@
 ---
 name: ef-letter-of-representation
-description: Use when a new injury case needs its opening letters: representation (LOR) to carriers, PIP/UM claim, preservation (spoliation), notice to possible defendants, or a declarations-page request.
+description: "Use when a new injury case needs its opening letters: representation (LOR) to carriers, PIP/UM claim, preservation (spoliation), notice to possible defendants, or a declarations-page request."
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Letters of representation, notice and preservation
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from 344 firm letters of representation across 92 matters (plus 167 in completed cases and 111 Forms), 153 preservation letters across 35 matters, 66 PIP and policy-limit letters across 20 matters, the firm's notice letters, and the Case Checklist's Pre-Litigation block.
+> Changelog: 2026-12-18 v0.2.0 - Case Checklist and insurance entries go in an `MTD-` copy, never the firm's workbook; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval.
 
 ## What this does
 
@@ -39,7 +39,7 @@ Stop and ask the attorney before sending a governmental notice when the incident
 ## Steps
 
 1. **List the recipients** from the crash report, questionnaire and intake memo: every driver, owner, employer and motor carrier; every carrier on both sides; anyone holding video or physical evidence; any governmental unit. Fill the recipient table in the open items.
-2. **Send the evidence letters first.** Preservation goes the same day the firm is retained for anything that can be lost: vehicles before salvage, event-data recorders, business video (often overwritten in days or weeks), trucking logs (a motor carrier must keep records of duty status for only six months).
+2. **Draft the evidence letters first**, for the attorney's approval the same day; once approved, they are sent. Preservation goes the same day the firm is retained for anything that can be lost: vehicles before salvage, event-data recorders, business video (often overwritten in days or weeks), trucking logs (a motor carrier must keep records of duty status for only six months).
 3. **LOR to each liability carrier** (`templates/lor-liability-carrier.md`), with preservation included when the carrier's insured holds the evidence.
 4. **Notice of claim to the client's own carrier** (`templates/notice-own-carrier.md`) for PIP and UM/UIM, asking for the policy, declarations page, claim forms and any signed rejection.
 5. **Preservation letters** to everyone else (`templates/preservation-letter.md`), using `references/preservation-lists.md` for the list that fits.
@@ -60,14 +60,17 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Client's own carrier:** PIP and UM/UIM apply unless the named insured rejected them in writing, so ask for the signed rejection; ask for written permission to settle with the at-fault carrier for its limits and to sue, or a written reason for withholding it.
 - **Governmental unit: six months.** Notice must reach the unit within six months of the incident (a city charter may set less), describing the injury, the time and place, and the incident.
 - **No admissions and no medical detail.** These letters announce representation and demand preservation; injuries and treatment wait for the demand.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
+- **Nothing goes out until the attorney approves it.** You draft; a person sends, serves or files only after the attorney approves. You never sign: the attorney or the firm's authorized signer signs for the firm, and the client or custodian signs their own part.
 
 ## Output
 
 Fill the template for each recipient. The draft's first line is:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-letter-of-representation v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-letter-of-representation v0.2.0`
 
-File names, the firm's way (`ef-house-style`): `YY.MM.DD LOR; <Recipient>`, `YY.MM.DD LOR & POE; <Recipient>`, and `YY.MM.DD Ltr; <Recipient> (<subject>)` for other letters.
+File names, the firm's way (`ef-house-style`): `MTD-YY.MM.DD LOR; <Recipient>`, `MTD-YY.MM.DD LOR & POE; <Recipient>`, and `MTD-YY.MM.DD Ltr; <Recipient> (<subject>)` for other letters.
 
 ## Verify before you hand it over
 

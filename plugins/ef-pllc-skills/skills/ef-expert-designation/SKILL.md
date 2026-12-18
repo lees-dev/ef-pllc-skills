@@ -2,13 +2,13 @@
 name: ef-expert-designation
 description: Use when an EF PLLC matter needs its designation of expert witnesses (DEW), a supplemental or amended DEW, the expert part of required disclosures, or a review of the defense's designation.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Designation of Expert Witnesses
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from 178 firm designation drafts across 36 matters, 36 designations in the firm's exemplar folder (5 marked best), 63 master-designation documents from 9 completed cases, the Case Checklist and DCO calculator templates, the Discovery SOP, and the TRCP and CPRC texts.
+> Changelog: 2026-12-18 v0.2.0 - Witness Index, Discovery Index and Case Checklist updates go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; the deadline worksheet and defense-designation review templates give their `MTD-` file names.
 
 ## What this does
 
@@ -39,7 +39,7 @@ Never assume an opinion, a qualification, a fee or a date. An opinion the expert
 5. **Non-retained experts**: treating providers from the disclosures (their records state their opinions); investigating officers, accident investigators and the medical examiner; custodians of medical and billing records (through records, DWQs and affidavits, including reasonableness and necessity).
 6. **Closing sections**: Defendants' Experts (cross-designation without waiving challenges); Other Witnesses; Rebuttal Experts; De-Designation of Experts; Supplementation of All Discovery Responses; Reservation of Rights.
 7. **Check reliability foundations** for each retained opinion (`references/playbook.md` section 7).
-8. **Serve and record**: serve under TRCP 21a, save proof of service to the discovery proof-of-service folder, update the Witness Index (Disclosed?), the Discovery Index and the Case Checklist.
+8. **Once the attorney approves and signs it, serve and record**: serve under TRCP 21a, save proof of service to the discovery proof-of-service folder, update the Witness Index (Disclosed?), the Discovery Index and the Case Checklist in the main workbook's `MTD-` copy.
 9. **When the defense designates**: fill `templates/defense-designation-review.md` (counteraffidavits, challenge deadline, depositions, rebuttal).
 10. **Supplement** whenever an expert gets new material or a new opinion, and in trial preparation (`references/playbook.md` section 8).
 
@@ -55,14 +55,17 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Cross-designate all of the defendants' experts and witnesses**, reserving every challenge.
 - **Reserve de-designation**: a withdrawn expert may be re-designated as consulting only.
 - **Supplement reasonably promptly** and never inside 30 days of trial without the attorney's decision (TRCP 193.5, 193.6).
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
+- **Nothing goes out until the attorney approves it.** You draft; a person sends, serves or files only after the attorney approves. You never sign: the attorney or the firm's authorized signer signs for the firm, and the client or custodian signs their own part.
 
 ## Output
 
 Fill `templates/designation.md` (the DEW), `templates/deadline-worksheet.md`, and, for a defense designation, `templates/defense-designation-review.md`. Each starts with:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-expert-designation v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-expert-designation v0.2.0`
 
-Name files the firm's way (`ef-house-style`): `YY.MM.DD Plf DEW`, `YY.MM.DD Plf 1st Supp DEW`, `YY.MM.DD Plf 1st Amd DEW`, `YY.MM.DD Plf 2nd Supp to 1st Amd DEW`; the defense's as `YY.MM.DD Def DEW (<Def short name>)`.
+Name your drafts the firm's way (`ef-house-style`): `MTD-YY.MM.DD Plf DEW`, `MTD-YY.MM.DD Plf 1st Supp DEW`, `MTD-YY.MM.DD Plf 1st Amd DEW`, `MTD-YY.MM.DD Plf 2nd Supp to 1st Amd DEW`. Staff save the defense's as `YY.MM.DD Def DEW (<Def short name>)`.
 
 ## Verify before you hand it over
 

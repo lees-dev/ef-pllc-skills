@@ -1,4 +1,6 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.2.0
+
+<!-- File name: `MTD-YY.MM.DD Plf's Privilege Log; {{DISCOVERY_SET}}` -->
 
 CAUSE NO. {{CAUSE_NUMBER}}
 {{CAPTION per ef-house-style}}

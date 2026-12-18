@@ -1,10 +1,10 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.2.0
 
 CONFIDENTIAL - ATTORNEY WORK PRODUCT - MEDIATION COMMUNICATIONS (CPRC 154.073)
 
 # Mediation Notes - {{CLIENT}} ({{DATE}})
 
-File name: `YY.MM.DD Mediation Notes; {{CLIENT}}`
+File name: `MTD-YY.MM.DD Mediation Notes; {{CLIENT}}`
 
 ## Attendees
 
@@ -26,7 +26,7 @@ Re-run the net-to-client sheet whenever the numbers move; show the client.
 
 ## Defense arguments (as relayed by the mediator)
 
-- {{AREA: liability / causation / damages}}: {{ARGUMENT}}. Our answer: {{ANSWER}} ({{SOURCE}}). Add to the Defense Arguments sheet if new.
+- {{AREA: liability / causation / damages}}: {{ARGUMENT}}. Our answer: {{ANSWER}} ({{SOURCE}}). Add to the Defense Arguments sheet of the main workbook's `MTD-` copy if new.
 
 ## Plaintiff arguments (as the mediator presented them)
 

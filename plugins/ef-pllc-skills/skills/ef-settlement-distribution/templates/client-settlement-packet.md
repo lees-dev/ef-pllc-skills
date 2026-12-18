@@ -1,10 +1,10 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.2.0
 
 # Client Settlement Packet - {{CLIENT}}
 
 Order of the packet: 1. Settlement Overview; 2. Settlement Distribution Statement (signed and notarized); 3. Settlement Case Expenses; then the cover sheets with their attachments (Case Expenses, Client Advances, Protected Bills, Unprotected Bills). Every amount ties to the settlement spreadsheet and to a source document in the file.
 
-File names: `YY.MM.DD Settlement Statement; Overview [{{CLIENT}}]`, `YY.MM.DD Settlement Statement; Distribution Statement [{{CLIENT}}]`, `YY.MM.DD Settlement Statement; Case Expenses [{{CLIENT}}]`.
+File names: `MTD-YY.MM.DD Settlement Statement; Overview [{{CLIENT}}]`, `MTD-YY.MM.DD Settlement Statement; Distribution Statement [{{CLIENT}}]`, `MTD-YY.MM.DD Settlement Statement; Case Expenses [{{CLIENT}}]`.
 
 ---
 
@@ -31,7 +31,7 @@ Co-Counsel: {{CO_COUNSEL or none}}
 | Court Costs | | included in case expenses |
 | Cash Advances | {{FUNDING_COMPANY}} | -{{AMOUNT}} |
 | Guaranteed Bills | | -{{AMOUNT}} |
-| Medical Expenses | | {{AMOUNT}} |
+| Medical Expenses (protected bills, plus each unprotected bill paid at the client's direction; a bill left as the client's responsibility is not included) | | {{AMOUNT}} |
 | Net to Client | | {{AMOUNT}} |
 
 I acknowledge the receipt of ________________ in full and final settlement of my case.
@@ -68,12 +68,15 @@ Unprotected Bills (1):
 
 | Payee | Amount |
 |---|---|
-| {{PROVIDER}} | {{AMOUNT}} (client responsibility) |
+| {{PROVIDER}} | {{AMOUNT}} paid from the settlement at the client's direction of {{DATE}} (included in Balance to Medical Expenses) |
+| {{PROVIDER}} | {{AMOUNT}} client responsibility, not paid from the settlement |
 | or: None | |
+
+Each unprotected bill appears once, on one of the two rows: paid at the client's direction, or client responsibility.
 
 | | |
 |---|---|
-| BALANCE TO MEDICAL EXPENSES (total of protected and guaranteed bills paid): | {{AMOUNT}} |
+| BALANCE TO MEDICAL EXPENSES (total of protected and guaranteed bills paid, plus any unprotected bill paid at the client's direction): | {{AMOUNT}} |
 | Cash Advances: {{FUNDING_COMPANY}} | {{AMOUNT}} |
 | Child Support: {{PAYEE}} | {{AMOUNT}} |
 | TOTAL CLIENT RECOVERY: | {{AMOUNT}} |
@@ -126,12 +129,14 @@ Guaranteed Bills & Liens
 | {{PAYEE}} | | | | {{AMOUNT}} |
 | Subtotal Guaranteed Bills | | | | {{AMOUNT}} |
 
-Unprotected Bills
+Unprotected Bills Paid at the Client's Direction
 
 | Payee | | | | Amount |
 |---|---|---|---|---|
-| {{PAYEE}} (client responsibility) | | | | {{AMOUNT}} |
-| Subtotal Unprotected Bills | | | | {{AMOUNT}} |
+| {{PAYEE}} (paid at the client's direction of {{DATE}}) | | | | {{AMOUNT}} |
+| Subtotal Unprotected Bills Paid | | | | {{AMOUNT}} |
+
+Unprotected bills that remain the client's responsibility (not paid from the settlement and not in Total Expenses): {{PAYEE}} {{AMOUNT}}, or None. A bill paid at the client's direction is not listed here.
 
 Advances
 

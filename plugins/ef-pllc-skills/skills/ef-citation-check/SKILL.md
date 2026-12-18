@@ -2,13 +2,13 @@
 name: ef-citation-check
 description: Use when a draft cites statutes, rules or cases and must be checked before an attorney relies on it, e.g. "cite-check this motion" or "verify the authorities in the demand".
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Citation check
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the citation habits in the firm's own drafts (case law in 378 of 4,729 demand, pleading, discovery and trial drafts across 160 matters; rules in 2,009; statutes in 760; subsequent history in 644) and the pack's rule that every citation stays UNVERIFIED until checked.
+> Changelog: 2026-12-18 v0.2.0 - Marks a firm draft in an `MTD-` copy and saves the citation table as an `MTD-` memo; every file it creates starts with `MTD-`, which only a person removes; an `MTD-` file is never cited.
 
 ## What this does
 
@@ -31,7 +31,7 @@ If a citation is incomplete (no reporter, no year), do not complete it from memo
 3. **Check the citation form** against the Texas forms in `references/texas-citation-forms.md`: the reporter and page, the court and year, the petition or writ history for court of appeals cases, and subsequent history.
 4. **Check the proposition.** Read the cited passage. Does it hold what the sentence says? Is a quotation word for word, with alterations bracketed and omissions shown? Is the pin cite the page where it appears?
 5. **Check that it is still good law.** For a statute: the current text and any amendment since the case or the form was written (note effective dates). For a rule: the current version on the Judicial Branch's site. For a case: later history (petition granted, reversed, disapproved). If you have no citator, say so and mark the item `[UNVERIFIED - treatment not checked]`.
-6. **Mark the draft.** Leave verified citations as they are. Add `[UNVERIFIED]` (with the reason) after each one you could not confirm. Never "fix" a citation by guessing.
+6. **Mark the draft** in a copy beside it, named `MTD-` plus its exact file name (if the draft's name already starts with `MTD-`, mark it there). Leave verified citations as they are. Add `[UNVERIFIED]` (with the reason) after each one you could not confirm. Never "fix" a citation by guessing.
 7. **Fill `templates/citation-table.md`** and attach it to the draft.
 
 ## Playbook
@@ -44,13 +44,15 @@ The full rules are in `references/playbook.md`. These are the ones never to miss
 - **Court of appeals cases need their history.** "(Tex. App.—Houston [14th Dist.] 20YY, pet. denied)". "Pet. filed" goes stale: check whether the petition was decided since.
 - **Controlling authority first.** Prefer Texas Supreme Court cases, then the court of appeals for the district where the case would be appealed (Houston's 1st and 14th for Harris County), then others.
 - **Quote exactly.** Copy quotations from the source, not from another brief or a form.
+- **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
+- **Never write in the firm's files.** Mark a firm document in a copy beside it, named `MTD-` plus its exact file name; if that copy exists, ask before replacing it. Never cite an `MTD-` file.
 
 ## Output
 
 1. The draft with citations marked (verified ones unchanged; the rest with `[UNVERIFIED - <reason>]`).
-2. `templates/citation-table.md`, filled.
+2. `templates/citation-table.md`, filled, saved as `MTD-YY.MM.DD Memo; Citation Check - <Document>` (`ef-house-style`).
 
-Header: `DRAFT - FOR ATTORNEY REVIEW - ef-citation-check v0.1.0`.
+Header: `DRAFT - FOR ATTORNEY REVIEW - ef-citation-check v0.2.0`.
 
 ## Verify before you hand it over
 

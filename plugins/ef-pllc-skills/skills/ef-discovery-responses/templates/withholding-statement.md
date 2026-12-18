@@ -1,10 +1,10 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.2.0
 
 <!-- Use Part A only when specific responsive material is actually withheld (comment 3 to Rule 193). Never list the firm's own communications with the client or the firm's litigation documents made after the client consulted the firm about this claim (Rule 193.3(c)). Part B is served only after the defendant asks in writing, within 15 days of that request (Rule 193.3(b)). -->
 
 ## Part A: Withholding statement (Rule 193.3(a))
 
-Insert as a separate part of the response, or serve as a separate document signed by the attorney (Rule 191.3).
+Insert as a separate part of the response, or serve as a separate document signed by the attorney (Rule 191.3). As a separate document, your draft is `MTD-YY.MM.DD - Plf's Withholding Statement; {{DEFENDANT}}`.
 
 ### III. Statement of Material Withheld
 
@@ -16,6 +16,8 @@ Pursuant to Texas Rule of Civil Procedure 193.3(a), Plaintiff states that inform
 | {{SET}} No. {{N}} | {{CATEGORY}} | {{e.g. TRE 509 physician-patient privilege, as to records of conditions unrelated to the injuries claimed}} |
 
 ## Part B: Description of withheld material (Rule 193.3(b))
+
+File name: `MTD-YY.MM.DD - Plf's Description of Withheld Material; {{DEFENDANT}}`
 
 Served within 15 days after the defendant's written request dated {{REQUEST_DATE}} (due {{DUE_DATE}}).
 

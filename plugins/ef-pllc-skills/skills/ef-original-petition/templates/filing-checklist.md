@@ -1,5 +1,6 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-original-petition v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-original-petition v0.2.0
 Filing checklist: {{CLIENT}} | {{PLEADING_TITLE}} | prepared {{YY.MM.DD}}
+File name: `MTD-YY.MM.DD Memo; Filing Checklist - {{PLEADING_TITLE}}`
 
 Nothing below happens until the attorney approves the petition.
 
@@ -27,7 +28,7 @@ Nothing below happens until the attorney approves the petition.
 - [ ] Return of service filed (Case Checklist)
 - [ ] Answer date calendared for each defendant: 10:00 a.m. on the Monday next after 20 days from service (TRCP 99(b))
 
-## Pleadings Index row (main case workbook, sheet "Pleadings Index")
+## Pleadings Index row (sheet "Pleadings Index" of the main workbook's `MTD-` copy, `MTD-0 - <Last>, <First>`)
 
 | Party | Pleading | Date | Notes |
 |---|---|---|---|

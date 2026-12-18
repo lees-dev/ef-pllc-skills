@@ -1,8 +1,10 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.2.0
 
 <!-- Choose ONE form. The client signs, not the attorney (Rule 197.2(d)). Answers about persons with knowledge, trial witnesses and legal contentions need no client signature; if every answer the client signs for rests partly on others' information, keep the "information from others" sentence. -->
 
 # Verification
+
+Not saved on its own: it is attached to the response it verifies, in that response's `MTD-` draft.
 
 ## Form A: notary jurat (the firm's form)
 

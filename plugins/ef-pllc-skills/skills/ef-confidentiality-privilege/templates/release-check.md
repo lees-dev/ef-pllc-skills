@@ -1,7 +1,9 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.2.0
 ATTORNEY WORK PRODUCT
 
 # Release check: {{WHAT_IS_MOVING}} to {{RECIPIENT}}
+
+File name: `MTD-YY.MM.DD Memo; Release Check - {{WHAT_IS_MOVING}}`
 
 | | |
 |---|---|

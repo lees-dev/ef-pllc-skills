@@ -15,7 +15,7 @@ The firm's positions, written as rules. Counts come from the firm's own Word dra
 - **One combined document per defendant.** TRCP 192.2(b) allows combining; the firm titles it "Plaintiff's First Set of Interrogatories, Requests for Production, and Requests for Admission to Defendant ___". Later sets: Second, Third.
 - **Order inside the set** (as the firm's sets run): caption → title → preamble (respond separately, fully, in writing and under oath; produce within 30 days of service at the firm's office) → signature → certificate of service → Instructions (1-15, with ESI protocol a-o) → Rule 193.7 notice → Definitions, ending with the "please call instead of objecting" item → Interrogatories → Requests for Production in lettered sections → Requests for Admission → verification page.
 - **Signature** by an attorney of record (TRCP 191.3); certificate of service on all counsel of record (191.5); served "Via E-Service" or "Via E-mail" (21a). Discovery requests are not filed (191.4).
-- **File name:** `YY.MM.DD Plf's 1st ROG, RFP, and RFA to <Def short name>` (`Plfs'` for two or more plaintiffs). Save to the Discovery folder; proof of service to its proof-of-service folder.
+- **File name:** `YY.MM.DD Plf's 1st ROG, RFP, and RFA to <Def short name>` (`Plfs'` for two or more plaintiffs), with `MTD-` in front while it is Claude's draft. Save to the Discovery folder; proof of service to its proof-of-service folder.
 
 ## 3. Limits and size
 
@@ -57,7 +57,7 @@ The request bank (`request-bank.md`) holds each module. Positions:
 
 - The firm's standard opening admissions (sets from 48 to 58 matters): properly named; venue proper; convenient forum; personal and subject-matter jurisdiction; no basis for affirmative defenses of lack of jurisdiction, comparative or contributory negligence, sudden emergency, failure to state a claim; investigating officer qualified, methods adequate, findings and causal factors accurate and undisputed, no effort to dispute them with the police; investigation and root cause analysis performed or outsourced; statements given; insurance covering the claim; surveillance conducted; statements taken from the plaintiff.
 - **Equipment admissions** (telematics, GPS, dash camera, driver-facing camera, collision avoidance technology) lock in what exists before the preservation fight.
-- **Merits admissions** ("your conduct was negligent, negligent per se, reckless, grossly negligent and a proximate cause") are in the firm's sets. Serving them is allowed (198.1 covers application of law to fact), but a merits-preclusive deemed admission will be set aside absent flagrant bad faith or callous disregard (Marino v. King). Keep them only if the attorney wants them, and never treat a deemed merits admission as proof.
+- **Merits admissions** ("your conduct was negligent, negligent per se, reckless, grossly negligent and a proximate cause") are in the firm's sets. Serving them is allowed (198.1 covers application of law to fact), but a merits-preclusive deemed admission will be set aside absent flagrant bad faith or callous disregard (Marino v. King [UNVERIFIED]). Keep them only if the attorney wants them, and never treat a deemed merits admission as proof.
 - If a response is late, record the deemed admission in the review sheet (198.2(c)) and tell the attorney the same day; the defense will move to withdraw (198.3).
 
 ## 7. Known errors in the firm's bank: fix every time
@@ -78,7 +78,7 @@ The request bank (`request-bank.md`) holds each module. Positions:
 
 ## 8. Objections the defense will make, and how the set heads them off
 
-- **Overbroad in time or scope** (In re CSX Corp.): use the bank's windows (24 hours, 72 hours, 14 days, 30 days, 6 months, 3 years, 5 years, 10 years) tied to the record type, not "all documents ever".
+- **Overbroad in time or scope** (In re CSX Corp. [UNVERIFIED]): use the bank's windows (24 hours, 72 hours, 14 days, 30 days, 6 months, 3 years, 5 years, 10 years) tied to the record type, not "all documents ever".
 - **ESI not reasonably available** (196.4; In re Weekley Homes): name the form; ask for the telematics dashboard access as an alternative; offer to confer.
 - **Work product and anticipation of litigation** (192.5) for investigation files and root-cause analyses: ask the interrogatory about the investigation anyway (facts are discoverable); when material is withheld, serve a written request to identify it, answered in 15 days (193.3(b)).
 - **Nonparty medical records**: requesting a defendant's or nonparty's medical records requires serving the nonparty (196.1(c)); do not ask the carrier for its driver's medical records without that step or a release.
@@ -87,7 +87,7 @@ The request bank (`request-bank.md`) holds each module. Positions:
 
 - **Discovery Index** (main case workbook): one row per set served and per response received: `Party | Discovery | Date | Notes`.
 - **Calendar** with the DCO calculator naming: Written Disc "Served" date → Deadline 30 days later (196.2, 197.2, 198.2), reminders at 14 and 7 days; add 3 days for mail service (21a(c)); weekends and holidays per TRCP 4. Entry names: `<Client> - [Deadline] Written Disc Rsp (<Def>)`.
-- **Written Discovery Review** sheet, titled "Discovery Analysis: Strike and Compel": one block per party and response, headed `[Party] [Written Response] [Date of Response]`, then one row per request: `Number | Request | Objections | Response/Production | Compel/Strike Objection | Notes/Analysis | Hot (Y/N) Reason`.
+- **Written Discovery Review** sheet, titled "Discovery Analysis: Strike and Compel": one block per party and response, headed `[Party] [Written Response] [Date of Response]`, then one row per request: `Number | Request | Objections | Response/Production | Compel/Strike Objection | Notes/Analysis | Hot (Y/N) Reason`. Request, Objections and Response/Production hold the served text word for word; summaries go in Notes/Analysis, so a motion to compel can use the rows as they are.
 - **What goes in Compel/Strike Objection:** "Strike" for boilerplate objections without a specific basis or a stated extent of refusal (193.2(a)); "Compel" for evasive or incomplete answers (193.1), missing production, no Bates identification, withheld material without the 193.3 statement; "Deemed" for late admission responses (198.2(c)); "193.3(b) request" for privilege withholding. The attorney decides what goes to a conference and a motion (hearing under 193.4; motion under 215.1).
 - **Hot (Y/N) Reason:** Y when an answer or document matters to liability, damages, a defense or a witness (an admission of course and scope, a prior accident, a log violation, a missing video). Copy hot items to the case's Production Index or Defense Arguments sheet as fits.
 - **Get to zero.** Every request on the sheet ends with an answer, a production, a conference result or a motion; nothing is left open.

@@ -1,6 +1,6 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-letter-of-representation v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-letter-of-representation v0.2.0
 
-<!-- Three variants. Use one per letter. File name: YY.MM.DD Ltr; {{RECIPIENT}} (Notice of Claim) | (Notice of Claim - Tort Claims Act) | (Notice; Texas Uniform Fraudulent Transfer Act). Delete comments before review. -->
+<!-- Three variants. Use one per letter. File name: MTD-YY.MM.DD Ltr; {{RECIPIENT}} (Notice of Claim) | (Notice of Claim - Tort Claims Act) | (Notice; Texas Uniform Fraudulent Transfer Act). Delete comments before review. -->
 
 ## Variant 1: Notice of claim to a possible defendant (private party)
 

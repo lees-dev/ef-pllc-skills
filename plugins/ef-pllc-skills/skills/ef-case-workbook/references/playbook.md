@@ -5,7 +5,7 @@ How the firm uses `0 - <Last>, <First>`, sheet by sheet, in the order the firm a
 ## Why the workbook matters
 
 - The General SOP's principles apply here first: simplicity and clarity; capture, dominate and move information; "how you do anything is how you do everything"; get to zero; clean station. The workbook is where information is captured so anyone at the firm can find it at a glance.
-- **Breaking the file** has two halves (General SOP glossary): (1) take a received file apart so it fits the firm's folders and names, and (2) enter the case information into the workbook and the other organizing documents. "Breaking a document" or "breaking the production" means separating a combined PDF into its individual Bates-labelled documents. Do both halves, in that order.
+- **Breaking the file** has two halves (General SOP glossary): (1) take a received file apart so it fits the firm's folders and names, and (2) enter the case information into the workbook and the other organizing documents. "Breaking a document" or "breaking the production" means separating a combined PDF into its individual Bates-labelled documents. Do both halves, in that order. You propose the break and the Bates map (each document's page range in the combined original, firm file name, folder and Bates range); any file you split out is an `MTD-` working copy. Staff make or approve the broken, Bates-labelled firm documents. Until they exist, index and cite the combined original by its own page numbers (and Bates where printed), never an `MTD-` split, and list "break and Bates-label <file>" under Open items.
 - **The answer key.** The firm's case system measures its own extraction against these filled workbooks, so a workbook must hold only what the firm entered from that matter's own documents. Never copy rows, sheets or a workbook between matters, never seed one matter from another, and never put a fact from one matter into another's workbook.
 
 ## How much the firm uses each sheet
@@ -51,7 +51,7 @@ Reading the table:
 ### 2. Production Index
 
 - **What**: every document any party produced, the firm's own productions included, document by document.
-- **From**: the production as received or served, after it is broken into individual Bates-labelled documents.
+- **From**: the production as received or served, once staff have broken it into individual Bates-labelled documents; until then, the combined original by its own page numbers (and Bates where printed), with "break and Bates-label <file>" under Open items.
 - **When**: the day a production is served or received; again when the attorney marks Hot or Admissible; when an 18.001 affidavit is served.
 - **Columns**: `Photo | Description | Date (of document) | Type [Contract, Email, Photo, Medical, Billing, Video, Manual] | Bates Beginning | Bates End | Notes/Analysis | Hot (Y/N) Reason | Redaction Log | Admissible (Y/N/Analysis) | 18.001Filed (Y/N)`.
 - **Conventions**:
