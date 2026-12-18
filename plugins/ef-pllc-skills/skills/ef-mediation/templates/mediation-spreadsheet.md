@@ -1,8 +1,8 @@
 DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.2.0
 
-# Economic Damages / Mediation - {{CLIENT_LAST}}, {{CLIENT_FIRST}}
+# Mediation Spreadsheet - {{CLIENT_LAST}}, {{CLIENT_FIRST}}
 
-The firm's Economic Damages workbook, used as the mediation spreadsheet, drafted in a copy beside the firm's file, never in it: `MTD-` plus the firm's exact file name (a new one: `MTD-0 - Economic Damages Spreadsheet. {{CLIENT}}`). Keep the column order. Label every assumed figure "assumed" in Notes until it is agreed in writing. Every number cites its source.
+The Economic Damages workbook's layout, saved as its own file, never in the Economic Damages copy (`ef-economic-damages` owns that one): `MTD-` plus the exact name of the firm's separate mediation spreadsheet if it has one, otherwise `MTD-YY.MM.DD Mediation Spreadsheet; {{CLIENT_LAST}}, {{CLIENT_FIRST}}`. The medical rows and totals come from the Economic Damages copy `ef-economic-damages` brought current; carry its review note's reconciled figures and every not-to-be-relied-on mark. Keep the column order. Label every assumed figure "assumed" in Notes until it is agreed in writing. Every number cites its source.
 
 ## Medical
 
