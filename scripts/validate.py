@@ -58,6 +58,7 @@ def frontmatter(text: str) -> tuple[dict[str, object], str] | None:
         return None
     fields: dict[str, object] = {}
     parent: dict[str, str] | None = None
+    child_indent: int | None = None
     for number, line in enumerate(match.group(1).splitlines(), start=2):
         if not line.strip() or line.lstrip().startswith("#"):
             continue
@@ -69,12 +70,17 @@ def frontmatter(text: str) -> tuple[dict[str, object], str] | None:
         if indent:
             if parent is None:
                 raise ValueError(f"line {number} is indented under a key that has a value")
+            if child_indent is None:
+                child_indent = len(indent)
+            elif len(indent) != child_indent:
+                raise ValueError(f"line {number} is indented {len(indent)} spaces; the keys above it use {child_indent}")
             if key in parent:
                 raise ValueError(f"line {number} repeats key {key!r}")
             parent[key] = scalar(raw, number)
             continue
         if key in fields:
             raise ValueError(f"line {number} repeats key {key!r}")
+        child_indent = None
         if raw:
             fields[key], parent = scalar(raw, number), None
         else:
