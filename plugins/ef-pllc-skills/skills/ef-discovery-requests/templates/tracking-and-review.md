@@ -52,7 +52,7 @@ Each row ends in one of: answered and complete; produced and indexed; resolved a
 ## Open items for attorney review
 
 - Rows marked Strike or Compel, for the conference letter and any motion (hearing under TRCP 193.4; motion under 215.1)
-- Deemed admissions and whether to rely on them (merits admissions will not stand: Marino v. King)
+- Deemed admissions and whether to rely on them (a merits-preclusive deemed admission cannot stand absent flagrant bad faith or callous disregard for the rules: Marino v. King [UNVERIFIED])
 - Withheld material and the 193.3(b) request date
 - Missing verification on interrogatory answers (197.2(d))
 - Dates to calendar: conference, 193.3(b) response (15 days), supplementation follow-ups, end of discovery period

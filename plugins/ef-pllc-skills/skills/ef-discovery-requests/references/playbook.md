@@ -57,7 +57,7 @@ The request bank (`request-bank.md`) holds each module. Positions:
 
 - The firm's standard opening admissions (sets from 48 to 58 matters): properly named; venue proper; convenient forum; personal and subject-matter jurisdiction; no basis for affirmative defenses of lack of jurisdiction, comparative or contributory negligence, sudden emergency, failure to state a claim; investigating officer qualified, methods adequate, findings and causal factors accurate and undisputed, no effort to dispute them with the police; investigation and root cause analysis performed or outsourced; statements given; insurance covering the claim; surveillance conducted; statements taken from the plaintiff.
 - **Equipment admissions** (telematics, GPS, dash camera, driver-facing camera, collision avoidance technology) lock in what exists before the preservation fight.
-- **Merits admissions** ("your conduct was negligent, negligent per se, reckless, grossly negligent and a proximate cause") are in the firm's sets. Serving them is allowed (198.1 covers application of law to fact), but a merits-preclusive deemed admission will be set aside absent flagrant bad faith or callous disregard (Marino v. King). Keep them only if the attorney wants them, and never treat a deemed merits admission as proof.
+- **Merits admissions** ("your conduct was negligent, negligent per se, reckless, grossly negligent and a proximate cause") are in the firm's sets. Serving them is allowed (198.1 covers application of law to fact), but a merits-preclusive deemed admission will be set aside absent flagrant bad faith or callous disregard (Marino v. King [UNVERIFIED]). Keep them only if the attorney wants them, and never treat a deemed merits admission as proof.
 - If a response is late, record the deemed admission in the review sheet (198.2(c)) and tell the attorney the same day; the defense will move to withdraw (198.3).
 
 ## 7. Known errors in the firm's bank: fix every time
@@ -78,7 +78,7 @@ The request bank (`request-bank.md`) holds each module. Positions:
 
 ## 8. Objections the defense will make, and how the set heads them off
 
-- **Overbroad in time or scope** (In re CSX Corp.): use the bank's windows (24 hours, 72 hours, 14 days, 30 days, 6 months, 3 years, 5 years, 10 years) tied to the record type, not "all documents ever".
+- **Overbroad in time or scope** (In re CSX Corp. [UNVERIFIED]): use the bank's windows (24 hours, 72 hours, 14 days, 30 days, 6 months, 3 years, 5 years, 10 years) tied to the record type, not "all documents ever".
 - **ESI not reasonably available** (196.4; In re Weekley Homes): name the form; ask for the telematics dashboard access as an alternative; offer to confer.
 - **Work product and anticipation of litigation** (192.5) for investigation files and root-cause analyses: ask the interrogatory about the investigation anyway (facts are discoverable); when material is withheld, serve a written request to identify it, answered in 15 days (193.3(b)).
 - **Nonparty medical records**: requesting a defendant's or nonparty's medical records requires serving the nonparty (196.1(c)); do not ask the carrier for its driver's medical records without that step or a release.
