@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-case-intake v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-case-intake v0.2.0
 
 # Sign-up package: {{CLIENT_LAST}}, {{CLIENT_FIRST}}
 

@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-letter-of-representation v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-letter-of-representation v0.2.0
 
 <!-- File name: YY.MM.DD LOR; {{CARRIER}}  (or YY.MM.DD LOR & POE; {{CARRIER}} when section [POE] is kept). Blocks: ef-house-style templates/blocks.md. Delete comments before review. -->
 

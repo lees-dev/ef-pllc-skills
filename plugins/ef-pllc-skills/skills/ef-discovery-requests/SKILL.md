@@ -2,13 +2,13 @@
 name: ef-discovery-requests
 description: Use when drafting the firm's written discovery to a defendant in a Texas injury case (interrogatories, requests for production, requests for admission), or logging the responses.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Written discovery to defendants
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's own discovery sets (643 Word drafts across 80 matters; 132 interrogatory, 146 production and 118 admission sections measured across 60-63 matters), the Disc'y and General SOPs, the Case Checklist, Discovery Index and Written Discovery Review sheets of the main case workbook, and the DCO date calculator.
+> Changelog: 2026-12-18 v0.2.0 - Discovery Index and review rows go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited.
 
 ## What this does
 
@@ -60,7 +60,7 @@ The full rules are in `references/playbook.md`; the instruction and definition b
 
 Fill `templates/discovery-set.md` for each defendant and `templates/tracking-and-review.md` for the log and review. The first line reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.2.0`
 
 ## Verify before you hand it over
 

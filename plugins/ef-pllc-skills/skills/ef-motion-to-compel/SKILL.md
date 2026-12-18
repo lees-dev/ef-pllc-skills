@@ -2,13 +2,13 @@
 name: ef-motion-to-compel
 description: "Use when a defendant's discovery responses or disclosures are late, evasive or full of objections: review sheet, deficiency letter, motion to compel and strike objections, proposed order, NOH/NOS."
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Motion to Compel and to Strike Objections
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from 125 of the firm's motion-to-compel drafts across 21 matters, its deficiency letters, proposed orders and notices, the Written Discovery Review sheet and the Pleadings SOP.
+> Changelog: 2026-12-18 v0.2.0 - Discovery Index, review sheet and Pleadings Index rows go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; the description is quoted so it parses as YAML.
 
 ## What this does
 
@@ -57,7 +57,7 @@ The full list is in `references/playbook.md`. Never miss these:
 
 Fill `templates/written-discovery-review.md`, `templates/deficiency-letter.md`, `templates/motion-to-compel.md`, `templates/proposed-order.md` and `templates/notice.md`. Every draft is headed:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-motion-to-compel v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-motion-to-compel v0.2.0`
 
 File names (see ef-house-style): `YY.MM.DD Plf's MTC {{Subject}}`, `YY.MM.DD [Proposed] Order re Plf's MTC {{Subject}}`, `YY.MM.DD - NOH; Plf's MTC {{Subject}}` or `YY.MM.DD - NOS; Plf's MTC {{Subject}}`. A defendant-proposed order is saved with `[Def Proposed]` after the date.
 

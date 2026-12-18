@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-deposition-summary v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-deposition-summary v0.2.0
 
 File name: `{{YY.MM.DD}} Deposition Summary; {{DEPONENT_LAST}}, {{DEPONENT_FIRST}} (Depo {{DEPO_DATE}})` (`YY.MM.DD` = the summary's date)
 

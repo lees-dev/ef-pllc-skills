@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-deposition-summary v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-deposition-summary v0.2.0
 
 Workbook entries for one deposition. Paste into the `MTD-` copy of the matter's main case workbook (`MTD-0 - <Last>, <First>`) and, when trial is set, of its Pretrial Outline (`MTD-0 - Pretrial Outline; <Plaintiff> v. <Defendant>`), never into the firm's own files. Column order is the workbooks'; do not add or reorder columns.
 

@@ -8,7 +8,7 @@ metadata:
 
 # Medical chronology (Med Chron)
 
-> Changelog: 2026-12-18 v0.2.0 - Drafts go in an `MTD-` copy beside the firm's Med Chron, never into it; credit, payment and adjustment lines do not make a date of service; same-name records with a different or missing date of birth stay out until confirmed; an `MTD-` file is never a source.
+> Changelog: 2026-12-18 v0.2.0 - Drafts go in an `MTD-` copy beside the firm's Med Chron (an update keeps its exact name and layout); only charged dates on bills matched to the client by name and date of birth become dates of service, and every exclusion is listed; an `MTD-` file is never a source.
 
 ## What this does
 

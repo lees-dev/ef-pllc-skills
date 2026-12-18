@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.2.0
 
 # 1. Review memo: Defendant's DWQ to {{TARGET}} ({{RECORD_TYPE}})
 

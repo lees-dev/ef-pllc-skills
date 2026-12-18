@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.2.0
 
 Letters to Medicare's recovery contractor and to Texas Medicaid. Confirm current addresses and portal steps before sending ([UNVERIFIED] in `references/authorities.md`). Enclose the power of attorney and the client's signed authorization each time.
 

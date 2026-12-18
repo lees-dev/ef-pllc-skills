@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.2.0
 
 # Pretrial Outline - {{PLAINTIFF}} v. {{DEFENDANT}}
 

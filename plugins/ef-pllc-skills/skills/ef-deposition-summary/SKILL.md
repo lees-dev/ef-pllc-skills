@@ -2,13 +2,13 @@
 name: ef-deposition-summary
 description: Use when asked to summarize or digest a deposition transcript for an EF PLLC matter, or to pull its admissions, inconsistencies or trial cuts into the case workbook.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Deposition Summary
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's Depos SOP, the main case workbook (Witness Index, Credibility Issues, Deposition Index), the Pretrial Outline designation sheets, 13 firm summary drafts across 11 matters and 113 designation drafts across 11 matters.
+> Changelog: 2026-12-18 v0.2.0 - Workbook pieces go in `MTD-` copies of the main workbook and Pretrial Outline, never the firm's files; prior statements cite the provider's record, not the Med Chron; an `MTD-` file is never cited.
 
 ## What this does
 
@@ -61,7 +61,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 Fill `templates/deposition-summary.md`. For the workbook, fill `templates/workbook-rows.md` (Deposition Index row, Witness Index entry, designation candidates in the Pretrial Outline columns). The header reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-deposition-summary v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-deposition-summary v0.2.0`
 
 Name the file the firm's way (`ef-house-style`): `YY.MM.DD Deposition Summary; <Deponent> (Depo <date>)`, where `YY.MM.DD` is the summary's own date, and save it in the deposition's folder beside the transcript.
 

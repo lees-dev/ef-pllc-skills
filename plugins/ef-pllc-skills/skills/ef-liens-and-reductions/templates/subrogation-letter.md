@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.2.0
 
 Two letters: (A) a health plan under CPRC Chapter 140, (B) a workers' compensation carrier that waived subrogation. Confirm the plan type or the waiver from documents before choosing one. A self-funded ERISA plan is not a Chapter 140 plan; use (A) only as a negotiation letter for it and remove the statutory demand.
 

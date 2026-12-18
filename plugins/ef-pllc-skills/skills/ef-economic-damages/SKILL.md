@@ -8,7 +8,7 @@ metadata:
 
 # Economic Damages spreadsheet
 
-> Changelog: 2026-12-18 v0.2.0 - Drafts go in an `MTD-` copy beside the firm's sheet, never into it; each bill line's sign is read as printed (a trailing minus, parentheses or CR is a credit) and only charges count toward Original Price; an `MTD-` file is never a source.
+> Changelog: 2026-12-18 v0.2.0 - Drafts go in an `MTD-` copy beside the firm's sheet (an update keeps its exact name and layout, cells found by label); bill lines are read by their printed sign and only charges set Original Price and Treatment Dates; payer columns hold payments and a payer's reimbursement claim sits in Notes (template check 5); an `MTD-` file is never a source.
 
 ## What this does
 

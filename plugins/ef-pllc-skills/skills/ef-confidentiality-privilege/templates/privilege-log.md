@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.2.0
 
 CAUSE NO. {{CAUSE_NUMBER}}
 {{CAPTION per ef-house-style}}

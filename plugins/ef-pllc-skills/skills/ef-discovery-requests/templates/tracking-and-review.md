@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.2.0
 Discovery tracking and review: {{CLIENT}} | prepared {{YY.MM.DD}}
 
 ## 1. On service

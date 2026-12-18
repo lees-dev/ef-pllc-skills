@@ -2,13 +2,13 @@
 name: ef-discovery-responses
 description: Use when answering a defendant's interrogatories, requests for production or requests for admission for the firm's client, or supplementing them (objections, verification, Bates, NTP, privilege).
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Plaintiff's Discovery Responses
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from 320 of the firm's response drafts across 62 matters, its supplemental disclosures, the Disc'y SOP and the main case workbook.
+> Changelog: 2026-12-18 v0.2.0 - Index rows go in the main workbook's `MTD-` copy, never the firm's file; answers cite the record, never the Med Chron, a workbook or an `MTD-` file.
 
 ## What this does
 
@@ -57,7 +57,7 @@ The full list is in `references/playbook.md`; the objection wording is in `refer
 
 Fill `templates/plaintiff-responses.md` (one document per set) and, as needed, `templates/verification.md`, `templates/withholding-statement.md`, `templates/production-log.md` and `templates/supplemental.md`. Every draft is headed:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.2.0`
 
 Name files the firm's way: `YY.MM.DD - Plf's Rsp Def {{ORDINAL}} {{ROG|RFP|RFA}}; {{DEF_SHORT}} [{{FIRST_NO}}-{{LAST_NO}}]` and `YY.MM.DD - Plf's {{ORDINAL}} Supp Disclosures` (see ef-house-style).
 

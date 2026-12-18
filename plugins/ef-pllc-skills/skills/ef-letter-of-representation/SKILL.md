@@ -2,13 +2,13 @@
 name: ef-letter-of-representation
 description: "Use when a new injury case needs its opening letters: representation (LOR) to carriers, PIP/UM claim, preservation (spoliation), notice to possible defendants, or a declarations-page request."
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Letters of representation, notice and preservation
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from 344 firm letters of representation across 92 matters (plus 167 in completed cases and 111 Forms), 153 preservation letters across 35 matters, 66 PIP and policy-limit letters across 20 matters, the firm's notice letters, and the Case Checklist's Pre-Litigation block.
+> Changelog: 2026-12-18 v0.2.0 - Case Checklist and insurance entries go in an `MTD-` copy, never the firm's workbook; an `MTD-` file is never cited; the description is quoted so it parses as YAML.
 
 ## What this does
 
@@ -66,7 +66,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 Fill the template for each recipient. The draft's first line is:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-letter-of-representation v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-letter-of-representation v0.2.0`
 
 File names, the firm's way (`ef-house-style`): `YY.MM.DD LOR; <Recipient>`, `YY.MM.DD LOR & POE; <Recipient>`, and `YY.MM.DD Ltr; <Recipient> (<subject>)` for other letters.
 

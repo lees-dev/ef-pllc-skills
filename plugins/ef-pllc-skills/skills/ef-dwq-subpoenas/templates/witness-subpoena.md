@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.2.0
 
 # Witness subpoena: {{WITNESS}} for {{TRIAL / HEARING / DEPOSITION}} on {{DATE}}
 

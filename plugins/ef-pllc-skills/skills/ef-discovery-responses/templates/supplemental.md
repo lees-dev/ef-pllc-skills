@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.2.0
 
 <!-- The Disc'y SOP routine: (1) identify what is new (M, B, R records with affidavits; studies and articles; client documents, photos, video; witnesses; expert materials); (2) stage each item in Attn Rev or NTP; (3) draft the supplemental document; (4) serve by email on all counsel of record; (5) save the service email to the discovery proof-of-service folder.
 Pick the form: A for a supplemental response to a defendant's ROG/RFP/RFA set; B for supplemental required disclosures; C for a supplemental expert disclosure (supplemental DEW). -->

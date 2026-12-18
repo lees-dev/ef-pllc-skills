@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-stowers-demand v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-stowers-demand v0.2.0
 
 <!-- File name when final: YY.MM.DD Stowers Demand; {{RECIPIENT}}. Letter blocks follow ef-house-style templates/blocks.md. Every [cite] below is a Bates number or page:line. Delete these comments before review. -->
 

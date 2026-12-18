@@ -2,13 +2,13 @@
 name: ef-deadlines-dco
 description: "Use when computing or calendaring a case's deadlines: limitations, the docket control order, rule deadlines, the firm's reminder schedule and Outlook entries."
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Deadlines, the DCO and the firm's reminders
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's DCO date calculator, the main workbook's Case Checklist, the DWQ and Pleadings SOPs, and the recurring text of 1,342 PDFs and 156 firm drafts named as docket control or scheduling orders across 90 client matters.
+> Changelog: 2026-12-18 v0.2.0 - Case Checklist rows are for the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; the description is quoted so it parses as YAML.
 
 ## What this does
 
@@ -63,7 +63,7 @@ The rules never to miss. The full schedule, rule table and Case Checklist mappin
 
 Fill `templates/deadline-schedule.md` (the schedule and the Case Checklist rows) and `templates/calendar-entries.md` (one line per Outlook entry). The header reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-deadlines-dco v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-deadlines-dco v0.2.0`
 
 Name the file `YY.MM.DD Deadlines; <Last>, <First>`.
 

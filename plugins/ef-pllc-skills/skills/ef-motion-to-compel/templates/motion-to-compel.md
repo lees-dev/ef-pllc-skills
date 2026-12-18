@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-motion-to-compel v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-motion-to-compel v0.2.0
 
 <!-- File name: YY.MM.DD Plf's MTC {{Subject}}. The four parts Matilda's drafting path writes (background, argument, conference, prayer) map to sections II-III, IV-V, the Certificate of Conference, and VI. Every fact cites an exhibit and page. Case law only from references/authorities.md; pin cites and quotations stay [UNVERIFIED] until read. Redact sensitive data in every exhibit (Rule 21c). -->
 

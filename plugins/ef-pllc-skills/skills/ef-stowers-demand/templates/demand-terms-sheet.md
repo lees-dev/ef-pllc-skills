@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-stowers-demand v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-stowers-demand v0.2.0
 
 # Stowers demand terms sheet
 

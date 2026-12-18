@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-18001-affidavits v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-18001-affidavits v0.2.0
 
 # Notice of service of 18.001 affidavits
 

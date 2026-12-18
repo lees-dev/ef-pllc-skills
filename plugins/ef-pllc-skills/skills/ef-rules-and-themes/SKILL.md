@@ -2,13 +2,13 @@
 name: ef-rules-and-themes
 description: Use when building a case's rules of the road (safety rules and principles), themes, anchors or case language for a demand, depositions or trial in a Texas personal-injury matter.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Rules, Principles and Themes
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the main case workbook's Rules, Principles & Themes, Anchors, Language of Case, Concepts, Theory & Law, Defense Arguments and Credibility Issues sheets, and the liability sections that recur in 461 demand documents across 65 matters.
+> Changelog: 2026-12-18 v0.2.0 - Sheets are drafted in the main workbook's `MTD-` copy, never the firm's file; the harms cite the records; an `MTD-` file is never cited.
 
 ## What this does
 
@@ -61,7 +61,7 @@ Full method in `references/playbook.md`. Never miss these:
 
 Fill `templates/rules-of-the-road.md` (the annotated rules list and the Rules, Principles & Themes sheet), `templates/case-language-and-anchors.md` (Language of Case, Anchors, Concepts, Theory & Law, Defense Arguments, Credibility Issues) and `templates/rules-deployment.md`. The header reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-rules-and-themes v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-rules-and-themes v0.2.0`
 
 These go in the main workbook's `MTD-` copy (`MTD-0 - <Last>, <First>`), never the firm's own; a stand-alone copy is named the firm's way (`ef-house-style`), for example `YY.MM.DD Rules of the Road; <Defendant>`.
 

@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-client-deposition-prep v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-client-deposition-prep v0.2.0
 ATTORNEY WORK PRODUCT - PREPARED IN ANTICIPATION OF LITIGATION
 
 # Deposition prep meeting: {{CLIENT_NAME}}

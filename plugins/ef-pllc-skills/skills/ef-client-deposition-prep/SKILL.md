@@ -2,13 +2,13 @@
 name: ef-client-deposition-prep
 description: Use when the defense notices our client's deposition, or when asked to prepare the client to testify, e.g. "send the depo prep letter" or "outline the prep meeting for the client's deposition".
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Client deposition preparation
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's client deposition letter (sent in 30 matters), its Depositions, Med Chron and DME SOPs, and TRCP 199.5.
+> Changelog: 2026-12-18 v0.2.0 - Deposition Index rows go in the main workbook's `MTD-` copy; facts cite the records, never the Med Chron or an `MTD-` file.
 
 ## What this does
 
@@ -51,7 +51,7 @@ The full rules are in `references/playbook.md`. These are the ones never to miss
 
 ## Output
 
-1. The client letter (`templates/client-deposition-letter.md`), headed `DRAFT - FOR ATTORNEY REVIEW - ef-client-deposition-prep v0.1.0` until the attorney approves it. The header is removed only for the final, signed letter.
+1. The client letter (`templates/client-deposition-letter.md`), headed `DRAFT - FOR ATTORNEY REVIEW - ef-client-deposition-prep v0.2.0` until the attorney approves it. The header is removed only for the final, signed letter.
 2. The prep-meeting agenda (`templates/prep-meeting-agenda.md`), an internal work-product document that keeps the draft header.
 3. The notice handling: the file name, calendar entries and Deposition Index row.
 

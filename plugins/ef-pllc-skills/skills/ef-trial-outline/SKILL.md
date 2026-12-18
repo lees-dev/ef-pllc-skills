@@ -2,13 +2,13 @@
 name: ef-trial-outline
 description: Use when a case is set for trial and the firm needs its Pretrial or Trial Outline, motion in limine, TRCP 194.4 witness or exhibit list, deposition designations, order of proof or jury charge.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Pretrial and Trial Outlines
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's blank Pretrial Outline (9 sheets) and the structure of its Trial Outline (13 sheets), the main case workbook's Case Checklist, Motion in Limine and Jury Charge sheets, and the recurring text of 113 limine, 102 jury charge, 243 witness-list and 117 exhibit-list documents across 35, 34, 54 and 36 matters, plus a read of 1,500 of the 1,543 received limine PDFs (36 of 37 matters).
+> Changelog: 2026-12-18 v0.2.0 - Pretrial and Trial Outlines are drafted in `MTD-` copies and main-workbook sheets in its `MTD-` copy; charge evidence is cited by exhibit, Bates or page:line; an `MTD-` file is never cited.
 
 ## What this does
 
@@ -65,7 +65,7 @@ Fill, as the task needs:
 - `templates/trial-outline.md` (the Trial Outline, in `MTD-0 - Trial Outline; <Plaintiff> v. <Defendant>`, and the trial notebook tab list)
 - `templates/motion-in-limine.md`, `templates/witness-list.md`, `templates/exhibit-list.md`, `templates/proposed-jury-charge.md`
 
-Every output starts with the header `DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.1.0`. Name files the firm's way (`ef-house-style`), for example `YY.MM.DD Plf's Motion in Limine`, `YY.MM.DD Plf's TRCP 194.4 Witness List`, `YY.MM.DD Plf's TRCP 194.4 Exhibit List`, `YY.MM.DD Plf's Deposition Designations; <Deponent>`, `YY.MM.DD Plf's Proposed Jury Charge`.
+Every output starts with the header `DRAFT - FOR ATTORNEY REVIEW - ef-trial-outline v0.2.0`. Name files the firm's way (`ef-house-style`), for example `YY.MM.DD Plf's Motion in Limine`, `YY.MM.DD Plf's TRCP 194.4 Witness List`, `YY.MM.DD Plf's TRCP 194.4 Exhibit List`, `YY.MM.DD Plf's Deposition Designations; <Deponent>`, `YY.MM.DD Plf's Proposed Jury Charge`.
 
 ## Verify before you hand it over
 

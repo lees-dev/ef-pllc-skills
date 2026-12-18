@@ -8,7 +8,7 @@ metadata:
 
 # The main case workbook ("0 - Last, First")
 
-> Changelog: 2026-12-18 v0.2.0 - Rows go in an `MTD-` copy beside the firm's main workbook, never into it, because the firm's workbook is its answer key; an `MTD-` file is never a source.
+> Changelog: 2026-12-18 v0.2.0 - Rows go in an `MTD-` copy beside the firm's main workbook, never into it, because the firm's workbook is its answer key; an update copies the firm's file under its exact name and layout, a new one starts from the blank template; the draft label stays in the report; an `MTD-` file is never a source; the description is quoted so it parses as YAML.
 
 ## What this does
 

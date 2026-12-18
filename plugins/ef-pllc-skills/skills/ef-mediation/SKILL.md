@@ -2,13 +2,13 @@
 name: ef-mediation
 description: "Use when preparing a case for mediation: net-to-client scenarios, the confidential mediation statement, client prep, tracking the moves, or drafting the mediated settlement or Rule 11 agreement."
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Mediation preparation and agreement
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's mediation spreadsheets (189 across 170 matters), its mediation letters and notes (86 firm drafts across 37 matters), the Economic Damages template, the DCO calculator, the main case workbook's Anchors and Defense Arguments sheets, and CPRC ch. 154.
+> Changelog: 2026-12-18 v0.2.0 - The mediation spreadsheet is drafted in an `MTD-` copy and the damages and reduction sheets are updated by their own skills; the statement cites the records, never the Med Chron or a workbook; the description is quoted so it parses as YAML.
 
 ## What this does
 
@@ -58,7 +58,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 Fill the templates the step calls for. Every draft is headed:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.2.0`
 
 The mediation statement also carries `CONFIDENTIAL MEDIATION COMMUNICATION - CPRC 154.073 - FOR THE MEDIATOR ONLY` unless the attorney marks parts shareable. Name files the firm's way (`ef-house-style`), for example `YY.MM.DD Ltr to Mediator; Confidential Mediation Statement` and `YY.MM.DD Ltr to Client; Mediation`.
 

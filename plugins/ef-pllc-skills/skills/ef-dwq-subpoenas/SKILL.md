@@ -2,13 +2,13 @@
 name: ef-dwq-subpoenas
 description: Use when a DWQ notice of intent, vendor waiver, subpoena or certificate/notice of delivery arrives in an EF PLLC matter, or the firm must issue a DWQ to a provider or a witness subpoena.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # DWQs and Subpoenas
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's DWQ SOP, the main case workbook (Subpoena Index, Witness Index), 138 firm drafts across 25 matters (63 on quashing), 1,887 notices, DWQs and delivery certificates across 65 matters, and the TRCP and CPRC texts.
+> Changelog: 2026-12-18 v0.2.0 - Subpoena Index, Discovery Index and Chronology rows go in the main workbook's `MTD-` copy, and Med Chron entries go to ef-medical-chronology; an `MTD-` file is never cited.
 
 ## What this does
 
@@ -74,7 +74,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 Fill the template for the task: `templates/defense-dwq.md` (review memo, limit email, records request), `templates/motion-to-quash.md`, `templates/firm-dwq.md`, `templates/witness-subpoena.md`, and always `templates/subpoena-index.md`. Each starts with:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.2.0`
 
 ## Verify before you hand it over
 

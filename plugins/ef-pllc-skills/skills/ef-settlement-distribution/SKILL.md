@@ -2,13 +2,13 @@
 name: ef-settlement-distribution
 description: "Use when a case settles and the money must reach everyone: release review, settlement statement and client packet, IOLTA deposit, final accounting checks, referring-attorney fee, closing."
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Settlement to the last check
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the Settlement SOP's sequence, the Final Accounting, Case Expenses, Economic Damages and Reduction Requests templates, and the firm's settlement documents (444 firm drafts across 71 matters, plus releases in 81 matters).
+> Changelog: 2026-12-18 v0.2.0 - Final accounting, settlement and case expense spreadsheets are drafted in `MTD-` copies, never the firm's files; expense figures cite the invoices; an `MTD-` file is never cited; the description is quoted so it parses as YAML.
 
 ## What this does
 
@@ -62,7 +62,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 Fill the templates the step calls for. Every draft is headed:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.2.0`
 
 File names (`ef-house-style`):
 

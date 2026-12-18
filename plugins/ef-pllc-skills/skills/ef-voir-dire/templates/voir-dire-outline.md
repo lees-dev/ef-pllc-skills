@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-voir-dire v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-voir-dire v0.2.0
 
 # Voir Dire - {{PLAINTIFF}} v. {{DEFENDANT}}
 

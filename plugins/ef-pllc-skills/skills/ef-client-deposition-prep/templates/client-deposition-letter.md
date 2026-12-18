@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-client-deposition-prep v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-client-deposition-prep v0.2.0
 (Remove this line only when the attorney approves and signs the final letter.)
 
 {{FIRM_LETTERHEAD}}

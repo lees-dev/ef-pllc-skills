@@ -2,13 +2,13 @@
 name: ef-expert-designation
 description: Use when an EF PLLC matter needs its designation of expert witnesses (DEW), a supplemental or amended DEW, the expert part of required disclosures, or a review of the defense's designation.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Designation of Expert Witnesses
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from 178 firm designation drafts across 36 matters, 36 designations in the firm's exemplar folder (5 marked best), 63 master-designation documents from 9 completed cases, the Case Checklist and DCO calculator templates, the Discovery SOP, and the TRCP and CPRC texts.
+> Changelog: 2026-12-18 v0.2.0 - Witness Index, Discovery Index and Case Checklist updates go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited.
 
 ## What this does
 
@@ -61,7 +61,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 Fill `templates/designation.md` (the DEW), `templates/deadline-worksheet.md`, and, for a defense designation, `templates/defense-designation-review.md`. Each starts with:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-expert-designation v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-expert-designation v0.2.0`
 
 Name files the firm's way (`ef-house-style`): `YY.MM.DD Plf DEW`, `YY.MM.DD Plf 1st Supp DEW`, `YY.MM.DD Plf 1st Amd DEW`, `YY.MM.DD Plf 2nd Supp to 1st Amd DEW`; the defense's as `YY.MM.DD Def DEW (<Def short name>)`.
 

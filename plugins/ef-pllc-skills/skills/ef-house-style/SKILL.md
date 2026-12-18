@@ -8,7 +8,7 @@ metadata:
 
 # EF PLLC house style
 
-> Changelog: 2026-12-18 v0.2.0 - Names a Matilda or Claude draft of a firm workbook `MTD-` followed by the firm's file name.
+> Changelog: 2026-12-18 v0.2.0 - Names a Matilda or Claude draft of a firm workbook `MTD-` followed by the firm's exact file name, and the naming check accepts it and the firm's `0 - ` workbook names.
 
 ## What this does
 

@@ -2,13 +2,13 @@
 name: ef-voir-dire
 description: "Use when preparing jury selection for a Texas personal-injury trial: the voir dire outline, panel questions, scaled questions, juror questionnaire, or challenge-for-cause lock-ins."
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Voir Dire Outline
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the method in the firm's Trial Outline voir dire sheets (structure and generic method only), the main case workbook's Voir Dire sheet, and the recurring headings and questionnaire structure in 320 jury-selection documents across 28 matters.
+> Changelog: 2026-12-18 v0.2.0 - Voir Dire rows go in `MTD-` copies of the main workbook and Trial Outline; defense arguments cite their original source; an `MTD-` file is never cited; the description is quoted so it parses as YAML.
 
 ## What this does
 
@@ -60,7 +60,7 @@ Full method in `references/playbook.md`; questions in `references/question-bank.
 
 Fill `templates/voir-dire-outline.md` (Voir Dire sheet rows and the Trial Outline voir dire sheet, each for the firm file's `MTD-` copy, and the cause-challenge log), and `templates/juror-questionnaire.md` when the court allows one. The header reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-voir-dire v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-voir-dire v0.2.0`
 
 Name files the firm's way (`ef-house-style`), for example `YY.MM.DD Plf's Voir Dire Outline` and `YY.MM.DD Plf's Proposed Supplemental Juror Questionnaire`.
 

@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-deadlines-dco v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-deadlines-dco v0.2.0
 
 # Deadline schedule: {{LAST}}, {{FIRST}}
 

@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-mediation v0.2.0
 
 Two parts: (A) the letter to the client, (B) the agenda for the prep meeting. Remove the draft header only from the final, signed letter.
 

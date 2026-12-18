@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.2.0
 
 <!-- Use Part A only when specific responsive material is actually withheld (comment 3 to Rule 193). Never list the firm's own communications with the client or the firm's litigation documents made after the client consulted the firm about this claim (Rule 193.3(c)). Part B is served only after the defendant asks in writing, within 15 days of that request (Rule 193.3(b)). -->
 

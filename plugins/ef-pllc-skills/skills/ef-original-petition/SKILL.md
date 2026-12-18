@@ -2,13 +2,13 @@
 name: ef-original-petition
 description: Use when drafting, reviewing or amending Plaintiff's Original Petition in a Texas personal-injury suit (car, truck, premises, product, workplace), including adding a defendant.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Plaintiff's Original Petition
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from 260 firm petition drafts across 88 matters (131 drafts across 68 matters dated 2024-2026 set the current form), 51 amended-petition drafts across 13 matters, the Pleadings SOP, the Case Checklist and Pleadings Index sheets of the main case workbook, and the DCO date calculator.
+> Changelog: 2026-12-18 v0.2.0 - Pleadings Index and Case Checklist entries go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited.
 
 ## What this does
 
@@ -71,7 +71,7 @@ Which modules (from `references/causes-of-action.md`) by case type:
 
 Fill `templates/original-petition.md` (or `templates/amended-petition.md`), then `templates/filing-checklist.md`. The first line reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-original-petition v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-original-petition v0.2.0`
 
 Name the draft the firm's way: `YY.MM.DD Plf's Original Petition` (two or more plaintiffs: `Plfs' Original Petition`; amended: `Plf's 1st Amd Petition`, `2nd Amd`, `3rd Amd`). See `ef-house-style`.
 

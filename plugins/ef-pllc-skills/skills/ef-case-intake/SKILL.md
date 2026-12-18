@@ -2,13 +2,13 @@
 name: ef-case-intake
 description: "Use when a new personal-injury case comes in: intake questions, conflict check, sign-up papers, referring-attorney paperwork, limitations date, insurance tower, first tasks and case evaluation."
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # New case intake and evaluation
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's Client Questionnaire (in 151 matters), its letter agreement with power of attorney (signed copies in 28 matters), 107 consents to associate across 41 matters, its conflict waiver (8 matters) and welcome letter (12-14 matters), the Insurance and Contractual Issues sheet (159 matters), the main case workbook (Investigation, Case Checklist), the DCO calculator, and the General and Settlement SOPs.
+> Changelog: 2026-12-18 v0.2.0 - The new main workbook is drafted as `MTD-0 - <Last>, <First>` from the blank template and investigation tasks are marked there; an `MTD-` file is never cited; the description is quoted so it parses as YAML.
 
 ## What this does
 
@@ -60,7 +60,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 Fill `templates/intake-evaluation-memo.md` first; then the package (`templates/sign-up-package.md`) and, for a referred case, `templates/referral-paperwork.md`. Each draft's first line is:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-case-intake v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-case-intake v0.2.0`
 
 File names, the firm's way (`ef-house-style`): `YY.MM.DD Client Intake Questionnaire`, `YY.MM.DD CTA; <Referring Attorney>`, `YY.MM.DD Letter to Client; Welcome Letter`, and the workbook's draft `MTD-0 - <Last>, <First>` (staff save the approved workbook as `0 - <Last>, <First>`).
 

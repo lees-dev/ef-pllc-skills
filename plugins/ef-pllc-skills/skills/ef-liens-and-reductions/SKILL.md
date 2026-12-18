@@ -2,13 +2,13 @@
 name: ef-liens-and-reductions
 description: "Use when finding or resolving claims on a recovery: provider reduction requests, hospital liens, Medicare, Medicaid, health-plan or ERISA subrogation, workers' comp, child support, funding payoffs."
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Liens and subrogation: reduction requests and payoffs
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the Settlement and Liens & Subro SOPs, the Reduction Requests and Economic Damages templates, and the firm's reduction, lien, subrogation, Medicare/Medicaid and LOP letters (about 1,000 firm drafts across 120 matters).
+> Changelog: 2026-12-18 v0.2.0 - The Reduction Requests sheet is drafted in `MTD-0 - Reduction Rqst Efforts; <Last>` and Economic Damages figures go to ef-economic-damages; expense figures cite the invoices; an `MTD-` file is never cited; the description is quoted so it parses as YAML.
 
 ## What this does
 
@@ -57,7 +57,7 @@ The full rules are in `references/playbook.md`; the per-claim rules are in `refe
 
 Fill `templates/reduction-tracker.md` and the letters it calls for. Every draft is headed:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-liens-and-reductions v0.2.0`
 
 Name files the firm's way (`ef-house-style`):
 

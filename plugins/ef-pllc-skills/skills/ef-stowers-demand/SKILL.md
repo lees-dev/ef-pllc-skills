@@ -2,13 +2,13 @@
 name: ef-stowers-demand
 description: Use when asked to draft, review or update a Stowers or policy-limits demand to a liability carrier or defense counsel in a Texas injury case, e.g. "draft the Stowers demand for the limits".
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Stowers demand letter
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from 378 firm demand drafts across 60 matters, 277 more in 19 completed cases, the main case workbook (Case Checklist; Rules, Principles & Themes) and the Stowers authorities checked for Matilda's drafting checklist.
+> Changelog: 2026-12-18 v0.2.0 - Treatment and damages cite the provider's records by Bates or page, never the Med Chron or an `MTD-` file.
 
 ## What this does
 
@@ -61,7 +61,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 Fill `templates/stowers-demand.md`; keep the terms sheet with it in the matter file. The draft's first line is:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-stowers-demand v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-stowers-demand v0.2.0`
 
 The letter itself carries `CONFIDENTIAL - FOR SETTLEMENT PURPOSES ONLY` and a Re: block naming it a TRE 408 Stowers demand. Name the file the firm's way (`ef-house-style`).
 

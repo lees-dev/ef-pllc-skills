@@ -2,13 +2,13 @@
 name: ef-confidentiality-privilege
 description: Use when client information may leave a matter or the firm (produce, file, share, send to a vendor, tool or model), or when asked about privilege, work product, redaction or a privilege log.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Confidentiality and privilege check
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's rules for agents working on client data, its Production Index redaction-log column, its discovery staging (NTP / Attn Review / Do Not Produce), TRCP 21c, 192.5 and 193.3, and TRE 408, 503 and 511.
+> Changelog: 2026-12-18 v0.2.0 - Redactions are logged in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited.
 
 ## What this does
 
@@ -57,7 +57,7 @@ The full rules are in `references/playbook.md`. These are the ones never to miss
 2. Where needed, the withholding statement and `templates/privilege-log.md`.
 3. A redaction log entry for each redaction.
 
-Header: `DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.1.0`.
+Header: `DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.2.0`.
 
 ## Verify before you hand it over
 

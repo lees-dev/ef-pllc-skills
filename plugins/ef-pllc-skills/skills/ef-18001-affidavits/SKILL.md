@@ -2,13 +2,13 @@
 name: ef-18001-affidavits
 description: Use when preparing, serving or tracking 18.001 billing, medical or radiology records affidavits, calendaring their deadlines, or answering a defense counteraffidavit (motion to strike).
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # 18.001 and business-records affidavits
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's affidavit forms and notices (95 notices across 32 matters; custodian affidavits in 99 matters; 2,491 named affidavit files in 65 matters), its counteraffidavit motions, the Case Checklist's affidavit deadlines, the DCO calculator, Matilda's 18.001 checker, and CPRC 18.001 as amended in 2019, verified 2026-12-04.
+> Changelog: 2026-12-18 v0.2.0 - Tracking columns are updated in `MTD-` copies beside the firm's files, never in them; an `MTD-` file is never cited.
 
 ## What this does
 
@@ -56,7 +56,7 @@ Full rules in `references/playbook.md`; deadlines in `references/deadlines.md`. 
 
 Use `templates/affidavits.md` (medical, billing and radiology records affidavits), `templates/notice-of-service.md`, `templates/affidavit-tracker.md` and, for a counteraffidavit, `templates/counteraffidavit-response.md`. Every draft is headed:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-18001-affidavits v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-18001-affidavits v0.2.0`
 
 File names: `YY.MM.DD Medical Records Affidavit; {{PROVIDER}}` (and `Billing`, `Radiology`); the notice `YY.MM.DD Plf's Notice of Service of Affidavits (18.001); {{PROVIDERS or "All Providers"}}` (the firm's older notices are named `Notice of Filing Affidavits`; ef-house-style).
 
