@@ -37,7 +37,7 @@ Stop and tell the attorney at once if the due date has passed or will pass befor
 7. **RFAs.** Admit, deny, or explain in detail why the client cannot. "Deny as phrased" only when part of the request is true and part is not, and then say which part. Lack of knowledge needs the reasonable-inquiry statement (Rule 198.2(b)).
 8. **Verification.** The client signs the interrogatory answers under oath, by notary jurat or by a CPRC 132.001 unsworn declaration (`templates/verification.md`). Answers about persons with knowledge, trial witnesses and legal contentions need no client signature (Rule 197.2(d)).
 9. **Attorney review**, then the attorney signs (Rule 191.3). Serve on all counsel of record (Rule 191.5) by email or e-service; responses are not filed (Rule 191.4(a)). Save the service email to `0 - Proof of Service`, the Word draft to `0 - Word`, and update the Discovery Index and Production Index in the `MTD-` copy.
-10. **Supplement on the Disc'y SOP routine** whenever new records, witnesses or expert materials arrive (Rule 193.5): identify what is new, stage it in NTP or Attn Rev, draft the supplemental response or disclosure (or supplemental DEW), serve by email, save proof of service (`templates/supplemental.md`).
+10. **Supplement on the Disc'y SOP routine** whenever new records, witnesses or expert materials arrive (Rule 193.5): identify what is new, stage it in NTP or Attn Rev, draft the supplemental response or disclosure (or supplemental DEW), and once the attorney approves and signs it, serve by email and save proof of service (`templates/supplemental.md`).
 
 ## Playbook
 
@@ -53,6 +53,7 @@ The full list is in `references/playbook.md`; the objection wording is in `refer
 - **Supplement reasonably promptly.** A supplement served less than 30 days before trial is presumed late (Rule 193.5(b)), and the evidence may be excluded (Rule 193.6).
 - **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
+- **Nothing goes out until the attorney approves it.** You draft; a person sends, serves or files only after the attorney approves. You never sign: the attorney or the firm's authorized signer signs for the firm, and the client or custodian signs their own part.
 
 ## Output
 

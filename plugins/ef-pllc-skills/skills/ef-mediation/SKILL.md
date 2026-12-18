@@ -37,9 +37,9 @@ Never assume a limit, an offer, a lien or the client's authority. Missing items 
 3. **Build the mediation spreadsheet** in an `MTD-` copy beside the firm's file (`templates/mediation-spreadsheet.md`): the economic damages, then the net to the client at several gross numbers (the demand, a likely middle, the walk-away floor), with the fee at the contract's rate.
 4. **Draft the confidential mediation statement** (`templates/mediation-statement.md`) using the workbook and Med Chron to find the facts, each fact cited to its original record (document and page, Bates or page:line), never to a workbook or the Med Chron, marked for what the mediator may share.
 5. **Prepare the presentation** if the attorney wants one (PowerPoint, per the General SOP): the rules, the story, the damage model, the anchors.
-6. **Send the client letter and hold the prep meeting** (`templates/client-mediation-letter.md`). Get the client's settlement authority in writing.
+6. **Once the attorney approves the client letter, send it and hold the prep meeting** (`templates/client-mediation-letter.md`). Get the client's settlement authority in writing.
 7. **On the day**, keep the tracker (`templates/mediation-notes.md`): every move in the Plaintiffs | Mid-Point | Defendants table, the defense arguments as relayed, any mediator's proposal and its deadline.
-8. **If it settles**, fill and sign the agreement before leaving (`templates/mediated-settlement-agreement.md`), then hand off to `ef-settlement-distribution`. **If not**, record the impasse, any mediator's proposal, and the follow-up plan (updated demand, Stowers timing, depositions).
+8. **If it settles**, fill in the agreement for the attorney's review (`templates/mediated-settlement-agreement.md`); the parties and their attorneys sign it before leaving, never you; then hand off to `ef-settlement-distribution`. **If not**, record the impasse, any mediator's proposal, and the follow-up plan (updated demand, Stowers timing, depositions).
 
 ## Playbook
 
@@ -51,9 +51,10 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **The damage model.** Documents, losses, witnesses, story (General SOP): every number in the statement traces to a record, and the non-economic number is tied to anchors from the evidence.
 - **Know their arguments.** Answer each item on the Defense Arguments sheet, with the record that answers it.
 - **Confidential means confidential.** Communications in the mediation are confidential and not admissible (CPRC 154.073); the mediator shares only what we authorize (154.053). Mark every document.
-- **Sign before you leave.** A settlement is written and signed at the table, with every essential term (TRCP 11; CPRC 154.071).
+- **Sign before you leave.** A settlement is written and signed at the table by the parties and their attorneys, with every essential term (TRCP 11; CPRC 154.071).
 - **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Work in a copy beside the firm's mediation spreadsheet, named `MTD-` plus its exact file name; if that copy exists, ask before replacing it. The Economic Damages and Reduction Requests copies belong to their own skills. Never cite an `MTD-` file.
+- **Nothing goes out until the attorney approves it.** You draft; a person sends, serves or files only after the attorney approves. You never sign: the attorney or the firm's authorized signer signs for the firm, and the client or custodian signs their own part.
 
 ## Output
 

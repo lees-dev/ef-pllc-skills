@@ -39,7 +39,7 @@ Never assume an opinion, a qualification, a fee or a date. An opinion the expert
 5. **Non-retained experts**: treating providers from the disclosures (their records state their opinions); investigating officers, accident investigators and the medical examiner; custodians of medical and billing records (through records, DWQs and affidavits, including reasonableness and necessity).
 6. **Closing sections**: Defendants' Experts (cross-designation without waiving challenges); Other Witnesses; Rebuttal Experts; De-Designation of Experts; Supplementation of All Discovery Responses; Reservation of Rights.
 7. **Check reliability foundations** for each retained opinion (`references/playbook.md` section 7).
-8. **Serve and record**: serve under TRCP 21a, save proof of service to the discovery proof-of-service folder, update the Witness Index (Disclosed?), the Discovery Index and the Case Checklist in the main workbook's `MTD-` copy.
+8. **Once the attorney approves and signs it, serve and record**: serve under TRCP 21a, save proof of service to the discovery proof-of-service folder, update the Witness Index (Disclosed?), the Discovery Index and the Case Checklist in the main workbook's `MTD-` copy.
 9. **When the defense designates**: fill `templates/defense-designation-review.md` (counteraffidavits, challenge deadline, depositions, rebuttal).
 10. **Supplement** whenever an expert gets new material or a new opinion, and in trial preparation (`references/playbook.md` section 8).
 
@@ -57,6 +57,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Supplement reasonably promptly** and never inside 30 days of trial without the attorney's decision (TRCP 193.5, 193.6).
 - **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
+- **Nothing goes out until the attorney approves it.** You draft; a person sends, serves or files only after the attorney approves. You never sign: the attorney or the firm's authorized signer signs for the firm, and the client or custodian signs their own part.
 
 ## Output
 

@@ -39,7 +39,7 @@ Stop and ask the attorney before sending a governmental notice when the incident
 ## Steps
 
 1. **List the recipients** from the crash report, questionnaire and intake memo: every driver, owner, employer and motor carrier; every carrier on both sides; anyone holding video or physical evidence; any governmental unit. Fill the recipient table in the open items.
-2. **Send the evidence letters first.** Preservation goes the same day the firm is retained for anything that can be lost: vehicles before salvage, event-data recorders, business video (often overwritten in days or weeks), trucking logs (a motor carrier must keep records of duty status for only six months).
+2. **Draft the evidence letters first**, for the attorney's approval the same day; once approved, they are sent. Preservation goes the same day the firm is retained for anything that can be lost: vehicles before salvage, event-data recorders, business video (often overwritten in days or weeks), trucking logs (a motor carrier must keep records of duty status for only six months).
 3. **LOR to each liability carrier** (`templates/lor-liability-carrier.md`), with preservation included when the carrier's insured holds the evidence.
 4. **Notice of claim to the client's own carrier** (`templates/notice-own-carrier.md`) for PIP and UM/UIM, asking for the policy, declarations page, claim forms and any signed rejection.
 5. **Preservation letters** to everyone else (`templates/preservation-letter.md`), using `references/preservation-lists.md` for the list that fits.
@@ -62,6 +62,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **No admissions and no medical detail.** These letters announce representation and demand preservation; injuries and treatment wait for the demand.
 - **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.
+- **Nothing goes out until the attorney approves it.** You draft; a person sends, serves or files only after the attorney approves. You never sign: the attorney or the firm's authorized signer signs for the firm, and the client or custodian signs their own part.
 
 ## Output
 
