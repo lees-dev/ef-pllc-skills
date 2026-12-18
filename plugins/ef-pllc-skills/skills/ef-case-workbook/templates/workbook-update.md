@@ -42,6 +42,7 @@ Give each sheet's rows in its exact column order (see `references/sheets.md`). L
 ## Open items for attorney review
 
 - Break and Bates-label <file> (each combined original staff have not yet broken and labelled; cited meanwhile by its own pages): {{list}}
+- Documents not yet Bates-labelled (indexed by file name and page): {{list}}
 - Hot and Admissible proposals to confirm: {{list}}
 - Suggested Photo images: {{list}}
 - Facts with no source: {{list}}

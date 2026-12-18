@@ -74,6 +74,7 @@ A proposal for staff: they make or approve the broken, Bates-labelled firm docum
 ## Open items for attorney review
 
 - Break and Bates-label <file> (each combined original staff have not yet broken and labelled; cited meanwhile by its own pages): {{list}}
+- Documents not yet Bates-labelled (indexed by file name and page): {{list}}
 - Facts with no source (kept out of the workbook): {{list}}
 - Hot and Admissible proposals to confirm: {{list}}
 - Suggested Photo images and their sources: {{list}}

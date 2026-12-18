@@ -82,4 +82,4 @@ Your rows are in the draft copy, `MTD-` plus the firm's file name (`MTD-0 - <Las
 
 ## Open items for attorney review
 
-End every output with this list: "break and Bates-label <file>" for each combined original staff have not yet broken and Bates-labelled; facts with no source; Hot and Admissible calls to confirm; suggested Photo images; people whose role, deposition or disclosure status is unknown; sheets the firm usually leaves empty that this matter may need; and deadlines seen in the documents, to hand to `ef-deadlines-dco`.
+End every output with this list: "break and Bates-label <file>" for each combined original staff have not yet broken and Bates-labelled; every other document not yet Bates-labelled, indexed by file name and page; facts with no source; Hot and Admissible calls to confirm; suggested Photo images; people whose role, deposition or disclosure status is unknown; sheets the firm usually leaves empty that this matter may need; and deadlines seen in the documents, to hand to `ef-deadlines-dco`.
