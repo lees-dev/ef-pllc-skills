@@ -8,7 +8,7 @@ metadata:
 
 # Client deposition preparation
 
-> Changelog: 2026-12-18 v0.3.0 - The client testifies from present memory: the rule that the client must not contradict earlier answers and the letter's set answer to "Is that all?" are gone, and any difference from an earlier answer, statement or record goes to the attorney for any correction or supplementation; a person sends the notice to the client only after the attorney approves it, and nothing goes out without that approval.
+> Changelog: 2026-12-18 v0.3.0 - The client testifies from present memory: the rule that the client must not contradict earlier answers and the letter's set answer to "Is that all?" are gone, and any difference from an earlier answer, statement or record goes to the attorney for any correction or supplementation; a person sends the notice to the client only after the attorney approves it, and nothing goes out without that approval; symptom matching is the attorney's check of the records, never a rule that the client's description must match the diagnoses, and the drafts give the client no answer to a question of fact.
 
 ## What this does
 
@@ -41,8 +41,8 @@ If the notice is missing, or it gives no date, stop and ask. If the date conflic
 
 The full rules are in `references/playbook.md`. These are the ones never to miss:
 
-- **Truth first.** The client answers from what they remember now. The prep compares that with the mechanism of injury, the records and their prior answers. Where it differs, or the client remembers more, the attorney finds out before the defense does and decides whether an earlier answer needs correction or supplementation; the client never changes an answer to match. Never script an answer, never give the client a set phrase, and never suggest a fact.
-- **Symptom matching.** The firm wins on credibility: the incident must make sense, the mechanism must be able to cause the injury, and the client's description of their symptoms and daily limits must match the diagnoses. The meeting walks the client through their own treatment timeline in order.
+- **Truth first.** The client answers from what they remember now. The prep compares that with the mechanism of injury, the records and their prior answers. Where it differs, or the client remembers more, the attorney finds out before the defense does and decides whether an earlier answer needs correction or supplementation; the client never changes an answer to match. Never script an answer, never give the client a set answer to a question of fact, and never suggest a fact.
+- **Symptom matching is the attorney's check.** The firm wins on credibility: the incident must make sense, the mechanism must be able to cause the injury, and the defense will compare the client's description of their symptoms and daily limits with the diagnoses. The meeting walks the client through their own treatment timeline in order, and the client describes their symptoms and limits as they remember them. Where that differs from the diagnoses or the records, the attorney learns it before the deposition; never ask the client to bring their description into line with the diagnoses.
 - **Surface the issues early.** Gaps in treatment, pre-existing conditions, prior or later accidents and claims, social media, and anything the client said in a record that sounds wrong all come up in prep, never for the first time at the deposition.
 - **The rules at the table.** Objections are limited to "Objection, form", "Objection, leading" and "Objection, non-responsive". The client keeps answering unless told not to. Private conferences are allowed only to decide whether to assert a privilege, or during agreed breaks. Each side has six hours with the witness. The letter explains all of this because the client cannot ask during the deposition.
 - **Privilege.** The client does not discuss conversations with the firm or documents prepared for the case. The prep meeting is where those questions get answered.
@@ -64,7 +64,7 @@ Name the letter `MTD-YY.MM.DD Ltr to Client; Deposition Preparation` (`ef-house-
 - The date, time, place or link, and the deposition's format all match the notice exactly.
 - The documents section lists the SDT categories as the notice words them, or is deleted when there is no SDT.
 - Every fact in the agenda cites its source. Nothing in the client letter states a case fact the attorney has not approved.
-- Neither draft gives the client an answer to say or tells them to stay consistent with an earlier answer; each difference between the client's memory and an earlier answer, statement or record is listed for the attorney.
+- Neither draft gives the client an answer to a question of fact, suggests a fact, or tells them to stay consistent with an earlier answer or the diagnoses. The letter's process pointers (saying they are answering from memory, saying "I don't know" when they do not know, asking for clarification or to see a document) are kept as the template words them; each difference between the client's memory and an earlier answer, statement or record is listed for the attorney.
 - The rule statements match `references/authorities.md`. Anything not listed there as verified is marked `[UNVERIFIED]`.
 - Nothing from another client's matter.
 

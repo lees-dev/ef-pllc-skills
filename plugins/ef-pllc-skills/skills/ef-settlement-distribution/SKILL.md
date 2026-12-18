@@ -8,7 +8,7 @@ metadata:
 
 # Settlement to the last check
 
-> Changelog: 2026-12-18 v0.3.0 - The release redline goes back to opposing counsel only after the attorney approves it, and a person sends it; the final accounting template, playbook and SOP sequence reserve each check's signature for the firm's authorized signer after the attorney approves the accounting; the SOP sequence's release steps wait for the attorney's approval.
+> Changelog: 2026-12-18 v0.3.0 - The release redline goes back to opposing counsel only after the attorney approves it, and a person sends it; the final accounting template, playbook and SOP sequence reserve each check's signature for the firm's authorized signer after the attorney approves the accounting; the SOP sequence's release steps, settlement letters and reduction requests, and the playbook's sending of the executed release, wait for the attorney's approval.
 
 ## What this does
 

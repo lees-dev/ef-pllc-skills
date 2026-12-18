@@ -8,7 +8,7 @@ metadata:
 
 # Medical chronology (Med Chron)
 
-> Changelog: 2026-12-18 v0.3.0 - The mechanism of injury matters because the defense will compare the client's testimony with it, not because the client must testify consistently with it; a difference goes to the attorney, and the client testifies to what they remember.
+> Changelog: 2026-12-18 v0.3.0 - The mechanism of injury matters because the defense will compare the client's testimony with it, not because the client must testify consistently with it; a difference goes to the attorney, and the client testifies to what they remember; symptom matching is the attorney's test of the records, not a rule for the client's testimony.
 
 ## What this does
 

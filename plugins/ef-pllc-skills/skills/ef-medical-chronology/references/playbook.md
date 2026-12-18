@@ -9,7 +9,7 @@ The Med Chron SOP's five principles:
 1. **Dominate information and credibility.** Know the records better than anyone in the case.
 2. **Understand** medical causation, the injury, symptom presentation, the effect on activities of daily living, permanence and long-term care needs.
 3. **Communicate** the same things to the jury and to the client.
-4. **Symptom matching.** The client's symptoms must match the injury, and the injury must match the mechanism.
+4. **Symptom matching.** The injury must match the mechanism, and the documented symptoms should match the injury. It is the attorney's test of the records and the case, not a rule for the client's testimony: the client testifies to what they remember, and where that differs from the records, the attorney learns it before the deposition.
 5. **Tell the story** through the medical witnesses, the expert witnesses and the before-and-after witnesses.
 
 The chronology is built so the attorney can move through voluminous records, see the legal consequences (causation and damages), and use them: presenting experts, cross-examining the defense's, and preparing the direct examination of before-and-after witnesses. The General SOP adds two principles: simplicity and clarity, and capturing information where it needs to be.

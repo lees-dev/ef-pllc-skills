@@ -48,7 +48,7 @@ The firm's positions, written as rules. Built from the Settlement SOP (sequence,
 ## 6. Execution and the check
 
 - Signing options (SOP): in person in the office with a notary; a digital notary; or the client signs before a notary at a bank or post office and sends a scan by text or email.
-- Send the executed release to the defense and calendar the deadline for receipt of the check (the agreement's deadline; if none, ask the attorney what to calendar).
+- Once the attorney approves sending it, a person sends the executed release to the defense and calendars the deadline for receipt of the check (the agreement's deadline; if none, ask the attorney what to calendar).
 - Scan the check and the IOLTA deposit receipt to the settlement folder's main page.
 
 ## 7. Trust account duties

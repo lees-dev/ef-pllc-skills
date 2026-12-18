@@ -8,7 +8,7 @@ metadata:
 
 # Records requests (M, B, R Recs)
 
-> Changelog: 2026-12-18 v0.3.0 - In litigation the 18.001 affidavits and their records are served on every party and only the notice of service is filed (CPRC 18.001(d-2), checked 2026-12-18); the affidavits and records are filed only when another rule or an order requires it, and then redacted.
+> Changelog: 2026-12-18 v0.3.0 - In litigation the 18.001 affidavits and their records are served on every party and only the notice of service is filed (CPRC 18.001(d-2), checked 2026-12-18); the affidavits and records are filed only when another rule or an order requires it, and then redacted; that service and filing belong to ef-18001-affidavits, after the attorney signs the notice.
 
 ## What this does
 
