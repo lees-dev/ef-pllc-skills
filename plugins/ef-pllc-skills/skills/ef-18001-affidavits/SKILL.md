@@ -8,7 +8,7 @@ metadata:
 
 # 18.001 and business-records affidavits
 
-> Changelog: 2026-12-18 v0.2.0 - Tracking columns are updated in `MTD-` copies beside the firm's files, never in them; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; line d of the billing affidavit excludes payments counted in b and c.
+> Changelog: 2026-12-18 v0.2.0 - Tracking columns are updated in `MTD-` copies beside the firm's files, never in them; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; line d of the billing affidavit excludes payments counted in b and c; the affidavit forms and tracker templates give their `MTD-` file names, and a records request is `MTD-` while it is Claude's draft.
 
 ## What this does
 

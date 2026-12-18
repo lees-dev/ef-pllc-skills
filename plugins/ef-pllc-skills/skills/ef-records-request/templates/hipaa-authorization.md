@@ -2,6 +2,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-records-request v0.2.0
 
 # HIPAA (EF) authorization: structure and element check
 
+File name of the form you fill: `MTD-YY.MM.DD HIPAA (EF); {{LAST}}, {{FIRST}}`. The form the client signs and returns is saved by staff without the prefix.
+
 The firm's authorization is a numbered form titled "Authorization for the Disclosure of Protected Health Information Pursuant to 45 C.F.R. § 164.508(a)(1)". This is its structure in the pack's words; use the firm's current form from Forms when it exists, and run the element check on whatever form is used.
 
 ```

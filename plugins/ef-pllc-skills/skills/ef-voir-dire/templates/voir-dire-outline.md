@@ -2,6 +2,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-voir-dire v0.2.0
 
 # Voir Dire - {{PLAINTIFF}} v. {{DEFENDANT}}
 
+Parts 1 and 2 go in the `MTD-` copies of the main workbook (`MTD-0 - <Last>, <First>`) and the Trial Outline (`MTD-0 - Trial Outline; {{PLAINTIFF}} v. {{DEFENDANT}}`), never the firm's files; a stand-alone copy is `MTD-YY.MM.DD Plf's Voir Dire Outline`.
+
 Matter: {{MATTER_ID}} | Court: {{COURT}} | Jurors: {{12 or 6}} | Strikes per side: {{N}} | Time allowed: {{MINUTES}} (source: {{COURT_ORDER / ASKED_AT_PRETRIAL / FIRM_DEFAULT_45}})
 Claim type: {{CLAIM}} | Insurer a party? {{YES/NO}} | Limine rulings applied: {{DATE_OF_RULING or PENDING}}
 

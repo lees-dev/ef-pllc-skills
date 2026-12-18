@@ -8,7 +8,7 @@ metadata:
 
 # DWQs and Subpoenas
 
-> Changelog: 2026-12-18 v0.2.0 - Subpoena Index, Discovery Index and Chronology rows go in the main workbook's `MTD-` copy, and Med Chron entries go to ef-medical-chronology; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval.
+> Changelog: 2026-12-18 v0.2.0 - Subpoena Index, Discovery Index and Chronology rows go in the main workbook's `MTD-` copy, and Med Chron entries go to ef-medical-chronology; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; the review memo, limit email, records request and witness subpoena templates give their `MTD-` file names; a received NOI or COD keeps the firm's name.
 
 ## What this does
 
@@ -33,7 +33,7 @@ Never assume a service date, a deposition date or an order number. Put anything 
 
 **A. Defense NOI or vendor waiver request arrives**
 
-1. Save it to the DWQ folder: issuing party, then entity subpoenaed (the target), then the NOI. Name it `YY.MM.DD NOI. <Target> (<record type>). (Order <no.>)`.
+1. Save it to the DWQ folder: issuing party, then entity subpoenaed (the target), then the NOI. Name the received NOI `YY.MM.DD NOI. <Target> (<record type>). (Order <no.>)`.
 2. Do not sign the waiver of notice and do not order copies on the vendor's form. The firm almost never waives; a waiver request is treated as notice that the defense intends to subpoena the target.
 3. Calendar, the same day: objections to the direct questions and our cross-questions due 10 days after service (TRCP 200.3(b)), entered as the SOP's "deadline to quash" unless the attorney sets another; and the deposition date in the notice (at least 20 days after service, TRCP 200.1(a)), the outer limit for a motion for protection (TRCP 176.6(e), 192.6(a)). Add 3 days if served by mail (TRCP 21a); compute under TRCP 4.
 4. Review the request to limit or quash with `references/playbook.md` section 3 (target, time period, record types, privacy, duplication, discovery period, form). Write the review in `templates/defense-dwq.md`.
@@ -43,7 +43,7 @@ Never assume a service date, a deposition date or an order number. Put anything 
 
 **B. Certificate or notice of delivery arrives (executed DWQ)**
 
-1. Download it from the e-file notification (or other transmission) and save it in the target's folder as `YY.MM.DD COD. <Target> (<record type>). (Order <no.>)`, or `NOD` when the vendor titles it a notice of delivery.
+1. Download it from the e-file notification (or other transmission) and save the received certificate in the target's folder as `YY.MM.DD COD. <Target> (<record type>). (Order <no.>)`, or `NOD` when the vendor titles it a notice of delivery.
 2. Update the Subpoena Index in the `MTD-` copy: date the issuing party received the records.
 3. Once the attorney approves it, request the records from the issuing party under TRCP 203 and 205 by email (`templates/defense-dwq.md`, records request) and save the email to the main correspondence folder. It need not go out the same day, but it always goes out before any deposition, expert designation or expert report.
 4. When the records come: save them as produced, review them, and index them in the Chronology and the Discovery Index of the main workbook's `MTD-` copy; hand the medical, billing and radiology records to `ef-medical-chronology` for the Med Chron's `MTD-` copy. Compare them with our records: gaps, providers we did not know, and records our experts have not seen. With the attorney's approval, send them to every expert and treating doctor who needs them (`ef-expert-designation`), and supplement our disclosures if they reveal a new provider or witness (TRCP 193.5).

@@ -2,7 +2,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.2.0
 
 # Disclosure (4): amount and method of calculating economic damages
 
-The firm's answer to TRCP 194.2(b)(4), in its usual order. Goes into the client's (supplemental) disclosures; ef-house-style sets the caption and signature blocks. Figures are taken from the Economic Damages spreadsheet as a working aid; each one rests on the bills, EOBs, affidavits and ledgers cited for its cells, never on the spreadsheet itself.
+The firm's answer to TRCP 194.2(b)(4), in its usual order. Goes into the `MTD-` draft of the client's (supplemental) disclosures (`MTD-YY.MM.DD - Plf's {{ORDINAL}} Supp Disclosures`, ef-discovery-responses), not into a file of its own; ef-house-style sets the caption and signature blocks. Figures are taken from the Economic Damages spreadsheet as a working aid; each one rests on the bills, EOBs, affidavits and ledgers cited for its cells, never on the spreadsheet itself.
 
 > (4) The amount and any method of calculating economic damages:
 >

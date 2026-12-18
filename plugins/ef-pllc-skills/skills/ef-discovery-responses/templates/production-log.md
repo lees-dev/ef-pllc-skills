@@ -4,6 +4,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.2.0
 
 # Production set: {{YY.MM.DD}} Plf's {{Initial | Supp}} Prod [{{FIRST_NUMBER}}-{{LAST_NUMBER}}]
 
+File name of this log: `MTD-YY.MM.DD Memo; Production Log - Plf's {{Initial | Supp}} Prod [{{FIRST_NUMBER}}-{{LAST_NUMBER}}]`
+
 - Matter: {{MATTER_SHORT}} | Produced to: {{DEFENDANTS}} | With: {{RESPONSE_OR_DISCLOSURE_TITLE}}
 - Bates prefix: {{INITIALS}} (client's initials), six digits, a space before the number: `{{INITIALS}} 000001`
 - Continues from the last range produced: {{INITIALS}} {{LAST_PRIOR_NUMBER}} (Client Evidence Index)

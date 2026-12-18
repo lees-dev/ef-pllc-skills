@@ -14,7 +14,7 @@ An 18.001 affidavit is sufficient evidence of reasonableness and necessity unles
 
 ## How the firm gets them signed
 
-- **With the first records request.** Every records request goes out with the HIPAA authorization and three unsigned affidavits (medical, billing, radiology) for the custodian to sign as the records are produced (ef-records-request). Requests are named `YY.MM.DD Records Request w Affidavit (M, B, R); {{PROVIDER}}`.
+- **With the first records request.** Every records request goes out with the HIPAA authorization and three unsigned affidavits (medical, billing, radiology) for the custodian to sign as the records are produced (ef-records-request). A request is named `YY.MM.DD Records Request w Affidavit (M, B, R); {{PROVIDER}}`, with `MTD-` in front while it is Claude's draft.
 - **Received records say whether an affidavit came with them.** The firm names received records `DOS {{FIRST}}-{{LAST}} M. {{PROVIDER}}. Aff ({{YY.MM.DD signed}}) ({{N}} pg)` and, for bills, `... B. {{PROVIDER}}. Aff ({{YY.MM.DD}}) ({{N}} pg). ${{AMOUNT}}`. Without one: `... No Aff.` Every `No Aff.` is an open task: re-send the form.
 - **Signed affidavits are saved** as `YY.MM.DD Medical Records Affidavit; {{PROVIDER}}`, `YY.MM.DD Billing Records Affidavit; {{PROVIDER}}`, `YY.MM.DD Radiology Records Affidavit; {{PROVIDER}}` in `M, B, & R Records`.
 - **A new or updated bill means a new billing affidavit.** Continuing treatment after the first affidavit needs a supplemental one before the 60-day supplement deadline.

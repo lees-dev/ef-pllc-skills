@@ -2,7 +2,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-stowers-demand v0.2.0
 
 # Stowers demand terms sheet
 
-<!-- Internal work product. Keep in the matter's Demand folder beside the draft. Every limit, lien and figure cites its source. Blank means "ask"; never fill a blank by assumption. -->
+<!-- Internal work product. File name: `MTD-YY.MM.DD Memo; Stowers Terms Sheet - {{CLIENT_LAST}}`, kept in the matter's Demand folder beside the draft. Every limit, lien and figure cites its source. Blank means "ask"; never fill a blank by assumption. -->
 
 Matter: {{CLIENT_LAST}}, {{CLIENT_FIRST}}        Prepared: {{DATE}}        By: {{NAME}}
 

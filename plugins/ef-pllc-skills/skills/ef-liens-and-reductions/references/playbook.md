@@ -55,7 +55,7 @@ The firm keeps a running list of common providers and lienholders with how to re
 
 ## 7. Naming and filing
 
-- `YY.MM.DD OFFER. RR. {{PROVIDER}}. {{CLIENT}} [{{BILLED}}] - {{OFFER}}`; the same with `COUNTER.` and `APPROVED.` (Settlement SOP pattern).
+- `YY.MM.DD OFFER. RR. {{PROVIDER}}. {{CLIENT}} [{{BILLED}}] - {{OFFER}}`; the same with `COUNTER.` and `APPROVED.` (Settlement SOP pattern). OFFER and COUNTER letters have `MTD-` in front while they are Claude's draft; `APPROVED.` is the provider's signed approval, saved by staff.
 - Funding: make a folder for the vendor; save the firm's emails to the vendor's "0 - Correspondence" folder, then the vendor's replies; save the funding agreement to the vendor's main page as `YY.MM.DD Funding Agreement [No {{N}}] - ${{N}}K` (Liens & Subro SOP).
 - The final accounting folder for each payee holds only: the settlement correspondence, the approved RR or payoff, proof of agent receipt, the payment (check or payment details) and the tracking information.
 

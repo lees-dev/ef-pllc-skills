@@ -2,6 +2,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-18001-affidavits v0.2.0
 
 # Custodian affidavits: medical, billing, radiology
 
+File names, one per form: `MTD-YY.MM.DD Billing Records Affidavit; {{PROVIDER}}`, `MTD-YY.MM.DD Medical Records Affidavit; {{PROVIDER}}`, `MTD-YY.MM.DD Radiology Records Affidavit; {{PROVIDER}}`. The affidavit the custodian signs and returns is saved by staff without the prefix.
+
 The firm sends these three unsigned with every records request. They follow the shape of the firm's forms and of CPRC 18.002(b-1) and TRE 902(10)(B), in the pack's own words. Fill everything the firm knows; leave the custodian's parts blank. Change none of the operative sentences without the attorney.
 
 ## A. Billing records affidavit

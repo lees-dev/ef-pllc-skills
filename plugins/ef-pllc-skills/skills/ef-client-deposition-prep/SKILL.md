@@ -8,7 +8,7 @@ metadata:
 
 # Client deposition preparation
 
-> Changelog: 2026-12-18 v0.2.0 - Deposition Index rows go in the main workbook's `MTD-` copy; facts cite the records, never the Med Chron or an `MTD-` file; every file it creates starts with `MTD-`, which only a person removes.
+> Changelog: 2026-12-18 v0.2.0 - Deposition Index rows go in the main workbook's `MTD-` copy; facts cite the records, never the Med Chron or an `MTD-` file; every file it creates starts with `MTD-`, which only a person removes; the letter and agenda templates give their `MTD-` file names; the received notice keeps the firm's name.
 
 ## What this does
 
@@ -30,7 +30,7 @@ If the notice is missing, or it gives no date, stop and ask. If the date conflic
 
 ## Steps
 
-1. **Handle the notice (Depositions SOP).** Save the defense correspondence to Correspondence and the notice to the deposition Notices folder. Name it `YY.MM.DD Def (<Party>) NOD; <Deponent> (<date> @ <time>, in person | via Zoom)`, with `NOD & SDT` when a subpoena duces tecum is attached. Calendar the deposition and check for conflicts. If there is an SDT, calendar its response date. Note any logistics (an interpreter, the documents, other depositions to take first). Ask the attorney whether to quash, move or limit it. Only an objection to the deposition's time and place, made by a motion to quash or for protective order filed by the third business day after service of the notice, stays the deposition automatically (TRCP 199.4). A motion on any other ground (scope, the SDT's documents, privilege) does not stay it: the client attends unless the parties agree or the court rules. Then send the notice to the client.
+1. **Handle the notice (Depositions SOP).** Save the defense correspondence to Correspondence and the notice to the deposition Notices folder. Name the received notice `YY.MM.DD Def (<Party>) NOD; <Deponent> (<date> @ <time>, in person | via Zoom)`, with `NOD & SDT` when a subpoena duces tecum is attached. Calendar the deposition and check for conflicts. If there is an SDT, calendar its response date. Note any logistics (an interpreter, the documents, other depositions to take first). Ask the attorney whether to quash, move or limit it. Only an objection to the deposition's time and place, made by a motion to quash or for protective order filed by the third business day after service of the notice, stays the deposition automatically (TRCP 199.4). A motion on any other ground (scope, the SDT's documents, privilege) does not stay it: the client attends unless the parties agree or the court rules. Then send the notice to the client.
 2. **List the documents.** If the notice has an SDT, list each category it requests. Mark what the firm already holds, what the client must bring, and what the attorney should review for objection or privilege. Produce nothing until the attorney decides.
 3. **Draft the client letter** from `templates/client-deposition-letter.md`. Fill in the date, time, place or link, the defending attorney, the prep-meeting date, and the documents section (or delete that section when there is no SDT). Keep the firm's numbered pointers as written. Use the client's language. A translation is a separate draft for attorney review.
 4. **Build the prep-meeting agenda** from `templates/prep-meeting-agenda.md`, filled from the file. Every fact in it cites its source (document and page). Bring the case's weak points to the top (see Playbook).

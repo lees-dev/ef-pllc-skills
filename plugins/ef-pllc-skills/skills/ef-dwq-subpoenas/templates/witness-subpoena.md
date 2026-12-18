@@ -2,6 +2,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.2.0
 
 # Witness subpoena: {{WITNESS}} for {{TRIAL / HEARING / DEPOSITION}} on {{DATE}}
 
+File name: `MTD-YY.MM.DD Subpoena; {{WITNESS}} ({{TRIAL / HEARING / DEPOSITION}})`
+
 ## Checklist
 
 | Item | Rule | Status |

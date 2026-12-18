@@ -2,6 +2,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-deadlines-dco v0.2.0
 
 # Outlook entries: {{LAST}}, {{FIRST}}
 
+Saved in the same file as the deadline schedule, `MTD-YY.MM.DD Deadlines; {{LAST}}, {{FIRST}}`.
+
 One line per entry, in date order. `{{CLIENT}}` is the client's name exactly as the date calculator's `Case:` cell holds it. Reminders that fall on a weekend or holiday are moved to the business day before (say so in the Flag column). Court-ordered deadlines are never moved; a weekend deadline is flagged.
 
 | Date | Weekday | Entry name | Body (rule; trigger; what to do) | Flag |

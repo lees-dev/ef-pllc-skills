@@ -2,6 +2,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-rules-and-themes v0.2.0
 
 # Rules of the Road - {{PLAINTIFF}} v. {{DEFENDANT}}
 
+Sheet rows go in the main workbook's `MTD-` copy (`MTD-0 - <Last>, <First>`); a stand-alone copy is `MTD-YY.MM.DD Rules of the Road; {{DEFENDANT}}`.
+
 Matter: {{MATTER_ID}} | Case type: {{CASE_TYPE}} | Def's role: {{DRIVER / EMPLOYER / MOTOR_CARRIER / OWNER / OTHER}} | Updated: {{DATE}}
 
 ## A. Basic facts (cannot be disputed)

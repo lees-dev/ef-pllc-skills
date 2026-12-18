@@ -8,7 +8,7 @@ metadata:
 
 # Plaintiff's Discovery Responses
 
-> Changelog: 2026-12-18 v0.2.0 - Index rows go in the main workbook's `MTD-` copy, never the firm's file; answers cite the record, never the Med Chron, a workbook or an `MTD-` file; every file it creates starts with `MTD-`, which only a person removes; supplements are served only after the attorney approves and signs them.
+> Changelog: 2026-12-18 v0.2.0 - Index rows go in the main workbook's `MTD-` copy, never the firm's file; answers cite the record, never the Med Chron, a workbook or an `MTD-` file; every file it creates starts with `MTD-`, which only a person removes; supplements are served only after the attorney approves and signs them; the supplemental, withholding and production-log templates give their `MTD-` file names, a verification is saved inside its response, and a designation is `MTD-` while it is Claude's draft.
 
 ## What this does
 
@@ -49,7 +49,7 @@ The full list is in `references/playbook.md`; the objection wording is in `refer
 - **Medical history is limited to the injuries claimed.** Object to records and conditions unrelated to the condition the client relies on (TRE 509(e)(4), 510(d)(5)), and offer appropriately tailored authorizations rather than a blanket release.
 - **Tax returns and Social Security records are a last resort.** Object, and point to earnings documents that prove the same thing; never produce whole returns without the attorney's decision.
 - **No objection to required disclosures.** Rule 194.5 forbids objections and work-product assertions there; the General Reservations block never goes on a disclosure.
-- **Bates every outgoing page.** Client initials, a space, six digits; ranges as `{{INITIALS}} 000001 - 000245`; production folders named `YY.MM.DD Plf's Initial Prod [1-245]`, then `Plf's Supp Prod [246-...]`.
+- **Bates every outgoing page.** Client initials, a space, six digits; ranges as `{{INITIALS}} 000001 - 000245`; the folders of the labelled records as served named `YY.MM.DD Plf's Initial Prod [1-245]`, then `Plf's Supp Prod [246-...]`.
 - **Supplement reasonably promptly.** A supplement served less than 30 days before trial is presumed late (Rule 193.5(b)), and the evidence may be excluded (Rule 193.6).
 - **Every file you create starts with `MTD-`**, followed by the name it would otherwise have (`MTD-YY.MM.DD <Type>; <Detail>`, or `MTD-` plus the exact name of the firm file you copy). A person removes the prefix when they approve, file or send it; you never do.
 - **Never write in the firm's files.** Workbook rows go in a copy beside the firm's file, named `MTD-` plus its exact file name (`MTD-0 - <Last>, <First>`); if that copy exists, add to it. Never cite an `MTD-` file.

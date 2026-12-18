@@ -8,7 +8,7 @@ metadata:
 
 # Confidentiality and privilege check
 
-> Changelog: 2026-12-18 v0.2.0 - Redactions are logged in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes.
+> Changelog: 2026-12-18 v0.2.0 - Redactions are logged in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; the privilege log and release check templates give their `MTD-` file names.
 
 ## What this does
 

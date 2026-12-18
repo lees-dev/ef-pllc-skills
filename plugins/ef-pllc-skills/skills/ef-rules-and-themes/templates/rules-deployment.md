@@ -2,6 +2,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-rules-and-themes v0.2.0
 
 # Rules Deployment - {{PLAINTIFF}} v. {{DEFENDANT}}
 
+File name: `MTD-YY.MM.DD Rules Deployment; {{DEFENDANT}}`
+
 The same rules, themes and words, in the demand, the depositions and trial.
 
 ## 1. Demand: liability block (for `ef-stowers-demand`)

@@ -2,6 +2,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-case-workbook v0.2.0
 
 # Workbook update: {{LAST}}, {{FIRST}}
 
+File name of this report: `MTD-YY.MM.DD Workbook Update; {{LAST}}, {{FIRST}}`
+
 - Workbook: `MTD-{{FIRM_FILE_NAME}}` (draft copy; the firm's `{{FIRM_FILE_NAME}}` is unchanged, and so are its tabs and columns). The draft label is in this report only: the workbook has no notes cell for it.
 - Event: {{production received / production served / DWQ records / deposition / pleading / answer / expert designation / other}}
 - Source: {{firm file name(s)}}; Bates {{range}}; dated {{DATE}}

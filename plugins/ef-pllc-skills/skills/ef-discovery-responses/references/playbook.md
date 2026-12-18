@@ -131,7 +131,7 @@ From the General SOP (Bates entry), the Disc'y SOP and the firm's discovery fold
   - `0 - NTP/0 - Attorney Review` (Attn Rev): documents that need the attorney's decision before they go out.
   - DNP (Do Not Produce): the mark for a document reviewed and held back; it must match a withholding statement or a sustained objection.
   - `0 - Word` (editable drafts), `0 - Proof of Service` (service emails), `0 - PDF Not Served`, `0 - Produced (non-Bates'd)` for anything that went out unlabelled.
-  - Each production set: `YY.MM.DD Plf's Initial Prod [1-n]`, then `YY.MM.DD Plf's Supp Prod [n+1-m]`; designations as `YY.MM.DD Plf's DEW` and `YY.MM.DD Plf's 2nd Supp DEW`.
+  - Each production set: `YY.MM.DD Plf's Initial Prod [1-n]`, then `YY.MM.DD Plf's Supp Prod [n+1-m]`; designations as `YY.MM.DD Plf's DEW` and `YY.MM.DD Plf's 2nd Supp DEW`, with `MTD-` in front while a designation is Claude's draft.
 - **Index.** Each produced item gets a Client Evidence Index row (`Description/Document | Date | Bates Beginning | Bates End | Date Produced | Notes/Analysis | Hot (Y/N) Reason`), and the set gets a Production Index section row `[Party] [Date of Production]`.
 - **A produced document authenticates itself** against the client (Rule 193.7). Review before it goes out.
 

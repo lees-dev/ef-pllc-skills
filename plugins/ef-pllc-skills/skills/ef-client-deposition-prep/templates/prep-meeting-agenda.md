@@ -3,6 +3,8 @@ ATTORNEY WORK PRODUCT - PREPARED IN ANTICIPATION OF LITIGATION
 
 # Deposition prep meeting: {{CLIENT_NAME}}
 
+File name: `MTD-YY.MM.DD Memo; Deposition Prep Agenda - {{CLIENT_NAME}}`
+
 | | |
 |---|---|
 | Case | {{CASE_STYLE}}; Cause No. {{CAUSE_NUMBER}} |

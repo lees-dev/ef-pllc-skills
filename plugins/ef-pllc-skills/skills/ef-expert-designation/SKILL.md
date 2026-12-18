@@ -8,7 +8,7 @@ metadata:
 
 # Designation of Expert Witnesses
 
-> Changelog: 2026-12-18 v0.2.0 - Witness Index, Discovery Index and Case Checklist updates go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval.
+> Changelog: 2026-12-18 v0.2.0 - Witness Index, Discovery Index and Case Checklist updates go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; the deadline worksheet and defense-designation review templates give their `MTD-` file names.
 
 ## What this does
 

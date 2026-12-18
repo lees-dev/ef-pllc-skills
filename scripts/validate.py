@@ -19,8 +19,11 @@ CHANGELOG = re.compile(r"^> Changelog: \d{4}-\d{2}-\d{2} v\d+\.\d+\.\d+ - .+")
 FIELDS = {"name", "description", "metadata", "license", "compatibility", "allowed-tools"}
 SECTIONS = ("Before you start", "Steps", "Playbook", "Output", "Verify", "Open items for attorney review")
 MTD_RULE = "**Every file you create starts with `MTD-`**"
-FILE_NAME_LINE = re.compile(r"(?i)\b(?:file names?(?: of [a-z ]+)?|draft name):|\bfile name `")
-UNPREFIXED_DATE = re.compile(r"(?<![\w{-])(?:\{\{)?YY\.MM\.DD")
+# A date-led file name, or a `0 - ` workbook name with a placeholder, not preceded by `MTD-`.
+UNPREFIXED_NAME = re.compile(r"(?<![\w{-])(?:\{\{)?YY\.MM\.DD|`0{1,2} - [^`]*[<{]")
+NAMES_A_FILE = re.compile(r"(?i)\b(?:named\b|name (?:it|the|your)\b|(?:file|draft) names?\b[^.]*?:|sav(?:e|ed|es|ing)\b.*\bas\b|the (?:file|report) is\b)")
+OTHER_HANDS = re.compile(r"(?i)\b(?:staff|person|received|served|sent|signed|file-stamped)\b")
+CODE_SPAN = re.compile(r"`[^`]*`")
 
 
 KEY = re.compile(r"^( *)([A-Za-z0-9_-]+):(?: (.*))?$")
@@ -88,6 +91,24 @@ def frontmatter(text: str) -> tuple[dict[str, object], str] | None:
     return fields, match.group(2)
 
 
+def unprefixed_names(text: str) -> list[int]:
+    """Line numbers where a sentence names a file Claude saves without `MTD-` in front.
+
+    A sentence counts when, before the name, it says `named`, `name it`, `save ... as`, `File name:`
+    or `the file is`, and does not say the file is received, served, sent, signed, file-stamped or
+    saved by staff or another person.
+    """
+    lines = []
+    for number, line in enumerate(text.splitlines(), start=1):
+        masked = CODE_SPAN.sub(lambda span: "`" + "x" * (len(span.group()) - 2) + "`", line)
+        for name in UNPREFIXED_NAME.finditer(line):
+            sentence = line[masked.rfind(". ", 0, name.start()) + 1 : name.start()]
+            if NAMES_A_FILE.search(sentence) and not OTHER_HANDS.search(sentence):
+                lines.append(number)
+                break
+    return lines
+
+
 def check(skill: Path) -> list[str]:
     problems = []
     path = skill / "SKILL.md"
@@ -121,10 +142,10 @@ def check(skill: Path) -> list[str]:
         problems.append("missing the draft header label")
     if MTD_RULE not in body:
         problems.append(f"Playbook must carry the line {MTD_RULE} (CONVENTIONS.md)")
-    for template in sorted((skill / "templates").glob("*.md")):
-        for number, line in enumerate(template.read_text(encoding="utf-8").splitlines(), start=1):
-            if FILE_NAME_LINE.search(line) and UNPREFIXED_DATE.search(line):
-                problems.append(f"templates/{template.name}:{number}: a draft's file name must start with MTD-")
+    for source in [path, *sorted((skill / "templates").glob("*.md"))]:
+        for number in unprefixed_names(source.read_text(encoding="utf-8")):
+            where = source.relative_to(skill)
+            problems.append(f"{where}:{number}: names a file you save without MTD- in front (CONVENTIONS.md)")
     if not (skill / "references" / "playbook.md").is_file():
         problems.append("missing references/playbook.md")
     if not any((skill / "templates").glob("*.md")):

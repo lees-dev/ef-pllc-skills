@@ -1,5 +1,6 @@
 DRAFT - FOR ATTORNEY REVIEW - ef-original-petition v0.2.0
 Filing checklist: {{CLIENT}} | {{PLEADING_TITLE}} | prepared {{YY.MM.DD}}
+File name: `MTD-YY.MM.DD Memo; Filing Checklist - {{PLEADING_TITLE}}`
 
 Nothing below happens until the attorney approves the petition.
 

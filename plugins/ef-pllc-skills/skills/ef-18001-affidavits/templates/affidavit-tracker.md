@@ -2,7 +2,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-18001-affidavits v0.2.0
 
 # 18.001 affidavit tracker: {{LAST}}, {{FIRST}}
 
-Kept with the Medical Provider List and Status chart. One line per provider per record type. Dates `YY.MM.DD`.
+Kept with the Medical Provider List and Status chart, in the same `MTD-` copy of the firm's Provider List & Status file (`MTD-` plus its exact file name), never in the firm's file. One line per provider per record type. Dates `YY.MM.DD`.
 
 **Triggers:** answer filed `{{ANSWER_FILED}}` (source: file-stamped answer) | Plf designation `{{PLF_DEW}}` | Def designation `{{DEF_DEW}}` | trial `{{TRIAL}}` (source: DCO dated `{{DCO_DATE}}`) | Rule 11 / leave changing 18.001 deadlines: `{{NONE or cite}}`
 

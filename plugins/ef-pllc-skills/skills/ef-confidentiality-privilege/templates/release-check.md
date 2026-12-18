@@ -3,6 +3,8 @@ ATTORNEY WORK PRODUCT
 
 # Release check: {{WHAT_IS_MOVING}} to {{RECIPIENT}}
 
+File name: `MTD-YY.MM.DD Memo; Release Check - {{WHAT_IS_MOVING}}`
+
 | | |
 |---|---|
 | Matter | {{MATTER_INTERNAL_ID}} |

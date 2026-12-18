@@ -8,7 +8,7 @@ metadata:
 
 # New case intake and evaluation
 
-> Changelog: 2026-12-18 v0.2.0 - The new main workbook is drafted as `MTD-0 - <Last>, <First>` from the blank template and investigation tasks are marked there; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes.
+> Changelog: 2026-12-18 v0.2.0 - The new main workbook is drafted as `MTD-0 - <Last>, <First>` from the blank template and investigation tasks are marked there; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; the intake memo and sign-up checklist templates give their `MTD-` file names.
 
 ## What this does
 

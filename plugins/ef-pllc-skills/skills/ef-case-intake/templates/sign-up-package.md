@@ -2,6 +2,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-case-intake v0.2.0
 
 # Sign-up package: {{CLIENT_LAST}}, {{CLIENT_FIRST}}
 
+File name of this checklist: `MTD-YY.MM.DD Memo; Sign-up Package - {{CLIENT_LAST}}`. Each form you fill is saved as `MTD-YY.MM.DD <Form name>; {{CLIENT_LAST}}, {{CLIENT_FIRST}}`; the signed form the client returns is saved by staff without the prefix.
+
 <!-- Internal checklist. The documents themselves come from the firm's current Forms (letter agreement, power of attorney, authorizations, conflict waiver, consent to associate, welcome letter); this sheet fills their blanks and checks them. Never retype a form from memory. Delete comments before review. -->
 
 ## 1. Documents for signature

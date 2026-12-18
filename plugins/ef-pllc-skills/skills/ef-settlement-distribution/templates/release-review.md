@@ -2,6 +2,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.2.0
 
 # Release review: {{CLIENT}} v. {{DEFENDANT}}
 
+File name: `MTD-YY.MM.DD Memo; Release Review - {{CLIENT}}`. Your redline of the release is `MTD-` plus the release's file name, with a `v.` number (ef-house-style).
+
 Use on the release the defense sends in Word. Record each issue with the release's section and page, the problem, and the proposed redline. The attorney approves every redline before it goes back to opposing counsel.
 
 | # | Point | What to check | Release section / page | Issue | Proposed redline |

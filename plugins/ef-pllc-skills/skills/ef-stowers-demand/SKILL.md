@@ -8,7 +8,7 @@ metadata:
 
 # Stowers demand letter
 
-> Changelog: 2026-12-18 v0.2.0 - Treatment and damages cite the provider's records by Bates or page, never the Med Chron or an `MTD-` file; every file it creates starts with `MTD-`, which only a person removes; an update is drafted in an `MTD-` copy of the earlier demand.
+> Changelog: 2026-12-18 v0.2.0 - Treatment and damages cite the provider's records by Bates or page, never the Med Chron or an `MTD-` file; every file it creates starts with `MTD-`, which only a person removes; an update is drafted in an `MTD-` copy of the earlier demand; the terms sheet is named `MTD-YY.MM.DD Memo; Stowers Terms Sheet - <Last>`.
 
 ## What this does
 
@@ -61,7 +61,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 ## Output
 
-Fill `templates/stowers-demand.md`; keep the terms sheet with it in the matter file. The draft's first line is:
+Fill `templates/stowers-demand.md`; keep the terms sheet (`MTD-YY.MM.DD Memo; Stowers Terms Sheet - <Last>`) with it in the matter file. The draft's first line is:
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-stowers-demand v0.2.0`
 

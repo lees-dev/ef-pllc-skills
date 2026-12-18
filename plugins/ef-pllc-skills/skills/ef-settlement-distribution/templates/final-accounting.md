@@ -2,7 +2,7 @@ DRAFT - FOR ATTORNEY REVIEW - ef-settlement-distribution v0.2.0
 
 # Final Distribution Spreadsheet - {{CLIENT}}
 
-The firm's Final Accounting/Distribution workbook, drafted in an `MTD-` copy beside the firm's file, never in it. Sheets: Global, Client 1, Client 2 (one per client), Ref Attorney. Columns, in order:
+The firm's Final Accounting/Distribution workbook, drafted in a copy beside the firm's file, never in it: `MTD-` plus the firm's exact file name (a new one: `MTD-0 - Final Accounting Spreadsheet; {{LAST}}, {{FIRST}}`). Sheets: Global, Client 1, Client 2 (one per client), Ref Attorney. Columns, in order:
 
 | Entity | Type (Client, Ref Attn, Vendor, Expert, Medical, Lien Holder) | Apprvd Date | $ Amount | $ Refund | Paid Date | Payment Method (Check / Wire / CC) | Payment Details | Tracking | Notes |
 |---|---|---|---|---|---|---|---|---|---|

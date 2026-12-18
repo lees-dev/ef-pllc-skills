@@ -2,6 +2,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-deadlines-dco v0.2.0
 
 # Deadline schedule: {{LAST}}, {{FIRST}}
 
+File name: `MTD-YY.MM.DD Deadlines; {{LAST}}, {{FIRST}}` (the Outlook entries are in the same file)
+
 - Court: {{court}}  |  Discovery level: {{1 / 2 / 3}} ({{source}})
 - Order used: {{DCO title}}, signed {{DATE}} ({{firm file name}}); superseded orders: {{list or none}}
 - Triggers: incident {{DATE}} ({{source}}); suit filed {{DATE}}; served {{DATE}} by {{method}}; answer filed {{DATE}} ({{defendant}}); trial {{DATE}}

@@ -13,6 +13,8 @@ Timing: reasonably promptly after the need arises; a supplement served less than
 
 ## Form A: supplemental response to a written discovery set
 
+File name: `MTD-YY.MM.DD - Plf's {{ORDINAL}} Supp Rsp Def {{ORDINAL}} {{ROG|RFP|RFA}}; {{DEF_SHORT}}`
+
 Title: `Plaintiff's {{ORDINAL}} Supplemental Responses to Defendant {{DEFENDANT}}'s {{ORDINAL}} {{SET}}` (same form as the original, templates/plaintiff-responses.md).
 
 Under each request that changes, keep the original response and add:
@@ -22,6 +24,8 @@ Under each request that changes, keep the original response and add:
 Requests that do not change may be omitted or marked "No change." Interrogatory answers are re-verified only if the originals required verification (Rule 193.5(b)).
 
 ## Form B: supplemental required disclosures
+
+File name: `MTD-YY.MM.DD - Plf's {{ORDINAL}} Supp Disclosures`
 
 # Plaintiff's {{ORDINAL}} Supplemental Disclosures
 
@@ -63,6 +67,8 @@ Under any item that changes, keep the earlier answer and add `Supplemental Respo
 No objections or General Reservations appear in disclosures (Rule 194.5).
 
 ## Form C: supplemental expert disclosure (supplemental DEW)
+
+File name: `MTD-YY.MM.DD Plf {{ORDINAL}} Supp DEW`
 
 # Plaintiff's {{ORDINAL}} Supplemental Expert Disclosure
 

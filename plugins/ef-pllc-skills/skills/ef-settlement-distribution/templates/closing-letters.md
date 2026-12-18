@@ -72,6 +72,8 @@ Printed Name                         Signature                            Date
 
 ## D. Client testimonial acknowledgment and release (outline)
 
+File name: `MTD-YY.MM.DD Letter; Testimonial Acknowledgment ({{CLIENT}})`
+
 Offered after the final distribution; the client may decline (record the waiver). The attorney approves the final wording.
 
 1. Thanks the client for agreeing to give a testimonial about their experience with the firm, used only for the firm's promotional purposes (web site, print, electronic and other media).

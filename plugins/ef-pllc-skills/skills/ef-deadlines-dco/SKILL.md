@@ -8,7 +8,7 @@ metadata:
 
 # Deadlines, the DCO and the firm's reminders
 
-> Changelog: 2026-12-18 v0.2.0 - Case Checklist rows are for the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes.
+> Changelog: 2026-12-18 v0.2.0 - Case Checklist rows are for the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; the schedule and calendar templates give their `MTD-` file name.
 
 ## What this does
 

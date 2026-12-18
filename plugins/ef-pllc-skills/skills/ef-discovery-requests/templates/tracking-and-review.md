@@ -1,5 +1,6 @@
 DRAFT - FOR ATTORNEY REVIEW - ef-discovery-requests v0.2.0
 Discovery tracking and review: {{CLIENT}} | prepared {{YY.MM.DD}}
+File name: `MTD-YY.MM.DD Memo; Discovery Tracking and Review - {{DEF}}`. The index and review rows go in the main workbook's `MTD-` copy.
 
 ## 1. On service
 

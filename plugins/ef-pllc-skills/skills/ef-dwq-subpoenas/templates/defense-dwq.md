@@ -2,6 +2,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.2.0
 
 # 1. Review memo: Defendant's DWQ to {{TARGET}} ({{RECORD_TYPE}})
 
+File name: `MTD-YY.MM.DD Memo; Review of Def DWQ - {{TARGET}} ({{RECORD_TYPE}})`
+
 | Item | Detail |
 |---|---|
 | Matter | {{CLIENT}} - Cause No. {{CAUSE_NO}} |
@@ -39,6 +41,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-dwq-subpoenas v0.2.0
 
 # 2. Limit email (to defense counsel, copy the vendor)
 
+Draft file name: `MTD-YY.MM.DD HHMM EF to {{DEF_COUNSEL_FIRM}} ({{DEF_PARTY}}) - Def DWQ {{TARGET}}; Limit`
+
 To: {{DEF_COUNSEL_EMAIL_ROLE}}
 Cc: {{VENDOR}} (Order {{ORDER_NO}}); counsel of record
 Re: {{STYLE}}; Cause No. {{CAUSE_NO}} - Defendant's DWQ to {{TARGET}} (Order {{ORDER_NO}})
@@ -58,6 +62,8 @@ Please let me know by {{DATE}} whether you agree. If we cannot agree, Plaintiff 
 ---
 
 # 3. TRCP 203 & 205 records request (to the issuing party)
+
+Draft file name: `MTD-YY.MM.DD HHMM EF to {{DEF_COUNSEL_FIRM}} ({{DEF_PARTY}}) - Def DWQ {{TARGET}}; TRCP 203 & 205 Request`
 
 To: {{DEF_COUNSEL_EMAIL_ROLE}}
 Re: {{STYLE}}; Cause No. {{CAUSE_NO}} - Records obtained by DWQ from {{TARGET}} (Order {{ORDER_NO}})

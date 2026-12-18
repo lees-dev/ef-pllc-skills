@@ -8,7 +8,7 @@ metadata:
 
 # The main case workbook ("0 - Last, First")
 
-> Changelog: 2026-12-18 v0.2.0 - Rows go in an `MTD-` copy beside the firm's main workbook, never into it, because the firm's workbook is its answer key; an update copies the firm's file under its exact name and layout, a new one starts from the blank template; the draft label stays in the report; an `MTD-` file is never a source; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes.
+> Changelog: 2026-12-18 v0.2.0 - Rows go in an `MTD-` copy beside the firm's main workbook, never into it, because the firm's workbook is its answer key; an update copies the firm's file under its exact name and layout, a new one starts from the blank template; the draft label stays in the report; an `MTD-` file is never a source; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes, the report included; the report quotes the copied workbook's own header rows.
 
 ## What this does
 
@@ -25,7 +25,7 @@ Gather these. If one is missing, ask; if the work cannot be done safely without 
 - **The matter**: the client's name as the firm writes it (Last, First), and confirmation that you are working in that one matter.
 - **The job**: break a new file (a new sign-up or a referring attorney's file), or update after an event (a production served or received, records from a DWQ or subpoena, a deposition, a pleading, a new witness, an answer).
 - **The firm's current workbook**, if one exists; its draft copy is `MTD-` plus its exact file name, whatever that name is. If none exists, the blank template `0 - Client, Name`, saved as `MTD-0 - <Last>, <First>` at the matter's top level.
-- **The source documents**, named the firm's way (`YY.MM.DD Type; Detail`, see `ef-house-style`) with Bates numbers where they have them.
+- **The source documents** the firm received or filed, named the firm's way (`YY.MM.DD Type; Detail`, see `ef-house-style`) with Bates numbers where they have them.
 - **For a production**: the producing party and the date of production. **For written discovery**: the party, the response and its date.
 
 Never assume a date, a Bates number, a party's role or whether someone was deposed or disclosed. A fact without a source goes under Open items, not into a cell.
@@ -65,13 +65,14 @@ Fill `templates/break-the-case.md` for a new file and `templates/workbook-update
 
 `DRAFT - FOR ATTORNEY REVIEW - ef-case-workbook v0.2.0`
 
-Your rows are in the draft copy, `MTD-` plus the firm's file name (`MTD-0 - <Last>, <First>` for a new one); the firm's workbook keeps its name and changes only when staff move approved rows into it. The main workbook's template has no notes cell outside its sheets' columns (`references/sheets.md`), so the draft label goes in the report only, and the report says so; the `MTD-` name marks the workbook as a draft. The report is named `YY.MM.DD Workbook Update; <Last>, <First>`.
+Your rows are in the draft copy, `MTD-` plus the firm's file name (`MTD-0 - <Last>, <First>` for a new one); the firm's workbook keeps its name and changes only when staff move approved rows into it. The main workbook's template has no notes cell outside its sheets' columns (`references/sheets.md`), so the draft label goes in the report only, and the report says so; the `MTD-` name marks the workbook as a draft. The report is a file you create, so it is named `MTD-YY.MM.DD Workbook Update; <Last>, <First>` (a new file: `MTD-YY.MM.DD Break the Case; <Last>, <First>`).
 
 ## Verify before you hand it over
 
 - Every row cites its source (firm file name and page, or Bates range), never an `MTD-` file. Nothing from another matter.
 - The firm's `0 - <Last>, <First>` is unchanged; the work is in the `MTD-` copy.
-- A new workbook's tab titles, header rows and column order match `references/sheets.md` exactly; an updated one keeps the firm file's own. No tab or column renamed, moved or added.
+- A new workbook's tab titles, header rows and column order match `references/sheets.md` exactly; an updated one keeps the firm file's own, and the report quotes each header row as the `MTD-` copy spells it. No tab or column renamed, moved or added.
+- The report's file name starts with `MTD-`.
 - Every production has its group row; document rows run in Bates order; `Bates Beginning` is not after `Bates End`.
 - Chronology rows sort by date; a row with an unknown date is in Open items, not guessed.
 - Each person appears once in the Witness Index; each term once in the Glossary.

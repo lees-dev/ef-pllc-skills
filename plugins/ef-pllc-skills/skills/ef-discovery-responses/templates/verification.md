@@ -4,6 +4,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-discovery-responses v0.2.0
 
 # Verification
 
+Not saved on its own: it is attached to the response it verifies, in that response's `MTD-` draft.
+
 ## Form A: notary jurat (the firm's form)
 
 STATE OF TEXAS §
