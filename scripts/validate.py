@@ -20,8 +20,8 @@ FIELDS = {"name", "description", "metadata", "license", "compatibility", "allowe
 SECTIONS = ("Before you start", "Steps", "Playbook", "Output", "Verify", "Open items for attorney review")
 MTD_RULE = "**Every file you create starts with `MTD-`**"
 # A date-led file name, or a `0 - ` workbook name with a placeholder, not preceded by `MTD-`.
-UNPREFIXED_NAME = re.compile(r"(?<![\w{-])(?:\{\{)?YY\.MM\.DD|`0{1,2} - [^`]*[<{]")
-NAMES_A_FILE = re.compile(r"(?i)\b(?:named\b|name (?:it|the|your)\b|(?:file|draft) names?\b(?:[^.]*?:|\s*`)|file:|sav(?:e|ed|es|ing)\b.*\bas\b|the (?:file|report) is\b)")
+UNPREFIXED_NAME = re.compile(r"(?<![\w{-])(?:\{\{)?YY\.MM\.DD|(?<=`)0{1,2} - [^`]*[<{]")
+NAMES_A_FILE = re.compile(r"(?i)\b(?:named\b|name (?:it|the|your)\b|(?:file|draft) names?\b(?:[^.]*?:|\s*`)|file:|sav(?:e|ed|es|ing)\b.*\bas\b|the (?:file|report) is\b|\b(?:copy|draft) is\s*`$|\botherwise\s*`$)")
 OTHER_HANDS = re.compile(r"(?i)\b(?:staff|person|received|served|sent|signed|file-stamped)\b")
 CODE_SPAN = re.compile(r"`[^`]*`")
 # Instructions the file-name check must fail, and their prefixed forms it must pass.
@@ -29,6 +29,10 @@ MUST_FAIL = (
     "The report is named `YY.MM.DD Workbook Update; <Last>, <First>`.",
     "Variant for a counteroffer: same letter, the firm's new figure as the Offer, file name `YY.MM.DD COUNTER. RR. ...`.",
     "File: `0 - Trial Outline; {{PLAINTIFF}} v. {{DEFENDANT}}` for a new one.",
+    "Work in its own file, file name `0 - Med Chron; {{LAST}}, {{FIRST}}`.",
+    "Use the firm's name if it has one, otherwise `YY.MM.DD Mediation Spreadsheet; <Last>, <First>`.",
+    "A stand-alone copy is `YY.MM.DD Rules of the Road; {{DEFENDANT}}`.",
+    "As a separate document, your draft is `YY.MM.DD - Plf's Withholding Statement; {{DEFENDANT}}`.",
 )
 MUST_PASS = tuple(line.replace("`", "`MTD-", 1) for line in MUST_FAIL)
 
@@ -101,9 +105,10 @@ def frontmatter(text: str) -> tuple[dict[str, object], str] | None:
 def unprefixed_names(text: str) -> list[int]:
     """Line numbers where a sentence names a file Claude saves without `MTD-` in front.
 
-    A sentence counts when, before the name, it says `named`, `name it`, `save ... as`, `File name:`
-    or `the file is`, and does not say the file is received, served, sent, signed, file-stamped or
-    saved by staff or another person.
+    A sentence counts when, before the name, it says `named`, `name it`, `save ... as`, `File name:`,
+    `File:` or `the file is`, or the name directly follows `copy is`, `draft is` or `otherwise`, and
+    does not say the file is received, served, sent, signed, file-stamped or saved by staff or
+    another person.
     """
     lines = []
     for number, line in enumerate(text.splitlines(), start=1):
