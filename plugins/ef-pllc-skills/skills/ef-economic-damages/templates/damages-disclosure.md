@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.2.0
 
 # Disclosure (4): amount and method of calculating economic damages
 

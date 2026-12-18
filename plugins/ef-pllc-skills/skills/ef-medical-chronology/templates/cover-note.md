@@ -1,10 +1,10 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.2.0
 
 # Med Chron cover note: {{LAST}}, {{FIRST}}
 
 File name: `YY.MM.DD Memo; Med Chron update - {{LAST}}` (work product; Attorney Notes & Memos)
 
-**Workbook:** `0 - Med Chron; {{LAST}}, {{FIRST}}`, updated through records dated `{{LAST_DOS}}`.
+**Workbook:** `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}` (draft copy; the firm's `0 - Med Chron; {{LAST}}, {{FIRST}}` is unchanged), updated through records dated `{{LAST_DOS}}`.
 **Date of injury / mechanism:** `{{DOI}}` / `{{MOI}}` (Source: `{{INCIDENT_SOURCE}}`)
 
 ## Records reviewed

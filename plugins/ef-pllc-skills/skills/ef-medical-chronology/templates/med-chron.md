@@ -2,14 +2,14 @@
 
 Fill the firm's blank Med Chron template; this page shows what goes where. Layout, fonts, fills and widths are fixed by `references/layout.md`. Every `{{PLACEHOLDER}}` is replaced from a cited source or left for the attorney.
 
-File: `0 - Med Chron; {{LAST}}, {{FIRST}}`  Sheet: `Medical Chronology`
+File: `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}` (a draft copy beside the firm's `0 - Med Chron; {{LAST}}, {{FIRST}}`)  Sheet: `Medical Chronology`
 
 ## Title row and draft label
 
 | Cell | Content |
 |---|---|
 | A1 (merged A1:I1) | `Medical Chronology - {{LAST}}, {{FIRST}}` |
-| K1 | `DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.1.0` (deleted when the attorney approves) |
+| K1 | `DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.2.0` (deleted when the attorney approves) |
 
 ## Header block (label in A, value in merged B:E)
 

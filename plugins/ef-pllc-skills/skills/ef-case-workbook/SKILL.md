@@ -2,13 +2,13 @@
 name: ef-case-workbook
 description: Use when breaking a new case or updating the firm's main case workbook "0 - <Last>, <First>": its witness, production, chronology, glossary and other index sheets.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # The main case workbook ("0 - Last, First")
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the blank main case workbook (24 sheets), the General and DWQ SOPs, and a count of the rows the firm filled per sheet in 180 main workbooks across 165 client matters.
+> Changelog: 2026-12-18 v0.2.0 - Rows go in an `MTD-` copy beside the firm's main workbook, never into it, because the firm's workbook is its answer key; an `MTD-` file is never a source.
 
 ## What this does
 
@@ -16,7 +16,7 @@ Sets up ("breaks") and keeps current the firm's main case workbook, `0 - <Last>,
 
 It does not build the companion workbooks (Med Chron, Provider List & Status, Economic Damages, Case Expenses, Reduction Requests, Settlement, Pretrial and Trial Outlines), compute deadlines (`ef-deadlines-dco`), or write discovery responses (`ef-discovery-responses`).
 
-**The workbook is the firm's answer key.** The firm's case system measures its own extraction against these filled workbooks. A workbook therefore holds only what a person at the firm entered or approved from that matter's own documents. Never copy a row, a sheet or a whole workbook from one matter into another, and never start a new workbook from another client's: start from the blank template every time.
+**The workbook is the firm's answer key.** The firm's case system measures its own extraction against these filled workbooks. A workbook therefore holds only what a person at the firm entered or approved from that matter's own documents. So you never write in `0 - <Last>, <First>` itself: put your rows in a draft copy beside it, `MTD-0 - <Last>, <First>`, and staff move the approved rows into the firm's workbook. An `MTD-` file is never a source. Never copy a row, a sheet or a whole workbook from one matter into another, and never start a new workbook from another client's: start from the blank template every time.
 
 ## Before you start
 
@@ -32,7 +32,7 @@ Never assume a date, a Bates number, a party's role or whether someone was depos
 
 ## Steps
 
-1. **Open the right workbook.** One matter. Keep all 24 tabs, their order, their titles and their header rows exactly as the template spells them, typos included (`Wriiten Discovery Review`, `Affliation`, `Defintion`, `Refernce`, `18.001Filed (Y/N)`): the firm's tools find sheets and columns by those exact words. Never rename, reorder or delete a tab or a column. Add rows; do not add columns.
+1. **Open the right workbook, and work in its copy.** One matter. Copy the firm's current workbook (or, for a new file, the blank template) to `MTD-0 - <Last>, <First>` and work there. If that copy already exists, ask before replacing it. Keep all 24 tabs, their order, their titles and their header rows exactly as the template spells them, typos included (`Wriiten Discovery Review`, `Affliation`, `Defintion`, `Refernce`, `18.001Filed (Y/N)`): the firm's tools find sheets and columns by those exact words. Never rename, reorder or delete a tab or a column. Add rows; do not add columns.
 2. **Break the file first, then index it** (General SOP). Rename and folder the documents (`ef-house-style`); break combined PDFs and productions into individual Bates-labelled documents; then enter them in the workbook. Index from the broken, Bates-labelled documents, never from a combined PDF.
 3. **Fill the sheets the firm actually uses, in this order** (counts are matters with five or more filled rows, of 165): Witness Index (76), Production Index (43), Chronology (24), Glossary (20). Then, as the case moves toward mediation and trial: Rules/Principles/Themes, tab 14 (5), Concepts (5), Defense Arguments (4), Motion in Limine (2). The checklists (Investigation, Case Checklist, Client Evidence Checklist) are in every workbook; mark them as tasks are done. `references/playbook.md` has each sheet: what goes in, from which documents, when, and its conventions.
 4. **Leave the sheets the firm has not used as they are**, unless the attorney asks. In all 165 matters the main workbook's Pleadings Index, Discovery Index, Deposition Index, Subpoena Index, Written Discovery Review, Client Evidence Index, Credibility Issues, Jury Charge, Language of Case and Anchors hold nothing beyond the template's rows (one stray row on one Anchors sheet aside). If the attorney wants one filled (a motion to compel, trial preparation), fill it with that sheet's columns and conventions.
@@ -61,13 +61,14 @@ The rules never to miss. The full sheet-by-sheet guide is in `references/playboo
 
 Fill `templates/break-the-case.md` for a new file and `templates/workbook-update.md` for an update. The header reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-case-workbook v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-case-workbook v0.2.0`
 
-The workbook itself keeps the name `0 - <Last>, <First>`; the report is named `YY.MM.DD Workbook Update; <Last>, <First>`.
+Your rows are in the draft copy `MTD-0 - <Last>, <First>`; the firm's workbook keeps its name and changes only when staff move approved rows into it. The report is named `YY.MM.DD Workbook Update; <Last>, <First>`.
 
 ## Verify before you hand it over
 
-- Every row cites its source (firm file name and page, or Bates range). Nothing from another matter.
+- Every row cites its source (firm file name and page, or Bates range), never an `MTD-` file. Nothing from another matter.
+- The firm's `0 - <Last>, <First>` is unchanged; the work is in the `MTD-` copy.
 - Tab titles, header rows and column order match `references/sheets.md` exactly. No tab or column renamed, moved or added.
 - Every production has its group row; document rows run in Bates order; `Bates Beginning` is not after `Bates End`.
 - Chronology rows sort by date; a row with an unknown date is in Open items, not guessed.

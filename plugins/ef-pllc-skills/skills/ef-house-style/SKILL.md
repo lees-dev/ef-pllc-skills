@@ -2,13 +2,13 @@
 name: ef-house-style
 description: Use when writing, naming, filing or formatting any EF PLLC document, letter, pleading, email or file, or when asked how the firm names, folders, abbreviates or formats things.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # EF PLLC house style
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's General SOP and its glossary, the naming rules in 9 filled SOPs, the matter folder template (29 folders, each in 44 to 163 matters), 73,318 dated file names, and the standard blocks in 584 firm pleadings and 359 firm letters.
+> Changelog: 2026-12-18 v0.2.0 - Names a Matilda or Claude draft of a firm workbook `MTD-` followed by the firm's file name.
 
 ## What this does
 
@@ -46,7 +46,7 @@ The firm's principles (General SOP), applied to writing:
 
 ## Output
 
-The document itself, in house style, plus its file name and folder. When asked only to name or file something, return just the name and folder. The header for a draft is `DRAFT - FOR ATTORNEY REVIEW - ef-house-style v0.1.0`.
+The document itself, in house style, plus its file name and folder. When asked only to name or file something, return just the name and folder. The header for a draft is `DRAFT - FOR ATTORNEY REVIEW - ef-house-style v0.2.0`.
 
 ## Verify before you hand it over
 

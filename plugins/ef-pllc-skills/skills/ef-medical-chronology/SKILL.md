@@ -2,17 +2,17 @@
 name: ef-medical-chronology
 description: Use when asked to build or update a client's Med Chron (medical chronology) from medical, billing and radiology records, e.g. "start the med chron" or "add the new PT records to the chronology".
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Medical chronology (Med Chron)
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's blank Med Chron template, the Med Chron SOP, the General SOP's medical-chronology section, Matilda's MedChron definition, and the layout of 110 filled Med Chron sheets across 72 matters (counts only).
+> Changelog: 2026-12-18 v0.2.0 - Drafts go in an `MTD-` copy beside the firm's Med Chron, never into it; credit, payment and adjustment lines do not make a date of service; same-name records with a different or missing date of birth stay out until confirmed; an `MTD-` file is never a source.
 
 ## What this does
 
-Builds or updates the client's workbook `0 - Med Chron; {{LAST}}, {{FIRST}}` in the firm's exact template layout: a header block that summarises the injury story (date and mechanism of injury, diagnoses, symptoms, issues, pre-existing conditions, diagnostics, procedures, medications) and a visit grid with one row per date of service, holding the record's own words copied with fidelity and annotated in the firm's colour code. The attorney uses it to understand and prove medical causation, injury, symptoms, effect on daily living, permanence and future care, and to find every credibility issue before the defense does.
+Builds or updates the client's Med Chron, `0 - Med Chron; {{LAST}}, {{FIRST}}`, as a draft copy named `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}`, in the firm's exact template layout: a header block that summarises the injury story (date and mechanism of injury, diagnoses, symptoms, issues, pre-existing conditions, diagnostics, procedures, medications) and a visit grid with one row per date of service, holding the record's own words copied with fidelity and annotated in the firm's colour code. The attorney uses it to understand and prove medical causation, injury, symptoms, effect on daily living, permanence and future care, and to find every credibility issue before the defense does.
 
 The lead attorney's favourite thing about the firm's Med Chron is its layout. Reproduce it exactly (`references/layout.md`): same sheet, same rows, same 11 grid columns, same labels, same fonts and fills.
 
@@ -35,7 +35,7 @@ Never assume a date, provider, diagnosis or medication. A row whose source you c
 
 The firm's "mise en place" order (Med Chron SOP), with the General SOP's format rules:
 
-1. **Set up the workbook.** Copy the blank template, never a filled chronology from another matter. Name it `0 - Med Chron; {{LAST}}, {{FIRST}}`. Fill the title, Date of Injury, DOB and (masked) SSN, and write the date and mechanism of injury in the incident row's Treatment cell (F23).
+1. **Set up the workbook.** Work in a draft copy named `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}`, beside the firm's Med Chron, and never write in the firm's file. For an update, copy the firm's current Med Chron; for a new chronology, copy the blank template, never a filled chronology from another matter. If the `MTD-` copy already exists, ask before replacing it. Fill the title, Date of Injury, DOB and (masked) SSN, and write the date and mechanism of injury in the incident row's Treatment cell (F23).
 2. **Dates of service from the billing records.** Read each provider's itemized statement and list every date of service (DOS). One grid row per DOS per provider. If the record gives the time of a visit or procedure, put it in the DOS cell (`mm-dd-yy h:mm AM/PM`) so same-day entries sort exactly.
 3. **OCR and locate.** OCR each record (keep the OCR copy) and find the note for each DOS.
 4. **Copy with fidelity.** Copy the relevant sections of the note into `Treatment | Treatment Notes`: the visit type and treatment first, then the note text. Do not change a word. Only reformat (line breaks, spacing) so the entry sits in the cell, and underline the section labels (CC, HPI, ROS, Exam, Assessment, Impression, Plan) to call them out. End the cell with its source line (`templates/med-chron.md`).
@@ -53,6 +53,9 @@ The full rules are in `references/playbook.md`. Never miss these:
 - **Exact layout.** Never add, remove, rename, merge or reorder a column or header row. The template's own spellings stay as they are. Updating an older workbook, keep its older layout.
 - **Fidelity.** The Treatment column holds the record's words, not a summary. Reformat only. The point is to move through the record fast without losing what it says.
 - **Billing sets the DOS list.** Every billed date of service gets a row. A billed DOS with no note is a missing record; a note with no bill is flagged. Both go to Open items.
+- **Charges set dates of service, credits do not.** A line printed with a minus before or after the amount (`-150.00`, `150.00-`), in parentheses or marked `CR`, or labelled as a payment, adjustment or write-off, is not a charge. A date that has only such lines is not a date of service. If you cannot tell whether a line is a charge, list it under Open items.
+- **The client's records only.** Match every record to the client by name and date of birth. A record for someone with the same name and a different or missing date of birth stays out of the grid until the attorney confirms it; list it under Open items.
+- **Sources are the records, never a draft.** Every source line names the provider's record. A file whose name starts with `MTD-` is a draft and is never a source.
 - **Subjective statements matter.** What the client told the provider (chief complaint, history, pain ratings, limits in daily activities) is often the most important text in the record. Copy it in full.
 - **Symptom matching.** The mechanism must be capable of causing the injury, the findings must fit the mechanism, and the symptoms must fit the injury. Flag every place one of these does not fit.
 - **Colour code.** Boxes: red = the incident (date of loss); orange = a pre- or post-incident event that could be an alternative cause; yellow = a diagnostic; green = a procedure or surgery; purple = another event. Text: green = good, orange = potentially bad, red = bad. Bold or underline = significant.
@@ -63,7 +66,7 @@ The full rules are in `references/playbook.md`. Never miss these:
 
 Fill `templates/med-chron.md` (the workbook, cell by cell, as `references/layout.md` fixes it) and `templates/cover-note.md` (what was reviewed, what is missing, the Issues found). The cover note's header reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-medical-chronology v0.2.0`
 
 The workbook itself carries the same label in its Notes cell on the title row (K1), which the attorney deletes on approval.
 
@@ -71,6 +74,8 @@ The workbook itself carries the same label in its Notes cell on the title row (K
 
 - Layout matches `references/layout.md`: sheet name, title row, header labels in rows 2 to 17, grid header in row 21 with the 11 columns in order, incident row 23, fonts, fills and widths.
 - Every billed DOS has a row; every row has a DOS, a facility and a source line (document and page or Bates number).
+- No row comes from a credit, payment or adjustment line alone, and no source line names an `MTD-` file.
+- The firm's own Med Chron is unchanged; the work is in the `MTD-` copy.
 - Dates ascend; same-day rows are ordered by time when known.
 - Three rows picked at random match their source word for word.
 - Every header item names its DOS and source and appears in the grid.

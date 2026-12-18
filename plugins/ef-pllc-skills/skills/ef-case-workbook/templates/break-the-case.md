@@ -1,8 +1,8 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-case-workbook v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-case-workbook v0.2.0
 
 # Break the case: {{LAST}}, {{FIRST}}
 
-- Workbook: `0 - {{LAST}}, {{FIRST}}` (new, from the blank template `0 - Client, Name`)
+- Workbook: `MTD-0 - {{LAST}}, {{FIRST}}` (draft copy; new, from the blank template `0 - Client, Name`)
 - Source file: {{referring attorney's file / sign-up documents}}, broken into {{N}} documents on {{YY.MM.DD}}
 - Prepared by: {{agent or staff initials}}  |  For: {{attorney}}
 

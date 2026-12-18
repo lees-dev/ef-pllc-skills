@@ -2,17 +2,17 @@
 name: ef-economic-damages
 description: Use when asked to build or update a client's Economic Damages spreadsheet (medical paid or incurred, reductions, liens, Medicare or Medicaid, wage loss, property damage) or its settlement roll-up.
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Economic Damages spreadsheet
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the firm's blank Economic Damages template, the Client Evidence Checklist and Case Checklist sheets of the main case workbook, the Settlement SOP, and 769 Economic Damages sheets across 163 matters (327 filled, in 121 matters; counts only).
+> Changelog: 2026-12-18 v0.2.0 - Drafts go in an `MTD-` copy beside the firm's sheet, never into it; each bill line's sign is read as printed (a trailing minus, parentheses or CR is a credit) and only charges count toward Original Price; an `MTD-` file is never a source.
 
 ## What this does
 
-Builds or updates `0 - Economic Damages Spreadsheet. {{CLIENT}}` in the firm's template: one row per healthcare provider with what was billed, paid, owed and written off; the proposed reductions of the amounts owed, the health-insurer liens and the Medicare or Medicaid claims; the client's Paid/Incurred total; child support, loans, property damage, wage loss and other economic losses; and, once there is an offer or a settlement, the roll-up from gross settlement to client share. It also drafts the "amount and method of calculating economic damages" paragraph for the client's disclosures.
+Builds or updates `0 - Economic Damages Spreadsheet. {{CLIENT}}`, as a draft copy named `MTD-0 - Economic Damages Spreadsheet. {{CLIENT}}`, in the firm's template: one row per healthcare provider with what was billed, paid, owed and written off; the proposed reductions of the amounts owed, the health-insurer liens and the Medicare or Medicaid claims; the client's Paid/Incurred total; child support, loans, property damage, wage loss and other economic losses; and, once there is an offer or a settlement, the roll-up from gross settlement to client share. It also drafts the "amount and method of calculating economic damages" paragraph for the client's disclosures.
 
 It does not send or negotiate reduction requests or lien payoffs (ef-liens-and-reductions), prepare the settlement distribution statement or final accounting (ef-settlement-distribution), prepare 18.001 affidavits (ef-18001-affidavits), or order records (ef-records-request).
 
@@ -30,7 +30,7 @@ Gather these. If one is missing, ask; if the figure cannot be stated without it,
 
 ## Steps
 
-1. **Start from the blank template**, never another client's sheet. Name it `0 - Economic Damages Spreadsheet. {{CLIENT}}` and set the title `Economic Damages - {{LAST}}, {{FIRST}}`. Keep every column, label and formula where the template puts it (`references/layout.md`).
+1. **Work in a draft copy** named `MTD-0 - Economic Damages Spreadsheet. {{CLIENT}}`, beside the firm's sheet, and never write in the firm's file. For an update, copy the firm's current sheet; for a new one, copy the blank template, never another client's sheet. If the `MTD-` copy already exists, ask before replacing it. Set the title `Economic Damages - {{LAST}}, {{FIRST}}`. Keep every column, label and formula where the template puts it (`references/layout.md`).
 2. **One row per provider** (HCP), with Treatment Dates as first and last date of service. Add rows inside the provider block so every total's range still covers them.
 3. **Fill the money columns from the provider's own figures**: Original Price (total charged), Patient Paid (paid by the client or on the client's behalf), Amount Owed (outstanding balance the provider may still collect after adjustments), Insurance/Lien (paid by a health insurer or plan), Medicare/Medicaid (paid by either). Each figure cites its document and page.
 4. **Reconcile.** Original Price must equal Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + amounts written off. Any difference, and every write-off, goes in Notes/EOB Varriance with its source.
@@ -47,6 +47,7 @@ Full rules in `references/playbook.md`. The ones never to miss:
 
 - **Paid or incurred.** Recoverable past medical expenses are what was actually paid or incurred by or on behalf of the client (CPRC § 41.0105). Written-off amounts are not. The template's `Paid/Incurred` cell adds Patient Paid, Amount Owed, Insurance/Lien and Medicare/Medicaid, never Original Price.
 - **70% is the firm's opening reduction request** on amounts owed (Settlement SOP; 1,225 of the firm's reduction cells hold 0.7). For a provider whose charges are exorbitant, run the CPT codes and propose a reduction from them instead (ef-liens-and-reductions).
+- **Read each line's sign as printed.** Take the full printed amount, cents included. A minus before or after the figure (`-150.00`, `150.00-`), parentheses or `CR` mark a credit; payments, adjustments and write-offs keep their own columns. A line counts toward Original Price only when the bill shows it as a charge. If you cannot tell, leave it out and list it under Open items.
 - **Figures from documents only.** Every amount cites its bill, ledger, EOB, affidavit, lien letter or payoff, with page. No amount is carried from memory, a phone call or another sheet without a document.
 - **Do not double count a lien.** A hospital or provider lien secures that provider's own balance, already in Amount Owed. Only a payer's reimbursement claim (health plan, Medicare, Medicaid) goes in the lien columns.
 - **The fee follows the contract.** The template says 33%; the firm's sheets also use 40% (79 sheets) and 45% (10). Change the label and the formula together, only from the signed contract.
@@ -56,13 +57,15 @@ Full rules in `references/playbook.md`. The ones never to miss:
 
 Fill `templates/economic-damages.md` (the sheet, cell by cell, and the review note) and, when asked, `templates/damages-disclosure.md`. The review note's header reads:
 
-`DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.1.0`
+`DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.2.0`
 
 The workbook carries the same label in cell N1, deleted when the attorney approves.
 
 ## Verify before you hand it over
 
-- Every provider row cites its sources; every non-zero cell traces to a document and page.
+- Every provider row cites its sources; every non-zero cell traces to a document and page, never to an `MTD-` file.
+- Original Price adds charges only: no credit, payment or adjustment line is counted as a charge.
+- The firm's own sheet is unchanged; the work is in the `MTD-` copy.
 - For each row: Original Price = Patient Paid + Amount Owed + Insurance/Lien + Medicare/Medicaid + write-offs (difference explained in Notes/EOB Varriance).
 - Totals recomputed by hand match the template's SUM cells; no provider row sits outside a SUM range.
 - Reduction percentages match the Proposed Amount formulas (the template hard-codes 30%).

@@ -4,7 +4,7 @@ Read from the firm's blank Med Chron template and checked against Matilda's MedC
 
 ## Workbook
 
-- File name: `0 - Med Chron; {{LAST}}, {{FIRST}}` (see ef-house-style). It sits with the records in `M, B, & R Records`, or at the matter's top level.
+- File name: `0 - Med Chron; {{LAST}}, {{FIRST}}` (see ef-house-style); a draft is `MTD-0 - Med Chron; {{LAST}}, {{FIRST}}`, beside it. It sits with the records in `M, B, & R Records`, or at the matter's top level.
 - One sheet, named `Medical Chronology`.
 - Fonts: Times New Roman throughout (title 18 pt underlined; everything else 11 pt).
 - Dates: number format `mm-dd-yy`. Add the time (`h:mm AM/PM`) when the record gives it.

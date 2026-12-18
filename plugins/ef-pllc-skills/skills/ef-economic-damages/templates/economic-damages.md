@@ -2,7 +2,7 @@
 
 ## The sheet (fill the firm's blank template; cells per `references/layout.md`)
 
-File: `0 - Economic Damages Spreadsheet. {{CLIENT}}`  Sheet: `Economic Damages`  N1: `DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.1.0`
+File: `MTD-0 - Economic Damages Spreadsheet. {{CLIENT}}` (a draft copy beside the firm's sheet)  Sheet: `Economic Damages`  N1: `DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.2.0`
 
 A1: `Economic Damages - {{LAST}}, {{FIRST}}`
 
@@ -29,7 +29,7 @@ Roll-up (only with an offer or settlement from the attorney): Gross Settlement `
 
 ## Review note
 
-DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.1.0
+DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.2.0
 
 **Client:** {{LAST}}, {{FIRST}}  **Sheet updated through:** {{DATE}}  **File name of this note:** `YY.MM.DD Memo; Economic Damages update - {{LAST}}`
 
