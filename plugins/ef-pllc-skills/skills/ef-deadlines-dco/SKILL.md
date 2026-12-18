@@ -1,6 +1,6 @@
 ---
 name: ef-deadlines-dco
-description: Use when computing or calendaring a case's deadlines: limitations, the docket control order, rule deadlines, the firm's reminder schedule and Outlook entries.
+description: "Use when computing or calendaring a case's deadlines: limitations, the docket control order, rule deadlines, the firm's reminder schedule and Outlook entries."
 metadata:
   version: "0.1.0"
   updated: "2026-12-04"

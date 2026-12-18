@@ -1,6 +1,6 @@
 ---
 name: ef-voir-dire
-description: Use when preparing jury selection for a Texas personal-injury trial: the voir dire outline, panel questions, scaled questions, juror questionnaire, or challenge-for-cause lock-ins.
+description: "Use when preparing jury selection for a Texas personal-injury trial: the voir dire outline, panel questions, scaled questions, juror questionnaire, or challenge-for-cause lock-ins."
 metadata:
   version: "0.1.0"
   updated: "2026-12-04"

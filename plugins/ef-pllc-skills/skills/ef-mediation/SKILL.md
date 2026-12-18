@@ -1,6 +1,6 @@
 ---
 name: ef-mediation
-description: Use when preparing a case for mediation: net-to-client scenarios, the confidential mediation statement, client prep, tracking the moves, or drafting the mediated settlement or Rule 11 agreement.
+description: "Use when preparing a case for mediation: net-to-client scenarios, the confidential mediation statement, client prep, tracking the moves, or drafting the mediated settlement or Rule 11 agreement."
 metadata:
   version: "0.1.0"
   updated: "2026-12-04"

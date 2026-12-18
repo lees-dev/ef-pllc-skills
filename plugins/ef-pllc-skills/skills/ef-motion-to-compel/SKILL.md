@@ -1,6 +1,6 @@
 ---
 name: ef-motion-to-compel
-description: Use when a defendant's discovery responses or disclosures are late, evasive or full of objections: review sheet, deficiency letter, motion to compel and strike objections, proposed order, NOH/NOS.
+description: "Use when a defendant's discovery responses or disclosures are late, evasive or full of objections: review sheet, deficiency letter, motion to compel and strike objections, proposed order, NOH/NOS."
 metadata:
   version: "0.1.0"
   updated: "2026-12-04"

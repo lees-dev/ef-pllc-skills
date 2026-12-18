@@ -1,6 +1,6 @@
 ---
 name: ef-settlement-distribution
-description: Use when a case settles and the money must reach everyone: release review, settlement statement and client packet, IOLTA deposit, final accounting checks, referring-attorney fee, closing.
+description: "Use when a case settles and the money must reach everyone: release review, settlement statement and client packet, IOLTA deposit, final accounting checks, referring-attorney fee, closing."
 metadata:
   version: "0.1.0"
   updated: "2026-12-04"

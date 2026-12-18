@@ -1,6 +1,6 @@
 ---
 name: ef-letter-of-representation
-description: Use when a new injury case needs its opening letters: representation (LOR) to carriers, PIP/UM claim, preservation (spoliation), notice to possible defendants, or a declarations-page request.
+description: "Use when a new injury case needs its opening letters: representation (LOR) to carriers, PIP/UM claim, preservation (spoliation), notice to possible defendants, or a declarations-page request."
 metadata:
   version: "0.1.0"
   updated: "2026-12-04"

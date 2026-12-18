@@ -5,6 +5,9 @@ Usage: python3 scripts/validate.py            (from the repository root)
 Exit status 1 when any skill breaks a rule; each problem is printed as `<skill>: <problem>`.
 """
 
+from __future__ import annotations
+
+import json
 import re
 import sys
 from pathlib import Path
@@ -17,16 +20,62 @@ FIELDS = {"name", "description", "metadata", "license", "compatibility", "allowe
 SECTIONS = ("Before you start", "Steps", "Playbook", "Output", "Verify", "Open items for attorney review")
 
 
-def frontmatter(text: str) -> tuple[dict[str, str], str] | None:
-    """Top-level `key: value` pairs of the YAML frontmatter, and the body after it."""
+KEY = re.compile(r"^( *)([A-Za-z0-9_-]+):(?: (.*))?$")
+
+
+def scalar(raw: str, number: int) -> str:
+    """The single-line YAML scalar on frontmatter line `number`; ValueError where a YAML loader would fail."""
+    if raw.startswith('"'):
+        try:
+            value = json.loads(raw)  # a JSON string is a valid YAML double-quoted scalar
+        except json.JSONDecodeError as error:
+            raise ValueError(f"line {number}: double-quoted value is not closed or escaped correctly ({error.msg})")
+        if not isinstance(value, str):
+            raise ValueError(f"line {number}: double-quoted value is not a single string")
+        return value
+    if raw.startswith("'"):
+        if len(raw) < 2 or not raw.endswith("'") or "'" in raw[1:-1].replace("''", ""):
+            raise ValueError(f"line {number}: single-quoted value is not closed, or has an undoubled '")
+        return raw[1:-1].replace("''", "'")
+    if raw[:1] in tuple("[]{}&*!|>%@`#,") or raw.startswith(("- ", "? ", ": ")):
+        raise ValueError(f"line {number}: unquoted value starts with YAML indicator {raw[:1]!r}; quote it")
+    if ": " in raw or " #" in raw or raw.endswith(":"):
+        raise ValueError(f"line {number}: unquoted value contains ': ' or ' #', which YAML reads as a key or a comment; quote it")
+    return raw
+
+
+def frontmatter(text: str) -> tuple[dict[str, object], str] | None:
+    """The YAML frontmatter (scalars and one level of nested mappings), and the body after it.
+
+    No YAML library ships with Python, so this parses the subset SKILL.md frontmatter uses and
+    raises ValueError on any line a YAML loader would reject or read differently.
+    """
     match = re.match(r"^---\n(.*?)\n---\n(.*)$", text, re.S)
     if not match:
         return None
-    fields = {}
-    for line in match.group(1).splitlines():
-        if line and not line.startswith((" ", "\t", "#")) and ":" in line:
-            key, value = line.split(":", 1)
-            fields[key.strip()] = value.strip().strip('"')
+    fields: dict[str, object] = {}
+    parent: dict[str, str] | None = None
+    for number, line in enumerate(match.group(1).splitlines(), start=2):
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        key_line = KEY.match(line)
+        if not key_line:
+            raise ValueError(f"line {number} is not `key: value`")
+        indent, key, raw = key_line.groups()
+        raw = (raw or "").strip()
+        if indent:
+            if parent is None:
+                raise ValueError(f"line {number} is indented under a key that has a value")
+            if key in parent:
+                raise ValueError(f"line {number} repeats key {key!r}")
+            parent[key] = scalar(raw, number)
+            continue
+        if key in fields:
+            raise ValueError(f"line {number} repeats key {key!r}")
+        if raw:
+            fields[key], parent = scalar(raw, number), None
+        else:
+            fields[key] = parent = {}
     return fields, match.group(2)
 
 
@@ -35,11 +84,14 @@ def check(skill: Path) -> list[str]:
     path = skill / "SKILL.md"
     if not path.is_file():
         return ["no SKILL.md"]
-    parsed = frontmatter(path.read_text(encoding="utf-8"))
+    try:
+        parsed = frontmatter(path.read_text(encoding="utf-8"))
+    except ValueError as error:
+        return [f"frontmatter is not valid YAML: {error}"]
     if parsed is None:
         return ["SKILL.md has no frontmatter"]
     fields, body = parsed
-    name, description = fields.get("name", ""), fields.get("description", "")
+    name, description = str(fields.get("name", "")), str(fields.get("description", ""))
     if extra := set(fields) - FIELDS:
         problems.append(f"frontmatter fields claude.ai does not accept: {sorted(extra)}")
     if name != skill.name or not NAME.match(name) or len(name) > 64:

@@ -1,6 +1,6 @@
 ---
 name: ef-liens-and-reductions
-description: Use when finding or resolving claims on a recovery: provider reduction requests, hospital liens, Medicare, Medicaid, health-plan or ERISA subrogation, workers' comp, child support, funding payoffs.
+description: "Use when finding or resolving claims on a recovery: provider reduction requests, hospital liens, Medicare, Medicaid, health-plan or ERISA subrogation, workers' comp, child support, funding payoffs."
 metadata:
   version: "0.1.0"
   updated: "2026-12-04"

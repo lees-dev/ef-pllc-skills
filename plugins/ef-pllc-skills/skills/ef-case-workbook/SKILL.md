@@ -1,6 +1,6 @@
 ---
 name: ef-case-workbook
-description: Use when breaking a new case or updating the firm's main case workbook "0 - <Last>, <First>": its witness, production, chronology, glossary and other index sheets.
+description: "Use when breaking a new case or updating the firm's main case workbook \"0 - <Last>, <First>\": its witness, production, chronology, glossary and other index sheets."
 metadata:
   version: "0.2.0"
   updated: "2026-12-18"

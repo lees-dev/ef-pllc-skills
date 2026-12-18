@@ -1,6 +1,6 @@
 ---
 name: ef-case-intake
-description: Use when a new personal-injury case comes in: intake questions, conflict check, sign-up papers, referring-attorney paperwork, limitations date, insurance tower, first tasks and case evaluation.
+description: "Use when a new personal-injury case comes in: intake questions, conflict check, sign-up papers, referring-attorney paperwork, limitations date, insurance tower, first tasks and case evaluation."
 metadata:
   version: "0.1.0"
   updated: "2026-12-04"

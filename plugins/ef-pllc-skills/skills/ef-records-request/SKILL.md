@@ -1,6 +1,6 @@
 ---
 name: ef-records-request
-description: Use when ordering or tracking a client's medical, billing or radiology records (M, B, R Recs): records requests, HIPAA authorizations, the provider list and status chart, follow-ups and re-orders.
+description: "Use when ordering or tracking a client's medical, billing or radiology records (M, B, R Recs): records requests, HIPAA authorizations, the provider list and status chart, follow-ups and re-orders."
 metadata:
   version: "0.1.0"
   updated: "2026-12-04"
