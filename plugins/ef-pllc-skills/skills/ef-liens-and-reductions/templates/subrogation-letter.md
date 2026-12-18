@@ -78,6 +78,6 @@ Enclosures: declarations page and endorsement; contract excerpts
 
 Open items for attorney review:
 - Plan type proof (insured, self-funded, ERISA) or the endorsement and contract that create the waiver.
-- The fee and expense figures used, from the fee contract and the case expense spreadsheet.
+- The fee and expense figures used, from the fee contract and the expense invoices (not the case expense spreadsheet alone).
 - Whether the employer's responsibility share (Labor Code 417.001(b)) or an advance against future benefits (417.002) affects the WC numbers if the waiver fails.
 - Citations still [UNVERIFIED]; run `ef-citation-check` before sending.

@@ -70,7 +70,7 @@ Name files the firm's way (`ef-house-style`):
 
 - Every row cites its source: the bill or itemization, the lien notice, the payment summary or the payoff letter, with its date and page.
 - The sheet's arithmetic is recomputed: Amount Owed times (1 - Reduction) = Proposed Amount; totals, Paid/Incurred and the roll-up agree with the source documents.
-- Each statutory calculation (Property Code ch. 55, CPRC ch. 140, Labor Code 417, 42 CFR 411.37) is shown line by line and uses the gross recovery, fee and expenses from the fee contract and the case expense spreadsheet.
+- Each statutory calculation (Property Code ch. 55, CPRC ch. 140, Labor Code 417, 42 CFR 411.37) is shown line by line and uses the gross recovery, fee and expenses from the fee contract and the expense invoices (the case expense spreadsheet indexes them but is not the source).
 - Every authority is listed as verified in `references/authorities.md` or marked `[UNVERIFIED]`. No invented citation, pin cite or quotation.
 - The county lien check is recorded for every county, with the search date.
 - Nothing from another matter, and no other client's provider terms used as a precedent in a letter.

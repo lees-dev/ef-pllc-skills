@@ -24,7 +24,7 @@ Gather these. If one is missing, ask for it. Stop when the transcript is incompl
 - **The exhibits** marked at the deposition (usually annexed or in an `Ex. #` set). Exhibits referred to but not supplied become Open items.
 - **Who the deponent is**: party, corporate representative (and the noticed topics), treating provider, retained expert, fact witness; which side noticed the deposition; date; in person, remote or video.
 - **The live pleadings** (pleaded claims, defenses and damages elements) so sections follow the case's elements.
-- **Prior statements to compare**, if any: the deponent's verified interrogatory answers, recorded or written statements, crash-report statements, prior testimony, histories given to providers (Med Chron). If none are supplied, say so; the Inconsistencies section stays empty with that note.
+- **Prior statements to compare**, if any: the deponent's verified interrogatory answers, recorded or written statements, crash-report statements, prior testimony, histories given to providers (the provider's record, not the Med Chron). If none are supplied, say so; the Inconsistencies section stays empty with that note.
 - **The purpose**: file summary only, or also trial designations (then the trial setting and the court's pretrial order).
 
 Never assume a date, a name's spelling, a role or what an exhibit says. Put anything you could not confirm under Open items.

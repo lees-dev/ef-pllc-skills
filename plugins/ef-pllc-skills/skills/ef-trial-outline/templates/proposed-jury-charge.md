@@ -40,7 +40,7 @@ a. {{DEFENDANT}} ______
 b. {{PLAINTIFF}} ______ (only if Def pleaded and offered evidence of Plf's negligence)
 c. {{RESPONSIBLE_THIRD_PARTY / SETTLING_PERSON}} ______ (only if designated under CPRC chapter 33)
 
-Evidence (from the Jury Charge sheet): {{WITNESSES / EXHIBITS}}
+Evidence (listed on the Jury Charge sheet; cite each by exhibit number, Bates or page:line): {{WITNESSES / EXHIBITS}}
 
 ### Question No. 2 (proportionate responsibility)
 

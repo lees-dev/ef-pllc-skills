@@ -33,6 +33,8 @@ DRAFT - FOR ATTORNEY REVIEW - ef-economic-damages v0.2.0
 
 **Client:** {{LAST}}, {{FIRST}}  **Sheet updated through:** {{DATE}}  **File name of this note:** `YY.MM.DD Memo; Economic Damages update - {{LAST}}`
 
+Cell references below are working aids; each figure's evidence is the documents its rows cite.
+
 | | Figure | From |
 |---|---|---|
 | Original Price (all providers) | {{AMOUNT}} | C15 |

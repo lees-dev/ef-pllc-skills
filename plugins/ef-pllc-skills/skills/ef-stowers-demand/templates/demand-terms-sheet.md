@@ -56,7 +56,7 @@ Lien term in the demand: firm standard indemnity and settlement-agreement langua
 
 | Item | Figure | Source (Bates) | Checked by |
 |---|---|---|---|
-| Past medical, paid and incurred | | Med Chron / billing | |
+| Past medical, paid and incurred | | billing records, affidavits, EOBs (Bates) | |
 | Future care (life care plan, nominal) | | | |
 | Duration of care (life table edition) | | | |
 | Lost earnings / earning capacity | | | |

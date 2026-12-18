@@ -55,7 +55,7 @@ Total Economic Damages = Paid/Incurred + Property Damage + Wage Loss + Miscellan
 | Attorneys' Fees ({{FEE_PCT}}% per fee contract) | = Gross x {{FEE_PCT}} | {{FEE CONTRACT}} |
 | Referring Attorney ({{REF_PCT}} or N/A per FSA) | {{AMOUNT}} | {{FSA}} |
 | Balance After Attorneys Fees | = Gross - Fees | |
-| Case Expenses | {{AMOUNT}} | case expense spreadsheet |
+| Case Expenses | {{AMOUNT}} | expense invoices (indexed in the case expense spreadsheet) |
 | Balance after Case Expenses | = Balance after fees - Case Expenses | |
 | Child Support | = Proposed Amount (child support block) | |
 | Loan | = Proposed Amount (loan block) | |

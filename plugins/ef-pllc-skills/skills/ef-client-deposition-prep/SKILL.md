@@ -22,7 +22,7 @@ Gather these. Ask for anything missing; never guess a date, time or place.
 
 - The deposition notice: date, time, place or remote link, the noticing party, and whether it carries a subpoena duces tecum (SDT).
 - The client's preferred language and how they want the letter sent (mail, email, text).
-- The case basics from the main case workbook and Med Chron: date of incident, mechanism of injury (MOI), diagnoses, treatment timeline, pre-existing conditions, prior and later injuries or claims, and the issues list.
+- The case basics, found through the main case workbook and Med Chron and cited to the records they point to: date of incident, mechanism of injury (MOI), diagnoses, treatment timeline, pre-existing conditions, prior and later injuries or claims, and the issues list.
 - The client's written discovery answers (interrogatories, required disclosures) and any recorded statement. The client must not contradict them.
 - The name of the attorney who will defend the deposition, and the date of the prep meeting.
 

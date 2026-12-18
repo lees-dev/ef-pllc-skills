@@ -28,7 +28,7 @@ The firm's positions, written as rules. Built from the firm's mediation spreadsh
 ## 4. The confidential mediation statement
 
 - Written for the mediator, marked confidential under CPRC 154.073, with a separate, clearly marked section the mediator may share (if any).
-- Order: parties and attendees; the story in a few paragraphs (with the rules the defendant broke, from `ef-rules-and-themes`); liability evidence; injuries and treatment from the Med Chron; economic damages table (paid or incurred); future care and lost earning capacity if supported; non-economic damages with anchors; defense arguments and our answers; liens and subrogation; the insurance tower; settlement history (demands, offers, Stowers status); what we need from the mediator.
+- Order: parties and attendees; the story in a few paragraphs (with the rules the defendant broke, from `ef-rules-and-themes`); liability evidence; injuries and treatment (found through the Med Chron, cited to the records); economic damages table (paid or incurred); future care and lost earning capacity if supported; non-economic damages with anchors; defense arguments and our answers; liens and subrogation; the insurance tower; settlement history (demands, offers, Stowers status); what we need from the mediator.
 - Every fact cites its source. No speculation, no number without a source, no other case's verdict or settlement.
 - Keep it short enough to be read: the mediator reads several of these a week.
 

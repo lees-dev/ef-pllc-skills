@@ -14,7 +14,7 @@ Identify the critical facts, issues, concepts and principles the panel must be a
 | Issue, Fact, Theme | Questions to Ask | Who to Teach | How to Teach | Admissibility Issue Case Cite | Notes |
 |---|---|---|---|---|---|
 | Burden of proof | {{QUESTIONS}} | Whole panel | Scales visual | TRCP 226a | Must-ask |
-| {{DEFENSE_ARGUMENT}} ({{SOURCE: Defense Arguments sheet}}) | {{QUESTIONS}} | {{WHO}} | {{HOW}} | {{LIMINE / CASE or [UNVERIFIED]}} | |
+| {{DEFENSE_ARGUMENT}} ({{SOURCE: the defense's pleading, discovery or testimony, cited; not the Defense Arguments sheet}}) | {{QUESTIONS}} | {{WHO}} | {{HOW}} | {{LIMINE / CASE or [UNVERIFIED]}} | |
 | {{DAMAGES_ELEMENT}} | {{QUESTIONS}} | | | | |
 
 ---

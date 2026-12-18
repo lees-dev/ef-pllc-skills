@@ -25,7 +25,7 @@ Collect these from the matter file. Ask for anything missing; never fill a gap w
 - **Coverage**: every policy in the insurance tower, its per-person limit, and what has already been paid or claimed against it (other claimants, prior settlements). The demand must fit within what remains.
 - **Liens**: hospital and EMS liens (Prop. Code ch. 55), Medicare, Medicaid, ERISA or other health plans, PIP or workers' compensation subrogation. Get the current list from the lien work (`ef-liens-and-reductions`).
 - **Liability evidence with Bates numbers**: crash report, video, photos, statements, admissions, deposition testimony, the carrier's own manuals, driver records.
-- **Damages proof with Bates numbers**: the Med Chron, medical and billing records with paid-and-incurred amounts, any life care plan and economist report, wage and tax records, and the client's damages story (Client Evidence Checklist).
+- **Damages proof with Bates numbers**: medical and billing records (the Med Chron points to them; it is not proof) with paid-and-incurred amounts, any life care plan and economist report, wage and tax records, and the client's damages story (Client Evidence Checklist).
 - **Case posture**: cause number, court and style if suit is filed; whether there are other claimants against the same limits.
 
 Stop and ask the attorney before drafting the terms when: more than one claimant shares the limits; any insured to be released is unknown; a Medicare or Medicaid interest exists and no lien plan is in the file; or the per-person limit or the remaining limit is unknown and the attorney has not approved the "lesser of" form.
@@ -36,7 +36,7 @@ Stop and ask the attorney before drafting the terms when: more than one claimant
 2. **Fill the terms sheet** (`templates/demand-terms-sheet.md`) with the attorney's terms, the tower and the liens. Every limit cites its source (declarations page, disclosure, carrier letter).
 3. **Facts and Admission.** Tell what happened in short, plain paragraphs, each fact cited. Put the insured's admissions first: crash report contributing factors, recorded or video statements, deposition answers. Label images `Figure N - <source>`.
 4. **Evaluation of liability.** State the black-letter safety rules the insured broke (`references/safety-rules.md`, built the `ef-rules-and-themes` way), each with its source and the cited proof of the violation. Then the law, in the firm's order: negligence elements, the specific driving duties, proximate cause, foreseeability, then employer liability. Answer the defense's likely arguments (sudden emergency, comparative fault) briefly.
-5. **Injuries & Treatment.** A. Mechanism of Injury and Course of Care, in date order from the Med Chron, each visit cited.
+5. **Injuries & Treatment.** A. Mechanism of Injury and Course of Care, in date order, each visit cited to the provider's record (Bates or page); use the Med Chron to find it, never as the cite.
 6. **Damages.** B. Past Medical Expenses (`Provider | Paid and Incurred` table with a total); C. Future Care (life care plan, nominal value); D. Loss of Future Earning Capacity & Loss of Services; E. Human damages. Use only sections the evidence supports.
 7. **Write the opening last.** The offer, the value-proposition sentence, and the numbered reasons the offer is reasonable, ending with why the time to evaluate is adequate.
 8. **Add the Stowers terms** (numbered 1-7 in the template) and the list of materials incorporated by reference, each with its Bates range.

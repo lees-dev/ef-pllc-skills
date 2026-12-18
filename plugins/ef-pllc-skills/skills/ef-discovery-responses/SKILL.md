@@ -21,7 +21,7 @@ Gather these. If one is missing, ask for it; if the work cannot be done safely w
 - The requests themselves: which defendant served them, the set and ordinal, the date and method of service (e-service, email, mail). The due date depends on it.
 - The cause number, court, discovery level (Rule 190) and any docket control order, Rule 11 extension or protective order.
 - What has already gone out: the Discovery Index, the Production Index and Client Evidence Index (Bates ranges), earlier responses and disclosures in `Discovery/z - Plf's Rsp`.
-- The client's facts for each answer: intake and questionnaire, the Med Chron and Medical Provider List, the economic damages workbook, prior injuries and claims, employment. Answers about the client come from the client or the file, never from inference.
+- The client's facts for each answer: intake and questionnaire, the Med Chron and Medical Provider List, the economic damages workbook, prior injuries and claims, employment. Answers about the client come from the client or the file, never from inference; the Med Chron and workbooks help find a fact, and the answer cites the record they point to.
 - Whether the client can read and verify the interrogatory answers before the due date.
 
 Stop and tell the attorney at once if the due date has passed or will pass before review: late objections are waived (Rule 193.2(e)) and unanswered RFAs are deemed admitted without a court order (Rule 198.2(c)).

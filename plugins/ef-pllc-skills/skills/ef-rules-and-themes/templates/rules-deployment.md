@@ -22,7 +22,7 @@ Order: facts, safety rules, Def's own rules, no excuse, the law, the harms.
 >
 > **The law.** Negligence requires a duty, a breach and damages proximately caused by the breach; proximate cause is cause in fact and foreseeability. {{AUTHORITY [UNVERIFIED] unless verified}} {{CASE_TYPE_SPECIFIC_DUTIES with authority}}
 >
-> **The harms.** {{INJURIES_AND_LOSSES, cross-reference the Med Chron and damages model}}
+> **The harms.** {{INJURIES_AND_LOSSES, each cited to the records; the Med Chron and damages model are cross-references only}}
 
 Public-safety context (large-vehicle cases): {{STATISTIC}} ({{PUBLISHER, TITLE, YEAR, URL}}) - only published statistics, each cited.
 

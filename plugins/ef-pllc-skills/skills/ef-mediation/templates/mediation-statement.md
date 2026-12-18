@@ -37,7 +37,7 @@ The rules the defendant broke: {{RULES from the Rules / Principles & Themes shee
 
 ## 4. Injuries and treatment
 
-{{SUMMARY FROM THE MED CHRON: diagnoses, procedures, current status, future care recommended; each cited to record and page.}}
+{{SUMMARY, found through the Med Chron: diagnoses, procedures, current status, future care recommended; each cited to the provider's record and page, never to the Med Chron.}}
 
 ## 5. Damages
 
@@ -50,7 +50,7 @@ The rules the defendant broke: {{RULES from the Rules / Principles & Themes shee
 | Property damage | {{AMOUNT}} | {{estimate}} |
 | Physical pain, mental anguish, impairment, disfigurement (past and future) | {{AMOUNT or range}} | anchors below |
 
-Anchors for the non-economic damages: {{EACH ANCHOR from the case's Anchors sheet, with its evidence and cite}}.
+Anchors for the non-economic damages: {{EACH ANCHOR from the case's Anchors sheet, cited to its original evidence, not the sheet}}.
 
 ## 6. What the defense will say, and the answer
 

@@ -10,7 +10,7 @@ Working sheet for the settlement (Settlement SOP step 6), drafted in an `MTD-` c
 | Fees ({{FEE_PCT}}%) = Gross x {{FEE_PCT}} | {{AMOUNT}} | final | fee contract, page {{N}} |
 | Referring Attorney ({{REF_SHARE}} or N/A) | {{AMOUNT}} | final | FSA, page {{N}} |
 | Balance After Attorneys Fees | = Gross - Fees | | |
-| Case Expenses (firm) | {{AMOUNT}} | {{estimate/final}} | case expense spreadsheet as of {{DATE}} |
+| Case Expenses (firm) | {{AMOUNT}} | {{estimate/final}} | expense invoices, indexed in the case expense spreadsheet as of {{DATE}} |
 | Case Expenses from Referring Attorney | {{AMOUNT}} | {{estimate/final}} | referring attorney's statement |
 | Balance after Case Expenses | = Balance After Fees - all Case Expenses | | |
 | Child Support | {{AMOUNT}} | {{estimate/final}} | payoff, {{DATE}} |

@@ -24,10 +24,10 @@ ATTORNEY WORK PRODUCT - PREPARED IN ANTICIPATION OF LITIGATION
 |---|---|---|
 | Background (education, work, family) | {{SUMMARY}} | {{DOC, p.}} |
 | The incident | {{SUMMARY}} | {{DOC, p.}} |
-| Mechanism of injury | {{MOI from Med Chron}} | {{Med Chron / DOC, p.}} |
+| Mechanism of injury | {{MOI}} | {{DOC, p.: the incident source, never the Med Chron}} |
 | Immediate symptoms | {{SUMMARY}} | {{DOC, p.}} |
 
-## 3. Treatment timeline (from the Med Chron)
+## 3. Treatment timeline (found through the Med Chron; each row cites the provider's record)
 
 | Date of service | Provider | Why the client went | What was done | Client's words in the record | Source |
 |---|---|---|---|---|---|

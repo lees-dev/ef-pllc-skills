@@ -57,7 +57,7 @@ Rules:
 - Use it only for an actual offer or settlement the attorney gives you. The Settlement SOP's settlement spreadsheet takes: settlement amount, referring attorney fees (set percentage), case expenses, referring attorney case expenses, anticipated reduced medical expenses, loans and funding, child support, Medicare or other subrogation interests.
 - Fee: the rate in the client's signed fee contract. The template's label and formula say 33%; the firm's sheets also use 40% and 45%. Change both together.
 - Referring attorney: the share in the fee-sharing agreement. A referral fee is normally divided out of the attorney's fee, not charged to the client on top `[UNVERIFIED: Tex. Disciplinary R. Prof'l Conduct 1.04(f)]`; see template check 3.
-- Case expenses: from the case expense spreadsheet (`00 - Case Expenses & Invoices`) and the referring attorney's final expense statement.
+- Case expenses: from the invoices and the referring attorney's final expense statement; the case expense spreadsheet (`00 - Case Expenses & Invoices`) indexes them but is not the source.
 - The roll-up is a planning figure. The client's settlement distribution statement is built by ef-settlement-distribution from approved figures only.
 
 ## Disclosures: amount and method of economic damages
