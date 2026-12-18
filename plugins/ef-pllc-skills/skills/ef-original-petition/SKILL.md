@@ -8,7 +8,7 @@ metadata:
 
 # Plaintiff's Original Petition
 
-> Changelog: 2026-12-18 v0.2.0 - Pleadings Index and Case Checklist entries go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited.
+> Changelog: 2026-12-18 v0.2.0 - Pleadings Index and Case Checklist entries go in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes.
 
 ## What this does
 

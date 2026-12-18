@@ -8,7 +8,7 @@ metadata:
 
 # Plaintiff's Discovery Responses
 
-> Changelog: 2026-12-18 v0.2.0 - Index rows go in the main workbook's `MTD-` copy, never the firm's file; answers cite the record, never the Med Chron, a workbook or an `MTD-` file.
+> Changelog: 2026-12-18 v0.2.0 - Index rows go in the main workbook's `MTD-` copy, never the firm's file; answers cite the record, never the Med Chron, a workbook or an `MTD-` file; every file it creates starts with `MTD-`, which only a person removes; supplements are served only after the attorney approves and signs them.
 
 ## What this does
 

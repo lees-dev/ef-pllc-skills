@@ -8,7 +8,7 @@ metadata:
 
 # Settlement to the last check
 
-> Changelog: 2026-12-18 v0.2.0 - Final accounting, settlement and case expense spreadsheets are drafted in `MTD-` copies, never the firm's files; expense figures cite the invoices; an `MTD-` file is never cited; the description is quoted so it parses as YAML.
+> Changelog: 2026-12-18 v0.2.0 - Final accounting, settlement and case expense spreadsheets are drafted in `MTD-` copies, never the firm's files; expense figures cite the invoices; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; only the firm's authorized signer signs checks; lien and medical lines cite payoff letters and signed approvals.
 
 ## What this does
 

@@ -8,7 +8,7 @@ metadata:
 
 # DWQs and Subpoenas
 
-> Changelog: 2026-12-18 v0.2.0 - Subpoena Index, Discovery Index and Chronology rows go in the main workbook's `MTD-` copy, and Med Chron entries go to ef-medical-chronology; an `MTD-` file is never cited.
+> Changelog: 2026-12-18 v0.2.0 - Subpoena Index, Discovery Index and Chronology rows go in the main workbook's `MTD-` copy, and Med Chron entries go to ef-medical-chronology; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval.
 
 ## What this does
 

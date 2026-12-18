@@ -8,7 +8,7 @@ metadata:
 
 # Stowers demand letter
 
-> Changelog: 2026-12-18 v0.2.0 - Treatment and damages cite the provider's records by Bates or page, never the Med Chron or an `MTD-` file.
+> Changelog: 2026-12-18 v0.2.0 - Treatment and damages cite the provider's records by Bates or page, never the Med Chron or an `MTD-` file; every file it creates starts with `MTD-`, which only a person removes; an update is drafted in an `MTD-` copy of the earlier demand.
 
 ## What this does
 

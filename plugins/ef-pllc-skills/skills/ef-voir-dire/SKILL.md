@@ -8,7 +8,7 @@ metadata:
 
 # Voir Dire Outline
 
-> Changelog: 2026-12-18 v0.2.0 - Voir Dire rows go in `MTD-` copies of the main workbook and Trial Outline; defense arguments cite their original source; an `MTD-` file is never cited; the description is quoted so it parses as YAML.
+> Changelog: 2026-12-18 v0.2.0 - Voir Dire rows go in `MTD-` copies of the main workbook and Trial Outline; defense arguments cite their original source; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes.
 
 ## What this does
 

@@ -8,7 +8,7 @@ metadata:
 
 # Rules, Principles and Themes
 
-> Changelog: 2026-12-18 v0.2.0 - Sheets are drafted in the main workbook's `MTD-` copy, never the firm's file; the harms cite the records; an `MTD-` file is never cited.
+> Changelog: 2026-12-18 v0.2.0 - Sheets are drafted in the main workbook's `MTD-` copy, never the firm's file; the harms cite the records; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes.
 
 ## What this does
 

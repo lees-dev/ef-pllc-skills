@@ -8,7 +8,7 @@ metadata:
 
 # Mediation preparation and agreement
 
-> Changelog: 2026-12-18 v0.2.0 - The mediation spreadsheet is drafted in an `MTD-` copy and the damages and reduction sheets are updated by their own skills; the statement cites the records, never the Med Chron or a workbook; the description is quoted so it parses as YAML.
+> Changelog: 2026-12-18 v0.2.0 - The mediation spreadsheet is drafted in an `MTD-` copy and the damages and reduction sheets are updated by their own skills; the statement cites the records, never the Med Chron or a workbook; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval; only the parties and their attorneys sign the agreement; payer payments in the scenarios come from documented reimbursement claims; Paid/Incurred is the 41.0105 ceiling.
 
 ## What this does
 

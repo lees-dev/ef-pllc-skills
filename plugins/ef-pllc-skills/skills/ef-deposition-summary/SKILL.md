@@ -8,7 +8,7 @@ metadata:
 
 # Deposition Summary
 
-> Changelog: 2026-12-18 v0.2.0 - Workbook pieces go in `MTD-` copies of the main workbook and Pretrial Outline, never the firm's files; prior statements cite the provider's record, not the Med Chron; an `MTD-` file is never cited.
+> Changelog: 2026-12-18 v0.2.0 - Workbook pieces go in `MTD-` copies of the main workbook and Pretrial Outline, never the firm's files; prior statements cite the provider's record, not the Med Chron; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes.
 
 ## What this does
 

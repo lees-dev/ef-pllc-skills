@@ -8,7 +8,7 @@ metadata:
 
 # Medical chronology (Med Chron)
 
-> Changelog: 2026-12-18 v0.2.0 - Drafts go in an `MTD-` copy beside the firm's Med Chron (an update keeps its exact name and layout); only charged dates on bills matched to the client by name and date of birth become dates of service, and every exclusion is listed; an `MTD-` file is never a source.
+> Changelog: 2026-12-18 v0.2.0 - Drafts go in an `MTD-` copy beside the firm's Med Chron (an update keeps its exact name and layout); only charged dates on bills matched to the client by name and date of birth become dates of service, and every exclusion is listed; an `MTD-` file is never a source; every file it creates starts with `MTD-`, which only a person removes; an update finds the incident row and label cell by fill and header, not F23 or K1.
 
 ## What this does
 

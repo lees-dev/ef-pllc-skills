@@ -8,7 +8,7 @@ metadata:
 
 # Pretrial and Trial Outlines
 
-> Changelog: 2026-12-18 v0.2.0 - Pretrial and Trial Outlines are drafted in `MTD-` copies and main-workbook sheets in its `MTD-` copy; charge evidence is cited by exhibit, Bates or page:line; an `MTD-` file is never cited.
+> Changelog: 2026-12-18 v0.2.0 - Pretrial and Trial Outlines are drafted in `MTD-` copies and main-workbook sheets in its `MTD-` copy; charge evidence is cited by exhibit, Bates or page:line; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; damages proof is the records, never the Med Chron or a workbook.
 
 ## What this does
 

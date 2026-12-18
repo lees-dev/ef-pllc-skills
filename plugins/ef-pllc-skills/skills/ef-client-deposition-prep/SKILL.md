@@ -8,7 +8,7 @@ metadata:
 
 # Client deposition preparation
 
-> Changelog: 2026-12-18 v0.2.0 - Deposition Index rows go in the main workbook's `MTD-` copy; facts cite the records, never the Med Chron or an `MTD-` file.
+> Changelog: 2026-12-18 v0.2.0 - Deposition Index rows go in the main workbook's `MTD-` copy; facts cite the records, never the Med Chron or an `MTD-` file; every file it creates starts with `MTD-`, which only a person removes.
 
 ## What this does
 

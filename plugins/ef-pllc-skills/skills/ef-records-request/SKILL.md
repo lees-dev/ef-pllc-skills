@@ -8,7 +8,7 @@ metadata:
 
 # Records requests (M, B, R Recs)
 
-> Changelog: 2026-12-18 v0.2.0 - The provider list is drafted in an `MTD-` copy beside the firm's chart; an `MTD-` file is never cited; the description is quoted so it parses as YAML.
+> Changelog: 2026-12-18 v0.2.0 - The provider list is drafted in an `MTD-` copy beside the firm's chart; an `MTD-` file is never cited; the description is quoted so it parses as YAML; every file it creates starts with `MTD-`, which only a person removes; sending, serving, filing and signing wait for the attorney's approval.
 
 ## What this does
 

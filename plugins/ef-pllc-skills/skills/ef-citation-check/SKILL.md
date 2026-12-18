@@ -2,13 +2,13 @@
 name: ef-citation-check
 description: Use when a draft cites statutes, rules or cases and must be checked before an attorney relies on it, e.g. "cite-check this motion" or "verify the authorities in the demand".
 metadata:
-  version: "0.1.0"
-  updated: "2026-12-04"
+  version: "0.2.0"
+  updated: "2026-12-18"
 ---
 
 # Citation check
 
-> Changelog: 2026-12-04 v0.1.0 - First version, built from the citation habits in the firm's own drafts (case law in 378 of 4,729 demand, pleading, discovery and trial drafts across 160 matters; rules in 2,009; statutes in 760; subsequent history in 644) and the pack's rule that every citation stays UNVERIFIED until checked.
+> Changelog: 2026-12-18 v0.2.0 - Marks a firm draft in an `MTD-` copy and saves the citation table as an `MTD-` memo; every file it creates starts with `MTD-`, which only a person removes; an `MTD-` file is never cited.
 
 ## What this does
 
@@ -52,7 +52,7 @@ The full rules are in `references/playbook.md`. These are the ones never to miss
 1. The draft with citations marked (verified ones unchanged; the rest with `[UNVERIFIED - <reason>]`).
 2. `templates/citation-table.md`, filled, saved as `MTD-YY.MM.DD Memo; Citation Check - <Document>` (`ef-house-style`).
 
-Header: `DRAFT - FOR ATTORNEY REVIEW - ef-citation-check v0.1.0`.
+Header: `DRAFT - FOR ATTORNEY REVIEW - ef-citation-check v0.2.0`.
 
 ## Verify before you hand it over
 
