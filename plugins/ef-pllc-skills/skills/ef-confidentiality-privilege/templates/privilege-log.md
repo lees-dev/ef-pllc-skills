@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.2.0
+DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.3.0
 
 <!-- File name: `MTD-YY.MM.DD Plf's Privilege Log; {{DISCOVERY_SET}}` -->
 
@@ -13,7 +13,7 @@ In response to {{REQUESTING_PARTY}}'s request served {{REQUEST_DATE}} under Texa
 |---|---|---|---|---|---|---|---|
 | 1 | {{DATE}} | {{email / letter / memo / notes}} | {{ROLE or NAME}} | {{ROLE or NAME}} | {{e.g. communication with counsel seeking legal advice about the claim}} | {{NO.}} | {{Lawyer-client privilege, TRE 503 / Work product, TRCP 192.5}} |
 
-Material exempt from this description under TRCP 193.3(c) (communications with and documents of counsel created after {{PARTY}} consulted counsel about this claim, concerning this litigation) is not listed.
+Material exempt from this description under TRCP 193.3(c) (privileged communications with and privileged documents of counsel created from the point {{PARTY}} consulted counsel about this claim, concerning this litigation) is not listed.
 
 {{SIGNATURE_BLOCK per ef-house-style}}
 

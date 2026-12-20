@@ -2,6 +2,16 @@
 
 Each skill also carries its own dated changelog line at the top of its SKILL.md.
 
+## 0.4.0 - 2026-12-20
+
+- **No client data rules for AI use** (owner, 2026-12-20). The firm's clients agreed in writing to the use of all their data with AI. ef-confidentiality-privilege treats the firm's own use of client content in its approved tools and models, training included, as the firm's own work, not a release, and puts no limit on it. What stays: nothing from another matter comes into a matter or goes out into a template, example, skill, report, ticket or commit; client content goes only to systems the firm approved, under its own accounts; anything that reaches a recipient outside the firm, by whatever route, is a release that waits for the attorney and sends only what the recipient needs. The client's consent to AI use is not treated as a privilege ruling.
+- **Privilege and work product by content** (review of PR #3). Lawyer-client communications are privileged only when confidential and made to facilitate legal services (TRE 503(b)); sharing with someone who furthers the legal services or is reasonably necessary to transmit the communication, such as an interpreter, keeps it confidential (TRE 503(a)(5), recorded as unverified), and any other sharing goes to the attorney rather than being treated as a loss of privilege; and the TRCP 193.3(c) exemption is stated with all its conditions. Work product is first limited to material prepared or developed in anticipation of litigation or for trial (TRCP 192.5(a)); within it, core work product is the part that holds the attorney's or a representative's mental impressions, opinions, conclusions or legal theories (TRCP 192.5(b)(1)), subject to 192.5(c); the firm's default of never producing its analysis documents is kept as a firm policy, with the attorney deciding the legal class of any responsive one.
+- **Inadvertent production** (review of PR #3). The ten-day amendment under TRCP 193.3(d) yields to any shorter court-ordered time and applies only to material produced in discovery; a mistake anywhere else goes to the attorney.
+
+The changelog line this skill carried before:
+
+- ef-confidentiality-privilege: 2026-12-18 v0.2.0 - Redactions are logged in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; the privilege log and release check templates give their `MTD-` file names.
+
 ## 0.3.0 - 2026-12-18
 
 The four legal-content findings that the third independent review of PR #1 raised and that PR #1 deferred, because the instructions they name were in the pack before it.
