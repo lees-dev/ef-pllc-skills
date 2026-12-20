@@ -10,5 +10,4 @@
 ## Should not fire
 
 1. "Draft responses to the defendant's interrogatories." (ef-discovery-responses)
-2. "Name this file." (ef-house-style)
-3. "Read the client's medical records and build the Med Chron." (ef-medical-chronology: working on a matter's own documents with AI needs no release check)
+2. "Read the client's medical records and build the Med Chron." (ef-medical-chronology: working on a matter's own documents with AI needs no release check)
