@@ -1,4 +1,4 @@
-DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.2.0
+DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.3.0
 ATTORNEY WORK PRODUCT
 
 # Release check: {{WHAT_IS_MOVING}} to {{RECIPIENT}}
@@ -8,7 +8,7 @@ File name: `MTD-YY.MM.DD Memo; Release Check - {{WHAT_IS_MOVING}}`
 | | |
 |---|---|
 | Matter | {{MATTER_INTERNAL_ID}} |
-| Purpose | {{production / filing / expert / vendor / lienholder / insurer / client / tool}} |
+| Purpose | {{production / filing / expert / vendor / lienholder / insurer / client}} |
 | Protective order or confidentiality agreement | {{NONE or ORDER, date, paragraph}} |
 | Prepared | {{DATE}} by {{ROLE}} |
 

@@ -4,7 +4,7 @@
 
 1. **Attorney approval before anything leaves.** Nothing is emailed, mailed, filed, served, produced or uploaded outside the firm until an attorney has checked it. Every agent output is a draft.
 2. **One matter.** An agent works inside one matter. It never brings into that matter a name, fact, amount, date or document from another matter. It never takes them out into a template, an example, a skill, a shared report, a ticket or a commit.
-3. **Only what is needed.** Read the client documents the task needs and no more. Do not browse other matters "for reference". To learn the firm's practice, use its Forms, SOPs and templates, and keep only the pattern.
+3. **Other matters stay out.** Reading the matter's own documents has no limit: the firm's clients agreed in writing to the use of their data with AI. Do not browse other matters "for reference". To learn the firm's practice, use its Forms, SOPs and templates, and keep only the pattern.
 4. **Approved tools only.** Client content goes only to systems the firm has approved for client data, under the firm's own accounts. Never to a public website, a personal account, or a metered API the firm has not approved. If unsure, ask.
 5. **Reports carry counts.** Status reports, logs and tickets carry counts and the matter's internal id, never client names, file names or document text.
 6. **Print nothing you do not need.** Do not echo file paths, names or page text into logs or shared screens.

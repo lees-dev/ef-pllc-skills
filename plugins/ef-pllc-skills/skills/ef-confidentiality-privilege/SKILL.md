@@ -1,24 +1,24 @@
 ---
 name: ef-confidentiality-privilege
-description: Use when client information may leave a matter or the firm (produce, file, share, send to a vendor, tool or model), or when asked about privilege, work product, redaction or a privilege log.
+description: Use when client information may leave a matter or the firm (produce, file, share, send to an expert, vendor or lienholder), or when asked about privilege, work product, redaction or a privilege log.
 metadata:
-  version: "0.2.0"
-  updated: "2026-12-18"
+  version: "0.3.0"
+  updated: "2026-12-20"
 ---
 
 # Confidentiality and privilege check
 
-> Changelog: 2026-12-18 v0.2.0 - Redactions are logged in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; the privilege log and release check templates give their `MTD-` file names.
+> Changelog: 2026-12-20 v0.3.0 - The firm's clients agreed in writing to the use of their data with AI, so putting client content into an approved tool or model is no longer a release this skill gates, and reading a matter's own documents has no limit; sending outside the firm still sends only what the task requires, and nothing from another matter comes in.
 
 ## What this does
 
-This skill is a gate. Run it before any client information moves: produced in discovery, filed with a court, sent to an expert, vendor or lienholder, put into a tool or model, or copied anywhere outside its own matter. It decides, item by item, what may go, what must be redacted, what must be withheld and logged, and what never leaves the firm. It also sets the rules every agent follows when it handles client data.
+This skill is a gate. Run it before any client information moves: produced in discovery, filed with a court, sent to an expert, vendor or lienholder, or copied anywhere outside its own matter. Putting it into a tool or model the firm has approved needs no check: the firm's clients agreed in writing to the use of their data with AI. It decides, item by item, what may go, what must be redacted, what must be withheld and logged, and what never leaves the firm. It also sets the rules every agent follows when it handles client data.
 
 It does not decide whether to produce a category in discovery at all (`ef-discovery-responses`). It does not replace the attorney's judgement on privilege; it prepares that decision.
 
 ## Before you start
 
-- What is moving, to whom, and why (production, filing, expert, vendor, lienholder, insurer, client, a tool or model).
+- What is moving, to whom, and why (production, filing, expert, vendor, lienholder, insurer, client).
 - The matter it belongs to. One matter at a time.
 - Any protective order, confidentiality agreement, Rule 11 agreement or sealing order in the case.
 - Whether the recipient is on the client's side (the client, the firm's experts, co-counsel) or not.
@@ -42,8 +42,8 @@ The full rules are in `references/playbook.md`. These are the ones never to miss
 
 - **Nothing leaves without a person.** No email, letter, production or filing goes out until an attorney has checked and approved it.
 - **One matter at a time.** Never carry a name, fact, document or number from one client's matter into another, into a template, into this pack, or into a shared example. Templates use placeholders.
-- **Only what the task needs.** Read and send only the client documents the task requires. Counts and the matter's own ids in reports, never names or document text.
-- **Tools and models.** Client content goes only to tools and models the firm has approved for client data, under the firm's own accounts, and only when the task needs it. Never paste client content into a public tool, a personal account or a metered service the firm has not approved.
+- **Send only what the task needs.** Outside the firm, send only the client documents the task requires. Reading the matter's own documents, and working on them with AI, has no limit. Counts and the matter's own ids in reports, never names or document text.
+- **Tools and models.** Client content goes only to tools and models the firm has approved for client data, under the firm's own accounts. Never paste client content into a public tool, a personal account or a metered service the firm has not approved.
 - **Attorney-client communications are privileged** (TRE 503). Communications with the client, among the firm, and with co-counsel on a common interest stay inside. Privileged communications made after the client first consulted the firm about this claim need not be logged (TRCP 193.3(c)).
 - **Work product.** Core work product (the attorney's mental impressions, opinions, conclusions, legal theories) is never discoverable. The Med Chron's rationale column, the workbook's analysis and "Hot" columns, attorney notes and memos, and prep agendas are work product and never go out with a production.
 - **Sensitive data is redacted before filing** (TRCP 21c): ID and account numbers, birth dates, home addresses, and the names of anyone who was a minor when suit was filed. Keep the unredacted copy.
@@ -58,7 +58,7 @@ The full rules are in `references/playbook.md`. These are the ones never to miss
 2. Where needed, the withholding statement and `templates/privilege-log.md`.
 3. A redaction log entry for each redaction.
 
-Header: `DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.2.0`.
+Header: `DRAFT - FOR ATTORNEY REVIEW - ef-confidentiality-privilege v0.3.0`.
 
 ## Verify before you hand it over
 

@@ -2,6 +2,14 @@
 
 Each skill also carries its own dated changelog line at the top of its SKILL.md.
 
+## 0.4.0 - 2026-12-20
+
+- **No client data rules for AI use** (owner, 2026-12-20). The firm's clients agreed in writing to the use of all their data with AI. ef-confidentiality-privilege no longer treats putting client content into an approved tool or model as a release it gates, and no longer limits reading a matter's own documents to what the task needs. What stays: nothing from another matter comes into a matter or goes out into a template, example, skill, report, ticket or commit; client content goes only to systems the firm approved, under its own accounts; sending outside the firm still sends only what the task requires and waits for the attorney.
+
+The changelog line this skill carried before:
+
+- ef-confidentiality-privilege: 2026-12-18 v0.2.0 - Redactions are logged in the main workbook's `MTD-` copy, never the firm's file; an `MTD-` file is never cited; every file it creates starts with `MTD-`, which only a person removes; the privilege log and release check templates give their `MTD-` file names.
+
 ## 0.3.0 - 2026-12-18
 
 The four legal-content findings that the third independent review of PR #1 raised and that PR #1 deferred, because the instructions they name were in the pack before it.
